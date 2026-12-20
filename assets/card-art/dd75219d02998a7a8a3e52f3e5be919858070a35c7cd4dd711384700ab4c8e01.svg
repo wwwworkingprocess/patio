@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>sharpen</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M25 80 L83 80 L106 93 L48 103 L24 96Z" fill="#78a6b3"/>
+  <path d="M31 79 L52 66 L93 72 L84 83Z" fill="#7da38d"/>
+  <path d="M46 70 L83 28 L93 37 L59 78Z" fill="#fff5df"/>
+  <path d="M82 28 L92 15 Q94 12 100 15 L111 25 Q113 29 109 34 L95 43Z" fill="#a77c57"/>
+  <path d="M35 61 H40 M34 57 L35 54 M45 56 L46 49" fill="none"/>
+</svg>

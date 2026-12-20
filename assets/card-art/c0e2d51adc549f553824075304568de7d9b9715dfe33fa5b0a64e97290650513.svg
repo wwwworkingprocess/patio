@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>car</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M17 67 L26 58 L43 36 H81 L99 57 L112 63 V88 H15Z" fill="#78a6b3"/>
+  <path d="M34 58 L47 42 H65 V58Z M72 42 H79 L91 58 H72Z" fill="#fff5df"/>
+  <circle cx="37" cy="88" r="13" fill="#24483f"/>
+  <circle cx="92" cy="88" r="13" fill="#24483f"/>
+  <circle cx="37" cy="88" r="5" fill="#e5b35c"/>
+  <circle cx="92" cy="88" r="5" fill="#e5b35c"/>
+  <path d="M33 74 H15 M103 70 H113 M67 64 V82" fill="none"/>
+</svg>

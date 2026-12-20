@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>pig</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <ellipse cx="61" cy="67" rx="39" ry="25" fill="#c97b65"/>
+  <path d="M43 85 V108 H33 L29 85 M80 85 V108 H70 L69 87" fill="#c97b65"/>
+  <ellipse cx="88" cy="63" rx="21" ry="19" fill="#c97b65"/>
+  <path d="M80 48 Q69 33 79 34 L93 45 L103 35 L105 54" fill="#c97b65"/>
+  <ellipse cx="103" cy="69" rx="13" ry="9" fill="#e5b35c"/>
+  <circle cx="91" cy="60" r="2.2" fill="#24483f"/>
+  <circle cx="99" cy="69" r="2.2" fill="#24483f"/>
+  <circle cx="107" cy="69" r="2.2" fill="#24483f"/>
+  <path d="M25 62 Q10 60 15 50 Q20 43 24 49" fill="none"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>history</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M17 31 Q43 26 64 40 Q85 26 111 31 V96 Q88 91 64 104 Q40 91 17 96Z" fill="#fff5df"/>
+  <path d="M64 40 V104 M75 49 H99 M75 59 H94 M75 69 H99 M75 82 H99 M94 77 L100 82 L94 87" fill="none"/>
+  <path d="M35 49 H48 L45 58 Q56 61 54 72 Q53 84 42 85 Q31 84 29 72 Q28 62 38 58Z" fill="#a77c57"/>
+  <path d="M31 70 Q42 65 53 70 V75 Q43 79 32 76Z" fill="#e5b35c"/>
+  <path d="M36 47 H47" fill="none"/>
+</svg>

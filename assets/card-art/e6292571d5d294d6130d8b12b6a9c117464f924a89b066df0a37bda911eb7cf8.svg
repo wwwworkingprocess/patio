@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>go on an outing</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M15 87 L39 48 L55 70 L81 34 L115 87Z" fill="#7da38d"/>
+  <path d="M74 49 L81 34 L92 51 L85 48 L81 55Z" fill="#fff5df"/>
+  <path d="M15 100 Q41 86 73 94 Q100 100 114 89 V107 H16Z" fill="#a77c57"/>
+  <circle cx="67" cy="59" r="7" fill="#fff5df"/>
+  <path d="M62 68 Q70 64 77 72 L71 85 L61 83Z" fill="#e5b35c"/>
+  <rect x="54" y="68" width="9" height="13" rx="3" fill="#c97b65"/>
+  <path d="M64 82 L55 98 L46 102 M70 85 L79 98 H88 M74 72 L85 79 L92 74 M91 73 V103" fill="none"/>
+</svg>

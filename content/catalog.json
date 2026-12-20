@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 2,
+  "builderVersion": "patio-library-2.1",
+  "contentReleaseId": "patio-library-v2:a61d0d1e7925a89bf4f0994493e428c4b47edb30bcbe711e094635bf09cbe561",
+  "chapters": [
+    {
+      "chapterId": "01",
+      "title": {
+        "hu": "01. fejezet",
+        "en": "Chapter 01"
+      },
+      "datasetId": "spanyol_i_lecke",
+      "sourceSha256": "45022fd321c3e837ea2e1b31aaa1d9d303d0d0825a5fae3edb5a748fa8063f08",
+      "archiveSha256": "b19a65dbb7ac90f4512bb4a17c9343a7c8ad48528c9cfa94a5c2342d5509dd6e",
+      "contentReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch01.bfc0875480e655cd2a0919f0bfb8ade11e678433eb6fefd712a97b80a07dd0aa.json",
+      "sha256": "bfc0875480e655cd2a0919f0bfb8ade11e678433eb6fefd712a97b80a07dd0aa",
+      "bytes": 140652,
+      "counts": {
+        "items": 1331,
+        "pages": 18,
+        "vocabulary": 277,
+        "reviewed": 1296,
+        "held": 35,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 168,
+          "candidateCount": 168
+        },
+        "multiple_choice": {
+          "sourceCount": 168,
+          "candidateCount": 336
+        },
+        "anagram": {
+          "sourceCount": 165,
+          "candidateCount": 165
+        },
+        "word_search": {
+          "sourceCount": 165,
+          "candidateCount": 165
+        },
+        "mini_crossword": {
+          "sourceCount": 164,
+          "candidateCount": 164
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "02",
+      "title": {
+        "hu": "02. fejezet",
+        "en": "Chapter 02"
+      },
+      "datasetId": "spanyol_ii_lecke",
+      "sourceSha256": "f9ed663081a87687e82644abf28e1cf60be2cdd7bc8aaa4465e26fcff12cc966",
+      "archiveSha256": "ac1bdd737b705d751b19efd54ba3b2c9224d00fa2cf8462c9c3a06875e714bd7",
+      "contentReleaseId": "ch02-v2:b39c6aad4ee488f74741788651d3d8442b14e3225f47d4436d9d5ed71bef20ba",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch02.bc8a0bad32cf736a4971c0646fc12f240c3b7e2527f860d14cab7f6c4fb234c4.json",
+      "sha256": "bc8a0bad32cf736a4971c0646fc12f240c3b7e2527f860d14cab7f6c4fb234c4",
+      "bytes": 136415,
+      "counts": {
+        "items": 1191,
+        "pages": 19,
+        "vocabulary": 281,
+        "reviewed": 837,
+        "held": 21,
+        "uninspected": 333
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 168,
+          "candidateCount": 168
+        },
+        "multiple_choice": {
+          "sourceCount": 168,
+          "candidateCount": 336
+        },
+        "anagram": {
+          "sourceCount": 170,
+          "candidateCount": 170
+        },
+        "word_search": {
+          "sourceCount": 170,
+          "candidateCount": 170
+        },
+        "mini_crossword": {
+          "sourceCount": 168,
+          "candidateCount": 168
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "03",
+      "title": {
+        "hu": "03. fejezet",
+        "en": "Chapter 03"
+      },
+      "datasetId": "spanyol_iii_lecke",
+      "sourceSha256": "d3e2c2b0c3bc4b73457e3149c3546e776030c45ed1a8fc4dbfd60b94f1ba105a",
+      "archiveSha256": "c47caf19300e5d7d787aab85df475836ecb92fa97ffe4c2b46a27cbdc50fe462",
+      "contentReleaseId": "ch03-v2:ab1d5751413c5f86685f5d719b3aebca5eb260fbb22d4ee6b66ea5474cafdf2d",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch03.b2e180567b216ea4c7a78187e0a3b3edeecbe015a65e006e6e78bb8794149504.json",
+      "sha256": "b2e180567b216ea4c7a78187e0a3b3edeecbe015a65e006e6e78bb8794149504",
+      "bytes": 150726,
+      "counts": {
+        "items": 1537,
+        "pages": 24,
+        "vocabulary": 290,
+        "reviewed": 1511,
+        "held": 26,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 201,
+          "candidateCount": 201
+        },
+        "multiple_choice": {
+          "sourceCount": 201,
+          "candidateCount": 402
+        },
+        "anagram": {
+          "sourceCount": 194,
+          "candidateCount": 194
+        },
+        "word_search": {
+          "sourceCount": 194,
+          "candidateCount": 194
+        },
+        "mini_crossword": {
+          "sourceCount": 199,
+          "candidateCount": 199
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "04",
+      "title": {
+        "hu": "04. fejezet",
+        "en": "Chapter 04"
+      },
+      "datasetId": "spanyol_iv_lecke",
+      "sourceSha256": "5676ae7da329d9092e29a4af051cb74078c2ccaa1905d3d1e38e561c2f331861",
+      "archiveSha256": "c8113d6c556329fdd7d36f19673c434351b3e7ea70c7982a4697172accd345d7",
+      "contentReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch04.fffea8a83fee6c3b622b365b86cc9501de111b93001bc90dff9362ce40fe04c7.json",
+      "sha256": "fffea8a83fee6c3b622b365b86cc9501de111b93001bc90dff9362ce40fe04c7",
+      "bytes": 146337,
+      "counts": {
+        "items": 1060,
+        "pages": 17,
+        "vocabulary": 282,
+        "reviewed": 1056,
+        "held": 4,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 188,
+          "candidateCount": 188
+        },
+        "multiple_choice": {
+          "sourceCount": 188,
+          "candidateCount": 376
+        },
+        "anagram": {
+          "sourceCount": 187,
+          "candidateCount": 187
+        },
+        "word_search": {
+          "sourceCount": 187,
+          "candidateCount": 187
+        },
+        "mini_crossword": {
+          "sourceCount": 187,
+          "candidateCount": 187
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "05",
+      "title": {
+        "hu": "05. fejezet",
+        "en": "Chapter 05"
+      },
+      "datasetId": "spanyol_v_lecke",
+      "sourceSha256": "47d86567ba6d7c1c7de88b47bc98144643a1147321921d1d6b361d81162a1bca",
+      "archiveSha256": "d3d104adbd4da11253b7d9810b75f6b1999914b852c63a3224bb8c10965f4361",
+      "contentReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch05.5991ae50a52061b827510f0858bfd59b07d39fe33f3e6704368639a308eab68f.json",
+      "sha256": "5991ae50a52061b827510f0858bfd59b07d39fe33f3e6704368639a308eab68f",
+      "bytes": 156264,
+      "counts": {
+        "items": 1374,
+        "pages": 21,
+        "vocabulary": 323,
+        "reviewed": 1369,
+        "held": 5,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 169,
+          "candidateCount": 169
+        },
+        "multiple_choice": {
+          "sourceCount": 169,
+          "candidateCount": 338
+        },
+        "anagram": {
+          "sourceCount": 172,
+          "candidateCount": 172
+        },
+        "word_search": {
+          "sourceCount": 172,
+          "candidateCount": 172
+        },
+        "mini_crossword": {
+          "sourceCount": 168,
+          "candidateCount": 168
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "06",
+      "title": {
+        "hu": "06. fejezet",
+        "en": "Chapter 06"
+      },
+      "datasetId": "spanyol_vi_lecke",
+      "sourceSha256": "d55a22236b7ba9c34929c7ef06f8e3a522b0226d5f1c08acae5e2953a7622b75",
+      "archiveSha256": "0af6dfd66a6bf515dfb23904d4bcf447d2cd62d665131b03bbaa84e0e0a0a1d0",
+      "contentReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch06.4e44212572d567afdce31a03a240a6a9f9287a3736eae653d1e5494eaa2b86c3.json",
+      "sha256": "4e44212572d567afdce31a03a240a6a9f9287a3736eae653d1e5494eaa2b86c3",
+      "bytes": 154239,
+      "counts": {
+        "items": 1602,
+        "pages": 29,
+        "vocabulary": 296,
+        "reviewed": 1596,
+        "held": 6,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 197,
+          "candidateCount": 197
+        },
+        "multiple_choice": {
+          "sourceCount": 197,
+          "candidateCount": 394
+        },
+        "anagram": {
+          "sourceCount": 198,
+          "candidateCount": 198
+        },
+        "word_search": {
+          "sourceCount": 198,
+          "candidateCount": 198
+        },
+        "mini_crossword": {
+          "sourceCount": 197,
+          "candidateCount": 197
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "07",
+      "title": {
+        "hu": "07. fejezet",
+        "en": "Chapter 07"
+      },
+      "datasetId": "spanyol_vii_lecke",
+      "sourceSha256": "b812cae59ed8e838a6a241aa61f49630b4127fcec116110387c52f295b0b81cd",
+      "archiveSha256": "c7ba923bde643a9b5ec70f3c006288fd5f356106b2f7bd7f8158883329735563",
+      "contentReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch07.a8a1e28fd3de4fb4d08921155602dc1a1109d63f025c99dcb9c3dfafd4f247ca.json",
+      "sha256": "a8a1e28fd3de4fb4d08921155602dc1a1109d63f025c99dcb9c3dfafd4f247ca",
+      "bytes": 111118,
+      "counts": {
+        "items": 944,
+        "pages": 16,
+        "vocabulary": 211,
+        "reviewed": 936,
+        "held": 8,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 134,
+          "candidateCount": 134
+        },
+        "multiple_choice": {
+          "sourceCount": 134,
+          "candidateCount": 268
+        },
+        "anagram": {
+          "sourceCount": 139,
+          "candidateCount": 139
+        },
+        "word_search": {
+          "sourceCount": 139,
+          "candidateCount": 139
+        },
+        "mini_crossword": {
+          "sourceCount": 133,
+          "candidateCount": 133
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "08",
+      "title": {
+        "hu": "08. fejezet",
+        "en": "Chapter 08"
+      },
+      "datasetId": "spanyol_viii_lecke",
+      "sourceSha256": "c965b3ba6c778a5ce212197228bd6d0de60595aadc857c821b8f8099751072e7",
+      "archiveSha256": "7df2ec6078188a0eb1e68c03986a37d64e59801b82c7368863430620d5943230",
+      "contentReleaseId": "ch08-v2:c1cc7f875f249ad8fd2956aa41506304675e1db47cef04c816d4f8d6a7cc7945",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch08.423740e1994863355ef11c1731e2a9b32a95a463874f7ab2526e0dd54545a351.json",
+      "sha256": "423740e1994863355ef11c1731e2a9b32a95a463874f7ab2526e0dd54545a351",
+      "bytes": 26176,
+      "counts": {
+        "items": 772,
+        "pages": 17,
+        "vocabulary": 48,
+        "reviewed": 766,
+        "held": 6,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 12,
+          "candidateCount": 12
+        },
+        "multiple_choice": {
+          "sourceCount": 12,
+          "candidateCount": 24
+        },
+        "anagram": {
+          "sourceCount": 9,
+          "candidateCount": 9
+        },
+        "word_search": {
+          "sourceCount": 9,
+          "candidateCount": 9
+        },
+        "mini_crossword": {
+          "sourceCount": 12,
+          "candidateCount": 12
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "09",
+      "title": {
+        "hu": "09. fejezet",
+        "en": "Chapter 09"
+      },
+      "datasetId": "spanyol_ix_lecke",
+      "sourceSha256": "729d3026ae73759b203d598a2dafff95d8caa13b4c7db4d963f5d3c62de21e74",
+      "archiveSha256": "37eafd5469d167bbe6a08e0edc82af42f04e97879ea698408259c9a7276de796",
+      "contentReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch09.bffee53a0c0d4250dfee271726ee07332266649b7be4038f20d0de5c04fa1532.json",
+      "sha256": "bffee53a0c0d4250dfee271726ee07332266649b7be4038f20d0de5c04fa1532",
+      "bytes": 137760,
+      "counts": {
+        "items": 577,
+        "pages": 13,
+        "vocabulary": 262,
+        "reviewed": 566,
+        "held": 11,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 155,
+          "candidateCount": 155
+        },
+        "multiple_choice": {
+          "sourceCount": 155,
+          "candidateCount": 310
+        },
+        "anagram": {
+          "sourceCount": 154,
+          "candidateCount": 154
+        },
+        "word_search": {
+          "sourceCount": 154,
+          "candidateCount": 154
+        },
+        "mini_crossword": {
+          "sourceCount": 155,
+          "candidateCount": 155
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "10",
+      "title": {
+        "hu": "10. fejezet",
+        "en": "Chapter 10"
+      },
+      "datasetId": "spanyol_x_lecke",
+      "sourceSha256": "61047ead638c1e1da0b95b9e2357ca51e442c40d1d1d234ebdda26d61165fec9",
+      "archiveSha256": "fe9d428c1a67acb8fcca3d37097be0a610442484630a6c75feeac5b529d8ac70",
+      "contentReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch10.cb4b2b914f95a51f78c0a5577f5c794cc4c3ca2371eabcc6dfbde093b426b0ce.json",
+      "sha256": "cb4b2b914f95a51f78c0a5577f5c794cc4c3ca2371eabcc6dfbde093b426b0ce",
+      "bytes": 123409,
+      "counts": {
+        "items": 706,
+        "pages": 16,
+        "vocabulary": 231,
+        "reviewed": 690,
+        "held": 16,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 185,
+          "candidateCount": 185
+        },
+        "multiple_choice": {
+          "sourceCount": 185,
+          "candidateCount": 370
+        },
+        "anagram": {
+          "sourceCount": 185,
+          "candidateCount": 185
+        },
+        "word_search": {
+          "sourceCount": 185,
+          "candidateCount": 185
+        },
+        "mini_crossword": {
+          "sourceCount": 185,
+          "candidateCount": 185
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "11",
+      "title": {
+        "hu": "11. fejezet",
+        "en": "Chapter 11"
+      },
+      "datasetId": "spanyol_xi_lecke",
+      "sourceSha256": "96d611ebf262f4411d17fc3c998595426af8ff3117234aed4c0e100171e5c2fa",
+      "archiveSha256": "28fbf8917d9792f71aab61e2f9733a31b6afb82362622d96472fcbdc0e0ac967",
+      "contentReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch11.56575eb64b6f76a68bd4a488a57da1ae17be54eecb33c90dd0b20aec12d5f785.json",
+      "sha256": "56575eb64b6f76a68bd4a488a57da1ae17be54eecb33c90dd0b20aec12d5f785",
+      "bytes": 150923,
+      "counts": {
+        "items": 584,
+        "pages": 15,
+        "vocabulary": 284,
+        "reviewed": 575,
+        "held": 9,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 220,
+          "candidateCount": 220
+        },
+        "multiple_choice": {
+          "sourceCount": 220,
+          "candidateCount": 440
+        },
+        "anagram": {
+          "sourceCount": 222,
+          "candidateCount": 222
+        },
+        "word_search": {
+          "sourceCount": 222,
+          "candidateCount": 222
+        },
+        "mini_crossword": {
+          "sourceCount": 220,
+          "candidateCount": 220
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    },
+    {
+      "chapterId": "12",
+      "title": {
+        "hu": "12. fejezet",
+        "en": "Chapter 12"
+      },
+      "datasetId": "spanyol_xii_lecke",
+      "sourceSha256": "63bc4cb4dfd08e063c32b8271dcd253b3241e11302448f706ab6c9d1689d957e",
+      "archiveSha256": "057ae3a1ff692b2ffdaf659d1b2bd28df3e124a2559ac6a7e3e51630af3ae19a",
+      "contentReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch12.780a3c20c32509c5b9186ccdb57865f8d6ec9268e13e9f61b2f91d8c32ba2217.json",
+      "sha256": "780a3c20c32509c5b9186ccdb57865f8d6ec9268e13e9f61b2f91d8c32ba2217",
+      "bytes": 125716,
+      "counts": {
+        "items": 570,
+        "pages": 14,
+        "vocabulary": 232,
+        "reviewed": 558,
+        "held": 12,
+        "uninspected": 0
+      },
+      "pools": {
+        "matching_pairs": {
+          "sourceCount": 187,
+          "candidateCount": 187
+        },
+        "multiple_choice": {
+          "sourceCount": 187,
+          "candidateCount": 374
+        },
+        "anagram": {
+          "sourceCount": 191,
+          "candidateCount": 191
+        },
+        "word_search": {
+          "sourceCount": 191,
+          "candidateCount": 191
+        },
+        "mini_crossword": {
+          "sourceCount": 187,
+          "candidateCount": 187
+        },
+        "fill_in_the_gaps": {
+          "sourceCount": 0,
+          "candidateCount": 0
+        }
+      }
+    }
+  ]
+}

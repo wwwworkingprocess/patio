@@ -1,0 +1,1 @@
+var e=/^sup:ext-[a-z0-9][a-z0-9-]{1,72}-r[1-9][0-9]{0,3}$/u,t=/^patio-supplemental-1:[a-f0-9]{64}$/u,n=(n,r)=>e.test(n)&&t.test(r)?`13`:void 0,r=e=>`sup-reading:`+e.slice(4);export{e as i,r as n,t as r,n as t};

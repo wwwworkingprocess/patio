@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>vendor</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="21" y="66" width="86" height="39" rx="4" fill="#a77c57"/>
+  <circle cx="63" cy="52" r="10" fill="#fff5df"/>
+  <path d="M45 88 Q45 66 63 66 Q81 66 81 88 Z" fill="#78a6b3"/>
+  <rect x="20" y="73" width="89" height="9" rx="3" fill="#fff5df"/>
+  <path d="M19 34 L28 19 H98 L109 34 V42 Q103 49 96 42 Q89 49 82 42 Q74 49 67 42 Q60 49 53 42 Q45 49 38 42 Q30 49 23 42 H19Z" fill="#c97b65"/>
+  <circle cx="34" cy="68" r="5" fill="#7da38d"/>
+  <circle cx="93" cy="68" r="5" fill="#e5b35c"/>
+  <path d="M37 21 L33 34 M62 21 V34 M86 21 L91 34 M28 84 V103 M99 84 V103" fill="none"/>
+</svg>

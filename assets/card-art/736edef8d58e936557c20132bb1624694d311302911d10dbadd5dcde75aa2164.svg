@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>shower</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M29 76 V38 Q29 23 48 23 H68 Q80 23 84 34 L77 40 Q74 33 67 33 H50 Q40 33 39 41 V76Z" fill="#78a6b3"/>
+  <path d="M66 49 Q65 40 78 34 Q87 30 97 40 L103 47 L71 63Z" fill="#fff5df"/>
+  <path d="M72 61 L103 46 M72 74 L68 83 M84 68 L80 79 M96 64 L92 75 M105 58 L102 66 M62 92 L59 101 M80 89 L76 98 M96 85 L93 94" fill="none"/>
+</svg>

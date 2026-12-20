@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>get tired</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M28 70 Q20 47 34 32 Q48 20 63 39 L66 50 L74 55 L66 60 L66 67 Q64 76 54 76 L53 87 H30Z" fill="#e5b35c"/>
+  <path d="M26 30 Q36 19 53 23 L60 36 Q48 35 42 32 Q31 43 24 44Z" fill="#a77c57"/>
+  <path d="M44 48 L52 50 M53 60 Q57 62 63 59 M31 86 L24 96 M50 85 L62 100" fill="none"/>
+  <rect x="84" y="36" width="25" height="47" rx="4" fill="#fff5df"/>
+  <rect x="91" y="31" width="11" height="6" rx="2" fill="#a77c57"/>
+  <rect x="88" y="69" width="17" height="10" rx="2" fill="#c97b65"/>
+  <path d="M97 92 V109 M92 104 L97 109 L103 104" fill="none"/>
+</svg>

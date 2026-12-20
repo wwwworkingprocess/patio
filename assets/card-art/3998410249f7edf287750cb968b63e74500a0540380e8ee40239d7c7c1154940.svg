@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>weather</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="46" cy="38" r="16" fill="#e5b35c"/>
+  <path d="M46 11 V17 M19 38 H25 M28 19 L32 23 M63 19 L59 23" fill="none"/>
+  <path d="M31 75 Q20 74 22 63 Q23 54 36 51 Q39 35 54 45 Q66 35 77 51 Q88 48 94 60 Q101 61 102 69 Q103 76 92 76Z" fill="#fff5df"/>
+  <path d="M43 86 L37 96 M63 84 L57 94 M80 86 L74 96 M15 106 H42 Q49 106 50 101 M61 107 H94 Q104 107 104 101" fill="none"/>
+</svg>

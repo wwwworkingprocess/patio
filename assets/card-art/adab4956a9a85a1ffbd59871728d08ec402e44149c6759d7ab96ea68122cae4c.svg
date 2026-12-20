@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>delegate</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="29" cy="41" r="10" fill="#fff5df"/>
+  <path d="M11 77 Q11 55 29 55 Q47 55 47 77 Z" fill="#78a6b3"/>
+  <circle cx="101" cy="42" r="10" fill="#fff5df"/>
+  <path d="M83 78 Q83 56 101 56 Q119 56 119 78 Z" fill="#78a6b3"/>
+  <rect x="55" y="61" width="28" height="33" rx="4" fill="#fff5df"/>
+  <path d="M61 71 L64 74 L69 68 M60 82 H76 M60 88 H76 M44 96 L54 81 M84 81 L99 97 M42 34 H82 M74 27 L83 34 L74 41" fill="none"/>
+  <circle cx="64" cy="104" r="4" fill="#e5b35c"/>
+</svg>

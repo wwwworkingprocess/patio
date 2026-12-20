@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="none" viewBox="0 0 128 128">
+<ellipse cx="64" cy="111" rx="43" ry="3" fill="#e1e3d3"/>
+<g stroke="#24483f" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18.7 70.4Q29 72.7 39.4 70.4L49.7 94.5H8.3Z" fill="#78a8b5"/><circle cx="29" cy="60" r="11.5" fill="#fff5df"/><path d="M18.7 56.6Q16.4 42.8 31.3 47.4Q42.8 48.5 40.5 57.7L30.2 54.3L24.4 57.7Z" fill="#24483f"/><path d="M23.3 68.1Q29 61.2 34.8 68.1" fill="none"/><path d="M24.4 60h.5M33.6 60h.5" fill="none"/>
+<path d="M80.3 52.7Q85 53.7 89.7 52.7L94.4 63.6H75.64Z" fill="#79a68a"/><circle cx="85" cy="48" r="5.2" fill="#fff5df"/><path d="M80.3 46.4Q79.3 40.2 86 42.3Q91.2 42.8 90.2 47L85.5 45.4L82.9 47Z" fill="#24483f"/><path d="M82.9 50.6L87.1 50.6" fill="none"/>
+<path d="M98.3 52.7Q103 53.7 107.7 52.7L112.4 63.6H93.64Z" fill="#79a68a"/><circle cx="103" cy="48" r="5.2" fill="#fff5df"/><path d="M98.3 46.4Q97.3 40.2 104 42.3Q109.2 42.8 108.2 47L103.5 45.4L100.9 47Z" fill="#24483f"/><path d="M100.9 50.6L105.1 50.6" fill="none"/>
+<path d="M18 88h38v10H18zM71 69h41v9H71z" fill="#a77c57"/>
+<path d="M22 99v4M52 99v4M59 83l13-10M58 93l15-9" fill="none"/>
+</g>
+</svg>

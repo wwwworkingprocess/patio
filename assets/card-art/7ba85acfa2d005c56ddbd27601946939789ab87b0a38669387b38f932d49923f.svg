@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>romantic love</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M37 52 L72 105 M91 52 L57 105" fill="none"/>
+  <path d="M52 77 Q40 61 31 74 Q38 89 52 88 M76 78 Q88 64 96 77 Q89 92 76 88Z" fill="#7da38d"/>
+  <path d="M35 62 Q23 62 19 51 Q15 42 24 38 Q28 28 35 33 Q42 29 47 38 Q56 41 51 52 Q47 61 35 62Z" fill="#c97b65"/>
+  <path d="M92 62 Q80 62 76 51 Q72 42 81 38 Q85 28 92 33 Q99 29 104 38 Q113 41 108 52 Q104 61 92 62Z" fill="#c97b65"/>
+  <path d="M64 38 Q44 25 51 18 Q58 12 64 20 Q70 12 77 18 Q84 25 64 38Z" fill="#e5b35c"/>
+  <path d="M62 89 Q45 82 50 96 L63 94 Q78 100 77 88Z" fill="#78a6b3"/>
+</svg>

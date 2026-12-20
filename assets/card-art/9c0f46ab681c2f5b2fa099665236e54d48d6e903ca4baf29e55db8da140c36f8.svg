@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>comfort</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M40 66 V41 Q41 26 64 26 Q87 26 88 43 V69Z" fill="#78a6b3"/>
+  <path d="M29 53 Q39 48 44 58 L47 70 H82 L86 58 Q91 49 101 53 L99 91 H31Z" fill="#7da38d"/>
+  <rect x="43" y="68" width="45" height="15" rx="4" fill="#e5b35c"/>
+  <path d="M38 91 L35 103 M92 91 L96 103" fill="none"/>
+  <ellipse cx="30" cy="106" rx="12" ry="5" fill="#c97b65"/>
+  <ellipse cx="62" cy="109" rx="13" ry="5" fill="#c97b65"/>
+</svg>

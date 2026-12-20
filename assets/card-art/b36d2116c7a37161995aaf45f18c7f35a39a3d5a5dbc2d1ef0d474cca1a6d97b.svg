@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>hump</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M17 61 Q31 53 39 59 Q52 30 63 31 Q76 31 83 58 L89 55 L98 36 Q103 26 109 32 L115 39 L112 52 L100 55 L96 72 L90 78 L93 106 H86 L80 79 H48 L43 107 H37 L36 75 L27 71 L27 94 H20Z" fill="#a77c57"/>
+  <path d="M39 59 Q52 30 63 31 Q77 33 83 58Z" fill="#e5b35c"/>
+  <circle cx="106" cy="39" r="2.2" fill="#24483f"/>
+  <path d="M25 62 L15 53" fill="none"/>
+</svg>

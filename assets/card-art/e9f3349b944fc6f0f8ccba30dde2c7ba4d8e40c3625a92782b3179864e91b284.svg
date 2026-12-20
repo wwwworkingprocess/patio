@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>astonishment</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="38" cy="68" r="22" fill="#e5b35c"/>
+  <path d="M18 66 Q31 54 44 66 Q31 78 18 66Z" fill="#fff5df"/>
+  <circle cx="31" cy="66" r="3" fill="#24483f"/>
+  <circle cx="48" cy="65" r="2.2" fill="#24483f"/>
+  <ellipse cx="43" cy="78" rx="5" ry="7" fill="#fff5df"/>
+  <path d="M24 53 L36 51 M45 51 L54 53" fill="none"/>
+  <path d="M70 73 L108 73 L102 102 H77Z" fill="#c97b65"/>
+  <path d="M68 69 L104 60 L112 67 L75 78Z" fill="#a77c57"/>
+  <path d="M90 28 l3 7 8 1 -6 5 2 8 -7 -4 -7 4 2 -8 -6 -5 8 -1Z" fill="#e5b35c"/>
+  <path d="M65 37 L60 33 M103 25 L111 18 M112 47 L120 47" fill="none"/>
+</svg>

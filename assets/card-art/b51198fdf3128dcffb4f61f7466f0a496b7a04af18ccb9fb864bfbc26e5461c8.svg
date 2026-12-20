@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>thirst</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M11 83 Q3 60 17 45 Q31 33 46 52 L49 63 L57 68 L49 73 L49 80 Q47 89 37 89 L36 100 H13Z" fill="#e5b35c"/>
+  <circle cx="45" cy="58" r="2.2" fill="#24483f"/>
+  <path d="M74 41 H112 L107 99 H80Z" fill="#fff5df"/>
+  <path d="M77 64 Q84 60 93 64 T109 64 L106 98 H81Z" fill="#78a6b3"/>
+  <path d="M94 17 Q89 24 89 29 Q89 35 94 35 Q100 35 100 29 Q100 25 94 17Z" fill="#78a6b3"/>
+  <path d="M60 73 L69 76 M57 82 L68 87" fill="none"/>
+</svg>

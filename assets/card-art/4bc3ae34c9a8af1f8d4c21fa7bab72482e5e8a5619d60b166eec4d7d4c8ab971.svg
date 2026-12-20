@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>shovel</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M42 77 L71 36 L77 40 L50 84Z" fill="#a77c57"/>
+  <path d="M31 74 L55 90 Q42 111 24 111 Q19 92 31 74Z" fill="#78a6b3"/>
+  <path d="M70 36 Q67 28 74 20 L81 14 L96 25 L89 33 Q83 43 77 40Z" fill="#e5b35c"/>
+  <path d="M74 26 L89 25 M30 94 L36 85" fill="none"/>
+</svg>

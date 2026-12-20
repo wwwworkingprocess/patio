@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>fire</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M22 64 L57 38 L86 61 V109 H22Z" fill="#a77c57"/>
+  <path d="M18 66 L54 38 L90 62" fill="#c97b65"/>
+  <rect x="43" y="79" width="19" height="30" rx="1" fill="#fff5df"/>
+  <path d="M65 59 Q57 49 69 41 Q76 33 72 20 Q86 24 90 38 Q96 29 100 23 Q103 43 111 53 Q123 73 106 84 Q94 91 79 84 Q67 79 65 59Z" fill="#c97b65"/>
+  <path d="M86 81 Q78 72 88 64 Q96 56 97 47 Q100 60 107 69 Q111 79 102 86Z" fill="#e5b35c"/>
+</svg>

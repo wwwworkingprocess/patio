@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "lexicon-1:3de96f0c6be8b3e1e73f539a83c05549d9991fa2833147d06ba09ccb85776d2d",
+  "canonicalContentReleaseId": "patio-library-v2:a61d0d1e7925a89bf4f0994493e428c4b47edb30bcbe711e094635bf09cbe561",
+  "scope": "qa_fixture",
+  "graph": {
+    "url": "content/lexicon/releases/7f31953695e3565127373402544468ba0b25648d7c4b6196d7db46c3a1d375f5/graph.json.gz",
+    "encoding": "gzip-json-v1",
+    "sha256": "7f31953695e3565127373402544468ba0b25648d7c4b6196d7db46c3a1d375f5",
+    "bytes": 6715,
+    "decodedBytes": 44472,
+    "decodedSha256": "9cf7a6b22a620a73f4050ee9f7503eb2684d0e8bd7b0cf4c281c8c0b8ad3d776"
+  },
+  "examples": null
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>playing card</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M29 30 L81 19 L99 96 L47 107Z" fill="#78a6b3"/>
+  <rect x="36" y="23" width="54" height="82" rx="6" fill="#fff5df"/>
+  <path d="M63 77 Q41 61 50 52 Q57 46 63 55 Q69 45 77 53 Q85 63 63 77Z" fill="#c97b65"/>
+  <path d="M44 32 L50 40 M50 32 L44 40 M77 87 L83 95 M83 87 L77 95" fill="none"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>neck</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M45 57 L46 77 Q30 82 21 97 L17 107 H112 L109 96 Q102 83 82 77 L80 57Z" fill="#78a6b3"/>
+  <path d="M47 63 L81 63 L83 78 Q77 87 64 88 Q51 86 45 78Z" fill="#e5b35c"/>
+  <ellipse cx="64" cy="43" rx="20" ry="25" fill="#fff5df"/>
+  <path d="M45 39 Q46 17 64 18 Q86 20 84 36 Q70 38 62 27 Q53 37 45 39Z" fill="#a77c57"/>
+  <circle cx="56" cy="43" r="2.2" fill="#24483f"/>
+  <circle cx="72" cy="43" r="2.2" fill="#24483f"/>
+  <path d="M60 55 Q65 58 69 55" fill="none"/>
+</svg>

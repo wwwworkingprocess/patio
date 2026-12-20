@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>hunger</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <ellipse cx="64" cy="76" rx="40" ry="20" fill="#fff5df"/>
+  <ellipse cx="64" cy="75" rx="27" ry="12" fill="#fff5df"/>
+  <path d="M20 65 V98 M12 64 V75 Q20 82 28 75 V64 M108 65 V98 M108 66 Q116 68 116 82 H110" fill="none"/>
+  <path d="M39 31 Q52 21 62 29 L75 31 Q82 33 78 39 L70 41 L87 49 Q90 53 86 57 Q83 61 78 59 L58 51 L43 51 L32 43Z" fill="#e5b35c"/>
+  <path d="M55 97 L50 104 M71 97 L77 104" fill="none"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="none" viewBox="0 0 128 128">
+<ellipse cx="64" cy="111" rx="43" ry="3" fill="#e1e3d3"/>
+<g stroke="#24483f" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56.6 57.5Q66 59.6 75.5 57.5L84.9 79.5H47.099999999999994Z" fill="#79a68a"/><circle cx="66" cy="48" r="10.5" fill="#fff5df"/><path d="M56.6 44.9Q54.5 32.3 68.1 36.5Q78.6 37.5 76.5 45.9L67.1 42.8L61.8 45.9Z" fill="#24483f"/><path d="M61.8 53.3L70.2 53.3" fill="none"/><path d="M61.8 48h.5M70.2 48h.5" fill="none"/>
+<path d="M14.6 24.7H44.85V41.15H23.4L16.8 46.7V41.15H14.599999999999998Z" fill="#78a8b5"/>
+<path d="M77.6 19.7H107.85V36.15H86.4L79.8 41.7V36.15H77.6Z" fill="#e5b35c"/>
+<path d="M26.1 84Q31 85.1 36 84L40.9 95.5H21.1Z" fill="#af8096"/><circle cx="31" cy="79" r="5.5" fill="#fff5df"/><path d="M26.1 77.4Q25 70.8 32.1 73Q37.6 73.5 36.5 77.9L31.6 76.3L28.8 77.9Z" fill="#24483f"/><path d="M28.8 81.8L33.2 81.8" fill="none"/>
+<path d="M90.1 84Q95 85.1 100 84L104.9 95.5H85.1Z" fill="#78a8b5"/><circle cx="95" cy="79" r="5.5" fill="#fff5df"/><path d="M90.1 77.4Q89 70.8 96.1 73Q101.6 73.5 100.5 77.9L95.6 76.3L92.8 77.9Z" fill="#24483f"/><path d="M92.8 81.8L97.2 81.8" fill="none"/>
+<path d="M30 33l4-3M91 29q4-6 8 0M51 62l-8 9M96 57q12-8 11 2 0 5-6 6l-3 6" fill="none"/>
+</g>
+</svg>

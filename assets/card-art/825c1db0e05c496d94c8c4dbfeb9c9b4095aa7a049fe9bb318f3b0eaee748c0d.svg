@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>gratitude</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M64 56 Q44 43 51 36 Q58 30 64 38 Q70 30 77 36 Q84 43 64 56Z" fill="#c97b65"/>
+  <path d="M16 77 L33 66 Q41 63 48 70 L56 78 Q61 83 56 87 L46 84 L60 92 Q64 96 61 101 Q58 106 52 104 L34 95 L20 104Z" fill="#e5b35c"/>
+  <path d="M112 77 L95 66 Q87 63 80 70 L72 78 Q67 83 72 87 L82 84 L68 92 Q64 96 67 101 Q70 106 76 104 L94 95 L108 104Z" fill="#e5b35c"/>
+  <path d="M64 18 V24 M39 25 L44 29 M88 25 L83 29" fill="none"/>
+</svg>

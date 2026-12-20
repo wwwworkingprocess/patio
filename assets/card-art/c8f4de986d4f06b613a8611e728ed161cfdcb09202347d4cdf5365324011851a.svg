@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>pride</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="40" cy="46" r="10" fill="#fff5df"/>
+  <path d="M22 82 Q22 60 40 60 Q58 60 58 82 Z" fill="#78a6b3"/>
+  <circle cx="36" cy="44" r="2.2" fill="#24483f"/>
+  <circle cx="44" cy="44" r="2.2" fill="#24483f"/>
+  <path d="M37 50 Q41 53 45 49 M27 66 L18 75 M52 66 L62 75" fill="none"/>
+  <rect x="73" y="67" width="32" height="32" rx="4" fill="#a77c57"/>
+  <path d="M70 66 L88 50 L108 66Z" fill="#c97b65"/>
+  <rect x="85" y="78" width="9" height="21" rx="1" fill="#78a6b3"/>
+  <path d="M96 24 l3 7 8 1 -6 5 2 8 -7 -4 -7 4 2 -8 -6 -5 8 -1Z" fill="#e5b35c"/>
+  <path d="M67 104 H108" fill="none"/>
+</svg>

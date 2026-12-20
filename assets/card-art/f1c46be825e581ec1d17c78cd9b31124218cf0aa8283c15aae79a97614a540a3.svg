@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>farewell</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="31" cy="49" r="10" fill="#fff5df"/>
+  <path d="M13 85 Q13 63 31 63 Q49 63 49 85 Z" fill="#78a6b3"/>
+  <circle cx="96" cy="48" r="10" fill="#fff5df"/>
+  <path d="M78 84 Q78 62 96 62 Q114 62 114 84 Z" fill="#78a6b3"/>
+  <path d="M20 68 L18 54 L16 42 M22 53 L24 43 M106 65 L109 53 L111 42 M106 52 L104 42" fill="none"/>
+  <path d="M10 32 Q15 26 20 28 M106 27 Q114 25 120 32 M42 100 Q62 91 82 100 M53 109 H78 M73 103 L80 109 L73 115" fill="none"/>
+</svg>

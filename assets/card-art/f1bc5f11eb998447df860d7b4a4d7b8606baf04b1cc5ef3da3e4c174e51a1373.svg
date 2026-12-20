@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>possession</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="40" y="33" width="49" height="47" rx="4" fill="#78a6b3"/>
+  <path d="M40 47 H89 M63 33 V80" fill="none"/>
+  <path d="M68 43 L85 44 L104 58 L94 72 L76 58Z" fill="#e5b35c"/>
+  <circle cx="86" cy="51" r="2.2" fill="#24483f"/>
+  <path d="M18 82 L30 67 Q35 63 43 66 L58 73 Q63 77 60 81 L42 79 L55 87 Q60 91 57 97 Q52 104 45 99 L32 91 L23 95Z" fill="#fff5df"/>
+  <path d="M110 82 L98 67 Q94 63 85 66 L70 73 Q65 77 68 81 L86 79 L73 87 Q68 91 71 97 Q76 104 83 99 L96 91 L105 95Z" fill="#fff5df"/>
+</svg>

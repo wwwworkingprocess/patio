@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>loneliness</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M14 88 H110 M25 88 V104 M100 88 V104" fill="#a77c57"/>
+  <rect x="18" y="67" width="91" height="9" rx="2" fill="#a77c57"/>
+  <rect x="15" y="80" width="96" height="8" rx="2" fill="#a77c57"/>
+  <circle cx="36" cy="54" r="8" fill="#fff5df"/>
+  <path d="M27 64 Q32 59 42 64 L51 79 H30Z" fill="#78a6b3"/>
+  <path d="M43 81 L47 99 H57 M31 81 L31 98 H24 M17 47 H27 M82 38 Q91 31 100 38" fill="none"/>
+</svg>

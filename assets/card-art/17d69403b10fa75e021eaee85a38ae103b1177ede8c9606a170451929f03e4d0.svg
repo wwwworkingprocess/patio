@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>emigrate</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M16 69 L16 46 L32 31 L47 46 V69Z" fill="#a77c57"/>
+  <rect x="28" y="51" width="9" height="18" rx="1" fill="#fff5df"/>
+  <path d="M82 69 L82 46 L98 31 L113 46 V69Z" fill="#78a6b3"/>
+  <rect x="96" y="51" width="9" height="18" rx="1" fill="#fff5df"/>
+  <path d="M42 86 H94 M85 78 L95 86 L85 94" fill="none"/>
+  <rect x="50" y="85" width="28" height="20" rx="4" fill="#e5b35c"/>
+  <path d="M57 84 V78 H71 V84" fill="#fff5df"/>
+  <path d="M55 90 V102 M74 90 V102" fill="none"/>
+</svg>

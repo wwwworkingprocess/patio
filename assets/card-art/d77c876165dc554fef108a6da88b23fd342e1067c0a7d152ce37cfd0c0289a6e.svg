@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>danger</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M64 18 Q67 18 70 24 L112 97 Q115 105 107 106 H21 Q13 105 17 97 L58 24 Q61 18 64 18Z" fill="#e5b35c"/>
+  <path d="M56 43 L73 43 L74 62 L58 66Z" fill="#c97b65"/>
+  <path d="M44 88 L84 88 L72 74 L64 81 L56 71Z" fill="#a77c57"/>
+  <path d="M46 56 L39 69 M80 58 L87 70" fill="none"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M44 53 h23 v17 l18 29 q1 7 -9 7 H34 q-10 0 -8 -7 l18 -29Z" fill="#fff5df"/>
+  <path d="M37 87 Q56 92 74 87 L82 101 H29Z" fill="#78a6b3"/>
+  <circle cx="58" cy="34" r="5" fill="#c97b65"/>
+  <ellipse cx="58" cy="34" rx="20" ry="8" fill="none"/>
+  <path d="M45 50 Q43 31 67 17 M50 18 Q72 27 72 46" fill="none"/>
+  <path d="M91 70 v37 m-3 -5 h23 M91 82 h14" fill="none"/>
+</svg>

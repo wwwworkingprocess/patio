@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>fisher</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="37" cy="51" r="10" fill="#fff5df"/>
+  <path d="M19 87 Q19 65 37 65 Q55 65 55 87 Z" fill="#78a6b3"/>
+  <path d="M21 40 Q22 24 41 26 Q51 28 53 40Z" fill="#e5b35c"/>
+  <path d="M16 40 H58 M45 72 L93 27 Q104 51 99 85 M50 80 L71 64" fill="none"/>
+  <path d="M79 92 Q88 84 101 91 L112 85 V103 L101 97 Q88 104 79 92Z" fill="#78a6b3"/>
+  <circle cx="86" cy="92" r="2.2" fill="#24483f"/>
+  <path d="M15 100 Q24 94 33 100 T51 100 T69 100 T87 100 T105 100 T123 100" fill="none"/>
+</svg>

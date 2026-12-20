@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>century</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="18" y="28" width="92" height="71" rx="7" fill="#fff5df"/>
+  <rect x="18" y="28" width="92" height="16" rx="6" fill="#78a6b3"/>
+  <path d="M33 23 V35 M94 23 V35 M30 88 H98" fill="none"/>
+  <path d="M33 63 L43 55 V79 M33 79 H51" fill="none"/>
+  <rect x="56" y="56" width="15" height="24" rx="6" fill="#e5b35c"/>
+  <rect x="78" y="56" width="15" height="24" rx="6" fill="#e5b35c"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>piano</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="19" y="27" width="90" height="58" rx="3" fill="#a77c57"/>
+  <rect x="24" y="65" width="80" height="22" rx="2" fill="#fff5df"/>
+  <rect x="29" y="35" width="70" height="22" rx="2" fill="#e5b35c"/>
+  <path d="M34 67 V86 M45 67 V86 M56 67 V86 M67 67 V86 M78 67 V86 M89 67 V86" fill="none"/>
+  <rect x="32" y="66" width="5" height="12" rx="1" fill="#24483f"/>
+  <rect x="43" y="66" width="5" height="12" rx="1" fill="#24483f"/>
+  <rect x="65" y="66" width="5" height="12" rx="1" fill="#24483f"/>
+  <rect x="76" y="66" width="5" height="12" rx="1" fill="#24483f"/>
+  <rect x="87" y="66" width="5" height="12" rx="1" fill="#24483f"/>
+  <path d="M28 87 V103 H36 V87 M93 87 V103 H101 V87" fill="#a77c57"/>
+</svg>

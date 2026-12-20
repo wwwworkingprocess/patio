@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>escape</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M18 32 H61 V95 H18Z" fill="#a77c57"/>
+  <path d="M24 36 L49 45 V99 L24 95Z" fill="#78a6b3"/>
+  <circle cx="44" cy="65" r="2.2" fill="#24483f"/>
+  <circle cx="79" cy="48" r="8" fill="#fff5df"/>
+  <path d="M73 59 L87 65 L77 83 L66 76Z" fill="#e5b35c"/>
+  <path d="M76 61 L66 57 L60 62 M86 67 L96 66 L103 60 M75 81 L90 88 L103 82 M69 78 L60 90 L50 92 M86 106 H113 M106 99 L114 106 L106 113" fill="none"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>trade</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="18" y="94" width="93" height="10" rx="3" fill="#a77c57"/>
+  <rect x="27" y="55" width="29" height="28" rx="3" fill="#78a6b3"/>
+  <path d="M27 65 H56 M41 55 V82" fill="none"/>
+  <circle cx="89" cy="58" r="11" fill="#e5b35c"/>
+  <circle cx="96" cy="73" r="10" fill="#e5b35c"/>
+  <path d="M31 35 H95 M87 28 L95 35 L87 42 M96 85 H62 M70 79 L62 85 L70 92" fill="none"/>
+</svg>

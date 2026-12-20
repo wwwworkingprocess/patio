@@ -1,0 +1,1 @@
+import{a as e,t}from"./learning-runtime-CuWejY9W.js";var n=e;self.onmessage=async e=>{try{await t(),await(await import(`./lexicon-engine-CLOloucx.js`)).handleLexicalMessage(e)}catch(t){self.postMessage({id:e.data.id,error:t instanceof Error?t.message:`lexicon_failed`})}};export{n as t};

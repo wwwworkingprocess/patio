@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>hunter</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="38" cy="47" r="10" fill="#fff5df"/>
+  <path d="M20 83 Q20 61 38 61 Q56 61 56 83 Z" fill="#78a6b3"/>
+  <path d="M23 36 Q29 20 43 22 Q51 23 56 35Z" fill="#7da38d"/>
+  <path d="M18 36 H60" fill="none"/>
+  <rect x="40" y="57" width="34" height="11" rx="3" fill="#a77c57"/>
+  <circle cx="59" cy="62" r="8" fill="#78a6b3"/>
+  <circle cx="73" cy="61" r="7" fill="#78a6b3"/>
+  <path d="M93 73 Q86 64 92 62 Q99 63 98 71Z M100 72 Q102 64 107 67 Q109 73 104 77Z M81 94 Q75 85 82 83 Q88 85 86 92Z M89 94 Q93 85 98 90 Q98 97 93 100Z" fill="#a77c57"/>
+  <path d="M26 84 L28 105 M47 84 L55 104" fill="none"/>
+</svg>

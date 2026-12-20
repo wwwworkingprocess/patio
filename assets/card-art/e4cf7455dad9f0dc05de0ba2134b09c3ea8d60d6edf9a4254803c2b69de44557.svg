@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>fall</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M13 91 H46 V105 H114 V113 H13Z" fill="#a77c57"/>
+  <circle cx="62" cy="39" r="9" fill="#fff5df"/>
+  <path d="M58 52 L47 62 L70 78 L83 68Z" fill="#78a6b3"/>
+  <path d="M57 54 L73 48 L89 52 M49 61 L34 64 L23 58 M68 78 L86 85 L99 79 M72 77 L72 92 L88 99 M112 41 V66 M106 58 L112 66 L118 58" fill="none"/>
+</svg>

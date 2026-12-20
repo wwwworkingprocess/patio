@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>cure</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="39" cy="54" r="10" fill="#fff5df"/>
+  <path d="M21 90 Q21 68 39 68 Q57 68 57 90 Z" fill="#78a6b3"/>
+  <path d="M34 65 H44 V74 H53 V84 H44 V93 H34 V84 H25 V74 H34Z" fill="#78a6b3"/>
+  <path d="M25 71 V108 M113 95 V108" fill="none"/>
+  <rect x="25" y="95" width="88" height="10" rx="3" fill="#a77c57"/>
+  <circle cx="83" cy="72" r="10" fill="#fff5df"/>
+  <path d="M54 94 Q57 80 78 81 H99 V95Z" fill="#7da38d"/>
+  <path d="M52 78 L67 69 M43 39 L46 32" fill="none"/>
+  <rect x="84" y="25" width="26" height="23" rx="4" fill="#fff5df"/>
+  <path d="M92 36 H102 M97 31 V41" fill="none"/>
+</svg>

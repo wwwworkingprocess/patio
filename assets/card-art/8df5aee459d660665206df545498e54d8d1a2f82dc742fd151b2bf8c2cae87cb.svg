@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>transform</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M16 33 H45 L53 43 V95 H16Z" fill="#fff5df"/>
+  <path d="M45 33 V44 H53" fill="#78a6b3"/>
+  <path d="M22 55 H45 M22 65 H45 M22 75 H38 M57 64 H72 M65 57 L72 64 L65 71" fill="none"/>
+  <path d="M79 77 L71 51 L90 62 L101 39 L112 46 L105 52 L108 77 L94 91Z" fill="#78a6b3"/>
+  <path d="M80 76 L89 62 L101 70 L93 87Z" fill="#e5b35c"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>chess</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M20 83 L99 83 L112 108 H13Z" fill="#fff5df"/>
+  <path d="M30 83 H43 L38 95 H24Z M57 83 H70 L71 95 H55Z M86 83 H98 L106 95 H89Z M38 95 H55 L53 107 H34Z M71 95 H89 L93 107 H72Z" fill="#a77c57"/>
+  <path d="M41 79 H89 L82 68 Q70 56 81 40 Q72 24 62 25 L55 17 L51 33 L35 51 L43 62 L60 52 Q61 65 46 71Z" fill="#c97b65"/>
+  <circle cx="57" cy="39" r="2.2" fill="#24483f"/>
+</svg>

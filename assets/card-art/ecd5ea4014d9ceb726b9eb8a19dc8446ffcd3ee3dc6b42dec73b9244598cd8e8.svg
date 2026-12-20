@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>ball</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="64" cy="64" r="43" fill="#e5b35c"/>
+  <path d="M44 26 Q52 45 64 64 Q76 87 82 103 Q99 96 105 80 Q79 72 64 64 Q45 52 23 54 Q25 36 44 26Z" fill="#c97b65"/>
+  <path d="M24 76 Q46 74 64 64 Q78 51 96 39 Q104 48 105 57 Q81 60 64 64 Q53 76 47 103 Q30 94 24 76Z" fill="#78a6b3"/>
+</svg>

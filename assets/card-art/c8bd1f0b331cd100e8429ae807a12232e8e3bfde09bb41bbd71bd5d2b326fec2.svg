@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>temporary</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="23" y="32" width="82" height="68" rx="6" fill="#fff5df"/>
+  <rect x="23" y="32" width="82" height="17" rx="5" fill="#78a6b3"/>
+  <path d="M43 24 V39 M85 24 V39 M36 59 H91 M36 72 H91 M36 85 H91 M49 55 V89 M63 55 V89 M77 55 V89" fill="none"/>
+  <path d="M49 72 H77 V85 H49Z" fill="#e5b35c"/>
+  <path d="M49 104 V109 H77 V104" fill="none"/>
+</svg>

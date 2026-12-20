@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>summer</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="91" cy="35" r="16" fill="#e5b35c"/>
+  <path d="M91 12 V17 M91 54 V59 M66 35 H70 M111 35 H118 M108 18 L113 13 M74 18 L68 13" fill="none"/>
+  <path d="M20 92 Q35 83 57 89 Q71 83 104 90 Q118 98 113 105 H16 Q12 98 20 92Z" fill="#e5b35c"/>
+  <path d="M16 69 Q19 43 47 40 Q75 40 83 68 Q68 61 61 71 Q50 63 39 72 Q27 63 16 69Z" fill="#c97b65"/>
+  <path d="M47 40 Q37 53 39 71 M47 40 Q56 48 61 71 M49 69 V100 M66 101 H101" fill="none"/>
+</svg>

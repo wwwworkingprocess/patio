@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>daydream</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M13 92 Q5 69 19 54 Q33 42 48 61 L51 72 L59 77 L51 82 L51 89 Q49 98 39 98 L38 109 H15Z" fill="#e5b35c"/>
+  <circle cx="47" cy="69" r="2.2" fill="#24483f"/>
+  <circle cx="60" cy="56" r="4" fill="#fff5df"/>
+  <circle cx="69" cy="46" r="6" fill="#fff5df"/>
+  <path d="M64 27 Q61 17 74 16 Q81 6 92 15 Q108 10 113 23 Q123 28 117 40 Q115 48 101 47 Q83 53 69 44 Q61 40 64 27Z" fill="#fff5df"/>
+  <path d="M75 35 H109 L104 40 H81Z" fill="#a77c57"/>
+  <path d="M91 19 V34 H79Z" fill="#78a6b3"/>
+  <path d="M95 26 L102 34 H95" fill="none"/>
+</svg>

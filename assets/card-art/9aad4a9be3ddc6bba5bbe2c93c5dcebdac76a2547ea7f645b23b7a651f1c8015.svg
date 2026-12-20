@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>pastry chef</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="54" cy="58" r="10" fill="#fff5df"/>
+  <path d="M36 94 Q36 72 54 72 Q72 72 72 94 Z" fill="#78a6b3"/>
+  <path d="M37 50 L34 40 Q23 37 29 26 Q35 20 43 24 Q46 13 56 16 Q65 16 69 25 Q80 21 84 31 Q87 39 75 42 L72 50Z" fill="#fff5df"/>
+  <path d="M38 43 H72" fill="#e5b35c"/>
+  <rect x="74" y="86" width="35" height="17" rx="3" fill="#c97b65"/>
+  <path d="M74 89 Q80 80 86 88 T98 88 T110 88" fill="#fff5df"/>
+  <circle cx="91" cy="82" r="4" fill="#c97b65"/>
+  <path d="M50 75 L54 84 L60 75 M71 106 H113" fill="none"/>
+</svg>

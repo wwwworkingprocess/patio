@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>hinder</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M13 101 H114" fill="#a77c57"/>
+  <circle cx="42" cy="80" r="19" fill="#78a6b3"/>
+  <circle cx="42" cy="80" r="6" fill="#fff5df"/>
+  <path d="M42 62 V74 M25 80 H36 M42 86 V98 M48 80 H60 M15 56 H60 L53 49 M60 56 L53 63" fill="none"/>
+  <path d="M74 48 H108 L114 63 H68Z" fill="#c97b65"/>
+  <rect x="71" y="63" width="40" height="10" rx="2" fill="#e5b35c"/>
+  <path d="M76 74 V100 M107 74 V100 M77 64 L86 73 M94 64 L103 73" fill="none"/>
+</svg>

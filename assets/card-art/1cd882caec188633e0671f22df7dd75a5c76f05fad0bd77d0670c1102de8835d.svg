@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>smile</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="64" cy="64" r="41" fill="#e5b35c"/>
+  <ellipse cx="42" cy="70" rx="7" ry="4" fill="#c97b65"/>
+  <ellipse cx="86" cy="70" rx="7" ry="4" fill="#c97b65"/>
+  <path d="M43 55 Q49 48 55 55 M73 55 Q79 48 85 55" fill="none"/>
+  <path d="M45 72 Q64 90 83 72 Q78 95 64 95 Q48 95 45 72Z" fill="#fff5df"/>
+  <path d="M51 79 Q65 84 78 79" fill="none"/>
+</svg>

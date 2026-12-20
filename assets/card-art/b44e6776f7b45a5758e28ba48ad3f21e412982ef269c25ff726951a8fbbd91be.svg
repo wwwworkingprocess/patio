@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>sterilize</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="17" y="63" width="94" height="40" rx="5" fill="#78a6b3"/>
+  <rect x="25" y="72" width="62" height="23" rx="5" fill="#fff5df"/>
+  <path d="M36 86 L58 78 L76 84 L56 89Z" fill="#7da38d"/>
+  <circle cx="98" cy="79" r="4" fill="#e5b35c"/>
+  <path d="M93 91 H102 M36 54 Q27 46 36 38 Q44 30 36 22 M58 54 Q49 46 58 38 Q66 30 58 22 M80 54 Q71 46 80 38 Q88 30 80 22" fill="none"/>
+</svg>

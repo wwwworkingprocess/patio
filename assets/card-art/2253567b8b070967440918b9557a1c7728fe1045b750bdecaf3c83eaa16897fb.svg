@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>soon</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="64" cy="66" r="37" fill="#fff5df"/>
+  <path d="M64 66 V38 M64 66 L92 66" fill="none"/>
+  <path d="M64 66 L45 35 Q54 29 64 29Z" fill="#e5b35c"/>
+  <path d="M64 65 V35 M64 65 L81 75 M40 47 L44 44 M30 70 H36 M61 95 V101 M90 67 H97 M54 18 Q75 12 87 23 M78 23 L87 24 L87 16" fill="none"/>
+</svg>

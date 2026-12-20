@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>park</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M18 94 H113 L106 32 H30Z" fill="#fff5df"/>
+  <path d="M18 94 L31 32 M113 94 L106 32 M29 84 H104" fill="none"/>
+  <path d="M46 47 L51 36 H79 L86 47 L90 54 V74 H41 V54Z" fill="#78a6b3"/>
+  <rect x="49" y="40" width="32" height="10" rx="3" fill="#fff5df"/>
+  <rect x="45" y="59" width="42" height="12" rx="3" fill="#7da38d"/>
+  <circle cx="52" cy="66" r="2.2" fill="#24483f"/>
+  <circle cx="80" cy="66" r="2.2" fill="#24483f"/>
+  <path d="M66 15 V29 M59 22 L66 29 L73 22" fill="none"/>
+</svg>

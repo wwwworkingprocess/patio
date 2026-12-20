@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>blood</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M64 15 Q55 34 39 51 Q26 67 30 83 Q35 109 64 112 Q93 109 98 83 Q102 67 89 51 Q73 34 64 15Z" fill="#c97b65"/>
+  <path d="M48 69 Q42 84 55 93" fill="#fff5df"/>
+  <path d="M45 98 Q60 110 79 100" fill="none"/>
+</svg>

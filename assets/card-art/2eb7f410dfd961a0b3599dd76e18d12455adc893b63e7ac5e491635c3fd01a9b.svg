@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>health</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="22" y="32" width="84" height="66" rx="8" fill="#fff5df"/>
+  <rect x="50" y="22" width="28" height="16" rx="4" fill="#78a6b3"/>
+  <path d="M64 75 Q44 62 51 55 Q58 49 64 57 Q70 49 77 55 Q84 62 64 75Z" fill="#c97b65"/>
+  <path d="M30 66 H43 L49 57 L57 77 L65 62 L72 66 H98" fill="#fff5df"/>
+  <path d="M34 87 H46 M83 87 H96" fill="none"/>
+</svg>

@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": 1,
+  "authority": "source_checked_editorial_proposals",
+  "parentReleaseId": "attribute-corrections-1:5346bf97d2f4be661b7a47d778d0c49d4f342c74e71ce1d5de5cc915b713a2ff",
+  "effectiveAt": "2026-12-12T11:38:33.358Z",
+  "entries": [
+    {
+      "decisionId": "semantic-attribute-v5:ch04-s01-087",
+      "targetId": "reading:ch04-s01-087:873897ea720754c6",
+      "sourceId": "ch04-s01-087",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "el paquete",
+        "hu": "csomag",
+        "en": "package"
+      },
+      "groupIds": ["functional:giving-receiving"],
+      "semanticAuthorizationId": "learning-entry-v2:211a907be416435ee2864a1f2cd2d332",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ch06-s00-106",
+      "targetId": "reading:ch06-s00-106:020a24c0c3020597",
+      "sourceId": "ch06-s00-106",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "el cabello",
+        "hu": "haj",
+        "en": "hair"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:body-parts"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:2095786b3607ca081d3ca87303c053a5",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ch06-s00-109",
+      "targetId": "reading:ch06-s00-109:0f4f0941de5b3933",
+      "sourceId": "ch06-s00-109",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "el diente",
+        "hu": "fog",
+        "en": "tooth"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:pluralizable-everyday-nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:body-parts"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:1939f637a15ec1b5a3550ad512ae9ce7",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ch06-s00-110",
+      "targetId": "reading:ch06-s00-110:a8bc0c8cf72f9236",
+      "sourceId": "ch06-s00-110",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "la mano",
+        "hu": "kéz",
+        "en": "hand"
+      },
+      "groupIds": [
+        "linguistic:feminine-nouns",
+        "linguistic:nouns",
+        "linguistic:pluralizable-everyday-nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:body-parts"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:26381ffa2dfe5d520a1fd09052636e70",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ch06-s01-116",
+      "targetId": "reading:ch06-s01-116:a100ac112c31a804",
+      "sourceId": "ch06-s01-116",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "himno",
+        "hu": "himnusz",
+        "en": "anthem"
+      },
+      "groupIds": ["linguistic:masculine-nouns", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:05a55c9afccee111d86e645eb4c8350d",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ch10-s00-091",
+      "targetId": "reading:ch10-s00-091:7bfa55d10c0be935",
+      "sourceId": "ch10-s00-091",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "vals",
+        "hu": "valcer",
+        "en": "waltz"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:0117c209db1e97c4b78d2dbed5a2d9f1",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ch11-s00-129",
+      "targetId": "reading:ch11-s00-129:7d041441a6e987e5",
+      "sourceId": "ch11-s00-129",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "naturalista",
+        "hu": "naturalista",
+        "en": "naturalist"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:2058c1f335c7e7f0dfcf4256dcd8b73a",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ch11-s00-146",
+      "targetId": "reading:ch11-s00-146:a036a0a0c8be8846",
+      "sourceId": "ch11-s00-146",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "petróleo",
+        "hu": "kőolaj",
+        "en": "petroleum"
+      },
+      "groupIds": ["linguistic:masculine-nouns", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:76854685743fd7345439c1f86a1c0850",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:ii1-122",
+      "targetId": "reading:ii1-122:0b552f3143f36584",
+      "sourceId": "ii1-122",
+      "chapterReleaseId": "ch02-v2:b39c6aad4ee488f74741788651d3d8442b14e3225f47d4436d9d5ed71bef20ba",
+      "expectedText": {
+        "es": "escalera de entrada",
+        "hu": "bejárati lépcső",
+        "en": "entrance steps"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:buildings-and-parts"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:0a3801edf4116b499850b52403c8f935",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-emigrate-r1",
+      "targetId": "sup-reading:ext-es-emigrate-r1",
+      "sourceId": "sup:ext-es-emigrate-r1",
+      "chapterReleaseId": "patio-supplemental-1:2c466588df9eed98945c22004af173dc1433e2876b02f8053d86cd5cdde8b443",
+      "expectedText": {
+        "es": "emigrar",
+        "hu": "kivándorol",
+        "en": "emigrate"
+      },
+      "groupIds": [
+        "functional:entry-exit",
+        "functional:movement-and-direction",
+        "linguistic:motion-verbs",
+        "linguistic:verbs"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:07f6721321207c0a68d70cfc9dcf759b",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-enmity-envy-r1",
+      "targetId": "sup-reading:ext-es-enmity-envy-r1",
+      "sourceId": "sup:ext-es-enmity-envy-r1",
+      "chapterReleaseId": "patio-supplemental-1:fc2cef98050ed1670d48461bcc1c810c7a1d3e5b8103bc13e7aa1975e5e5db53",
+      "expectedText": {
+        "es": "envidia",
+        "hu": "irigység",
+        "en": "envy"
+      },
+      "groupIds": [
+        "functional:emotions-and-reactions",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:085a7280dbf96206ca838a6e9cedb6c2",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-fame-r1",
+      "targetId": "sup-reading:ext-es-fame-r1",
+      "sourceId": "sup:ext-es-fame-r1",
+      "chapterReleaseId": "patio-supplemental-1:5ce9babbc7fe226fcac2cee4f7d24c81c864fa34c5d3cbf7d78585713ed7d058",
+      "expectedText": {
+        "es": "fama",
+        "hu": "hírnév",
+        "en": "fame"
+      },
+      "groupIds": [
+        "functional:social-interaction",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:1b29d02d4c1380eebb6b61d0dbc93e80",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-hunger-r1",
+      "targetId": "sup-reading:ext-es-hunger-r1",
+      "sourceId": "sup:ext-es-hunger-r1",
+      "chapterReleaseId": "patio-supplemental-1:29270f7851927f6d1fda82d4a8a2ecf6992f2d649ab877b4ca17ea1cef816976",
+      "expectedText": {
+        "es": "hambre",
+        "hu": "éhség",
+        "en": "hunger"
+      },
+      "groupIds": [
+        "functional:eating-drinking",
+        "linguistic:nouns",
+        "thematic:health-and-body"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:14b0a23713a983a888db4bc700b7087d",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-lazy-feeling-r1",
+      "targetId": "sup-reading:ext-es-lazy-feeling-r1",
+      "sourceId": "sup:ext-es-lazy-feeling-r1",
+      "chapterReleaseId": "patio-supplemental-1:87690226445fb3fe3f527d8c579e81dc89858d62dae1ff59ff1ecf098d1f1d2f",
+      "expectedText": {
+        "es": "pereza",
+        "hu": "lustaság",
+        "en": "laziness"
+      },
+      "groupIds": [
+        "functional:emotions-and-reactions",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:29a450f9282a5334d3b01cbe5d951175",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-mummy-r1",
+      "targetId": "sup-reading:ext-es-mummy-r1",
+      "sourceId": "sup:ext-es-mummy-r1",
+      "chapterReleaseId": "patio-supplemental-1:ad88f8a982561de70406da2c213beb3da6259c72cb431782a45c221c674c9ee6",
+      "expectedText": {
+        "es": "momia",
+        "hu": "múmia",
+        "en": "mummy"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:time-and-calendar"],
+      "semanticAuthorizationId": "learning-entry-v2:1823cd95eea0aa8c26fae6334c8b7cf4",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-palatable-taste-r1",
+      "targetId": "sup-reading:ext-es-palatable-taste-r1",
+      "sourceId": "sup:ext-es-palatable-taste-r1",
+      "chapterReleaseId": "patio-supplemental-1:283d7c85c688dfb8f9ed78cf483a68f555c4e1727a9ea29ad398be74d4e1751f",
+      "expectedText": {
+        "es": "sabor",
+        "hu": "íz",
+        "en": "flavor"
+      },
+      "groupIds": [
+        "functional:attention-and-perception",
+        "linguistic:nouns",
+        "thematic:foods"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:0d5cea7f542bca3e671c64777f9e9768",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-posterior-r1",
+      "targetId": "sup-reading:ext-es-posterior-r1",
+      "sourceId": "sup:ext-es-posterior-r1",
+      "chapterReleaseId": "patio-supplemental-1:d9e71927172ee55479bb62d193ca39c1f4e9a7ed430c4cda33c5e8edc97a3e21",
+      "expectedText": {
+        "es": "posterior",
+        "hu": "későbbi",
+        "en": "subsequent"
+      },
+      "groupIds": ["functional:time-relations", "linguistic:adjectives"],
+      "semanticAuthorizationId": "learning-entry-v2:31d7434d60a24f7f8b820701cfa920d3",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-risk-r1",
+      "targetId": "sup-reading:ext-es-risk-r1",
+      "sourceId": "sup:ext-es-risk-r1",
+      "chapterReleaseId": "patio-supplemental-1:8824ea74a8a6a3756d4a9fae704a31c180922ca7fc5146b2820c013b0e8f3275",
+      "expectedText": {
+        "es": "riesgo",
+        "hu": "kockázat",
+        "en": "risk"
+      },
+      "groupIds": [
+        "functional:choice-and-preference",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:48ca38b8c2cc64fc63ab8217d13242a3",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-sharpen-r1",
+      "targetId": "sup-reading:ext-es-sharpen-r1",
+      "sourceId": "sup:ext-es-sharpen-r1",
+      "chapterReleaseId": "patio-supplemental-1:881ded4f3ff37a0961c59721a71acc38dca17ac90905f43f85215d17f8808283",
+      "expectedText": {
+        "es": "afilar",
+        "hu": "megélez",
+        "en": "sharpen"
+      },
+      "groupIds": ["linguistic:change-of-state-verbs", "linguistic:verbs"],
+      "semanticAuthorizationId": "learning-entry-v2:03fd771bb011e8f36e3a9fc621cc4ede",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-thank-r1",
+      "targetId": "sup-reading:ext-es-thank-r1",
+      "sourceId": "sup:ext-es-thank-r1",
+      "chapterReleaseId": "patio-supplemental-1:e8ad321d8ceb1534af3e8d0b3537ec3465e58475ea19ff86836ebe89feb21130",
+      "expectedText": {
+        "es": "agradecer",
+        "hu": "megköszön",
+        "en": "thank"
+      },
+      "groupIds": ["functional:social-interaction", "linguistic:verbs"],
+      "semanticAuthorizationId": "learning-entry-v2:31ae9312be918dfb459ab36a8ef73b01",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-es-thirst-r1",
+      "targetId": "sup-reading:ext-es-thirst-r1",
+      "sourceId": "sup:ext-es-thirst-r1",
+      "chapterReleaseId": "patio-supplemental-1:58c5d1c8751e155d25ddef4ee6a5420676d562ad57165ecc9571f56cdb706478",
+      "expectedText": {
+        "es": "sed",
+        "hu": "szomjúság",
+        "en": "thirst"
+      },
+      "groupIds": [
+        "functional:eating-drinking",
+        "linguistic:nouns",
+        "thematic:health-and-body"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:07ac4ea97c43bee808b6c31bc6b8664c",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-aesthetics-r1",
+      "targetId": "sup-reading:ext-hu-aesthetics-r1",
+      "sourceId": "sup:ext-hu-aesthetics-r1",
+      "chapterReleaseId": "patio-supplemental-1:ddb76adc9c08e89d1f400be250ca5b5cb3d9cf864d6c96aee592caa94a0adc32",
+      "expectedText": {
+        "es": "estética",
+        "hu": "esztétika",
+        "en": "aesthetics"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:30572c80a83094f3774d53da5b9c10df",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-alliance-r1",
+      "targetId": "sup-reading:ext-hu-alliance-r1",
+      "sourceId": "sup:ext-hu-alliance-r1",
+      "chapterReleaseId": "patio-supplemental-1:9dde75f32c9747d19b4f0aaa57e6f03e7985e119730384a74ce6dece9bd9ce49",
+      "expectedText": {
+        "es": "alianza",
+        "hu": "szövetség",
+        "en": "alliance"
+      },
+      "groupIds": [
+        "functional:social-interaction",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:1bacab6521089cf2a9a994477ac855d3",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-atomic-r1",
+      "targetId": "sup-reading:ext-hu-atomic-r1",
+      "sourceId": "sup:ext-hu-atomic-r1",
+      "chapterReleaseId": "patio-supplemental-1:cb9729b2b4ff551ae0ccee54ddad9cc9c7c73d6f22543fd0aff9b2e524622e48",
+      "expectedText": {
+        "es": "átomo",
+        "hu": "atom",
+        "en": "atom"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:11c542551ffa25cdd7632433e5bb00d7",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-ball-r1",
+      "targetId": "sup-reading:ext-hu-ball-r1",
+      "sourceId": "sup:ext-hu-ball-r1",
+      "chapterReleaseId": "patio-supplemental-1:6cae8133384a544403a9393eb0cfebc547da5cc3f7e5a86db83891f891908524",
+      "expectedText": {
+        "es": "pelota",
+        "hu": "labda",
+        "en": "ball"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:play-and-childhood"],
+      "semanticAuthorizationId": "learning-entry-v2:02f2c798ae9c3b23d7f5b8d8ac5ed374",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-basket-r1",
+      "targetId": "sup-reading:ext-hu-basket-r1",
+      "sourceId": "sup:ext-hu-basket-r1",
+      "chapterReleaseId": "patio-supplemental-1:0c9cecd4838efa147797e878069cd6e50bc0a1b74a8cc852a5767f71df2d61ef",
+      "expectedText": {
+        "es": "cesta",
+        "hu": "kosár",
+        "en": "basket"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:household-objects"],
+      "semanticAuthorizationId": "learning-entry-v2:0a51df9905185e2ebcdc47a450f83ca4",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-billiards-r1",
+      "targetId": "sup-reading:ext-hu-billiards-r1",
+      "sourceId": "sup:ext-hu-billiards-r1",
+      "chapterReleaseId": "patio-supplemental-1:a4ae07764f1001832e404c53af079d2ae96c2df48c79497fa2896bb6869daf5a",
+      "expectedText": {
+        "es": "billar",
+        "hu": "biliárd",
+        "en": "billiards"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:play-and-childhood"],
+      "semanticAuthorizationId": "learning-entry-v2:3399d1b06d0ad455dd5a9192f6a176d6",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-blood-r1",
+      "targetId": "sup-reading:ext-hu-blood-r1",
+      "sourceId": "sup:ext-hu-blood-r1",
+      "chapterReleaseId": "patio-supplemental-1:3ead4d704232c390624ddfab5e12698f341c824718e4b2c2a06b6ee5d6cbff7a",
+      "expectedText": {
+        "es": "sangre",
+        "hu": "vér",
+        "en": "blood"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "thematic:body-parts",
+        "thematic:health-and-body"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:14840f8cdd8469e57a25caaaabfb0cb7",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-boredom-r1",
+      "targetId": "sup-reading:ext-hu-boredom-r1",
+      "sourceId": "sup:ext-hu-boredom-r1",
+      "chapterReleaseId": "patio-supplemental-1:ef252f9ee19776afc621575cd2ec7451c0f27599d3262bfa597a384a015fce32",
+      "expectedText": {
+        "es": "aburrimiento",
+        "hu": "unalom",
+        "en": "boredom"
+      },
+      "groupIds": [
+        "functional:emotions-and-reactions",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:1eb5afe59ea831d2a6078b5eba1b99e3",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-brush-r1",
+      "targetId": "sup-reading:ext-hu-brush-r1",
+      "sourceId": "sup:ext-hu-brush-r1",
+      "chapterReleaseId": "patio-supplemental-1:3b4dad12b3a4c837638d14c8d30ac1b8dd62c72cff55c5063da1b6c809214e95",
+      "expectedText": {
+        "es": "cepillo",
+        "hu": "kefe",
+        "en": "brush"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:household-objects"],
+      "semanticAuthorizationId": "learning-entry-v2:34abf39adf4993edd0157e03a53f134d",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-chess-r1",
+      "targetId": "sup-reading:ext-hu-chess-r1",
+      "sourceId": "sup:ext-hu-chess-r1",
+      "chapterReleaseId": "patio-supplemental-1:00bfaeb30b6f83907bc40e72c0807dad17f3b1693c9449e33275400cbf8f5ae8",
+      "expectedText": {
+        "es": "ajedrez",
+        "hu": "sakk",
+        "en": "chess"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:play-and-childhood"],
+      "semanticAuthorizationId": "learning-entry-v2:1879075dbe1ea52497000921ab63830e",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-comfort-r1",
+      "targetId": "sup-reading:ext-hu-comfort-r1",
+      "sourceId": "sup:ext-hu-comfort-r1",
+      "chapterReleaseId": "patio-supplemental-1:226bd6cda6db474068d19b634e6e66feafcba847d19ec092bf8a5eb85a9300dd",
+      "expectedText": {
+        "es": "comodidad",
+        "hu": "kényelem",
+        "en": "comfort"
+      },
+      "groupIds": [
+        "linguistic:abstract-nouns",
+        "linguistic:nouns",
+        "thematic:home"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:1ae43265f7a1344700e358e751de78ed",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-complaint-r1",
+      "targetId": "sup-reading:ext-hu-complaint-r1",
+      "sourceId": "sup:ext-hu-complaint-r1",
+      "chapterReleaseId": "patio-supplemental-1:60aafbd4315b46116689e96ec04be3f1cf60bf36824eca17cf4b4edc6cec1f7f",
+      "expectedText": {
+        "es": "queja",
+        "hu": "panasz",
+        "en": "complaint"
+      },
+      "groupIds": ["functional:social-interaction", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:25e730089b7b2089831ec88cdc978aa9",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-constant-r1",
+      "targetId": "sup-reading:ext-hu-constant-r1",
+      "sourceId": "sup:ext-hu-constant-r1",
+      "chapterReleaseId": "patio-supplemental-1:05fcaf51e2b58806a8a73a6f074385c2c8c797ea2199f09b573f21f8ad150240",
+      "expectedText": {
+        "es": "constante",
+        "hu": "állandó",
+        "en": "constant"
+      },
+      "groupIds": ["functional:time-relations", "linguistic:adjectives"],
+      "semanticAuthorizationId": "learning-entry-v2:5852895fb9375e7faf51b2635b3f4df3",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-cool-r1",
+      "targetId": "sup-reading:ext-hu-cool-r1",
+      "sourceId": "sup:ext-hu-cool-r1",
+      "chapterReleaseId": "patio-supplemental-1:96dc86cbee8d5f1bc49819fb28333584a1a4fdaa9c605234a8bd3f80dd9e529d",
+      "expectedText": {
+        "es": "enfriar",
+        "hu": "hűt",
+        "en": "cool"
+      },
+      "groupIds": ["linguistic:change-of-state-verbs", "linguistic:verbs"],
+      "semanticAuthorizationId": "learning-entry-v2:076ae1667513d57844aba0c1fb827122",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-danger-r1",
+      "targetId": "sup-reading:ext-hu-danger-r1",
+      "sourceId": "sup:ext-hu-danger-r1",
+      "chapterReleaseId": "patio-supplemental-1:2e62b58a46e5bf2192ecb658308c1a7ee083312280a2773ba083c30d02076c12",
+      "expectedText": {
+        "es": "peligro",
+        "hu": "veszély",
+        "en": "danger"
+      },
+      "groupIds": [
+        "linguistic:abstract-nouns",
+        "linguistic:nouns",
+        "thematic:health-and-body"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:233811cae57427c360046f98acb03d7f",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-daydream-r1",
+      "targetId": "sup-reading:ext-hu-daydream-r1",
+      "sourceId": "sup:ext-hu-daydream-r1",
+      "chapterReleaseId": "patio-supplemental-1:2e464aec56e3107d7c1dc265cc4b5e63a9e9a70d47f3363a13f87fc6671968a9",
+      "expectedText": {
+        "es": "soñar despierto",
+        "hu": "álmodozik",
+        "en": "daydream"
+      },
+      "groupIds": ["functional:attention-and-perception", "linguistic:verbs"],
+      "semanticAuthorizationId": "learning-entry-v2:2ea66b25b5b719fed18bf31681372517",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-drawing-r1",
+      "targetId": "sup-reading:ext-hu-drawing-r1",
+      "sourceId": "sup:ext-hu-drawing-r1",
+      "chapterReleaseId": "patio-supplemental-1:daaedf07796786ba783cb11559e1981e30590d761368186611b71d05e15ed64a",
+      "expectedText": {
+        "es": "dibujo",
+        "hu": "rajz",
+        "en": "drawing"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:2b46a49bfb9fd7e6876544b3e6ecc352",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-fall-r1",
+      "targetId": "sup-reading:ext-hu-fall-r1",
+      "sourceId": "sup:ext-hu-fall-r1",
+      "chapterReleaseId": "patio-supplemental-1:fb21e110d20e470c7d74ec7182e93552ba8937a9f8df180935e88b3fa984f1a2",
+      "expectedText": {
+        "es": "caída",
+        "hu": "esés",
+        "en": "fall"
+      },
+      "groupIds": ["functional:movement-and-direction", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:3e9356b7a5bb84a67f2e889d6c0da76b",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-farewell-r1",
+      "targetId": "sup-reading:ext-hu-farewell-r1",
+      "sourceId": "sup:ext-hu-farewell-r1",
+      "chapterReleaseId": "patio-supplemental-1:8bd56c174d69ec6405931c10f17883a98391ba756a46bbe05934cf25051e41fa",
+      "expectedText": {
+        "es": "despedida",
+        "hu": "búcsú",
+        "en": "farewell"
+      },
+      "groupIds": ["functional:social-interaction", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:056a7180eeb47e6c54c67746bc49a819",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-frighten-r1",
+      "targetId": "sup-reading:ext-hu-frighten-r1",
+      "sourceId": "sup:ext-hu-frighten-r1",
+      "chapterReleaseId": "patio-supplemental-1:0e5f290e9a4520d150c72312b99a17d5d9d7fdbd7311277fea0bd08ad81ec63b",
+      "expectedText": {
+        "es": "asustar",
+        "hu": "ijeszt",
+        "en": "frighten"
+      },
+      "groupIds": ["functional:emotions-and-reactions", "linguistic:verbs"],
+      "semanticAuthorizationId": "learning-entry-v2:0f7bbd33549b33dcb3b789cbe38bd9a1",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-gratitude-r1",
+      "targetId": "sup-reading:ext-hu-gratitude-r1",
+      "sourceId": "sup:ext-hu-gratitude-r1",
+      "chapterReleaseId": "patio-supplemental-1:5cf01ae0ae244cc538867131e37799f5138b3fa543973839ea44a1a35088b95c",
+      "expectedText": {
+        "es": "gratitud",
+        "hu": "hála",
+        "en": "gratitude"
+      },
+      "groupIds": [
+        "functional:emotions-and-reactions",
+        "functional:social-interaction",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:407ab9283ff378d48c1fe3eef019987e",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-guard-r1",
+      "targetId": "sup-reading:ext-hu-guard-r1",
+      "sourceId": "sup:ext-hu-guard-r1",
+      "chapterReleaseId": "patio-supplemental-1:6c4be299dbd660d6c2f03203030be07945b268ecb3b994ed31d8f73fd8f50e01",
+      "expectedText": {
+        "es": "guardia",
+        "hu": "őr",
+        "en": "guard"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:2dacc6eb19beb2c2e281991aa52c30f2",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-health-r1",
+      "targetId": "sup-reading:ext-hu-health-r1",
+      "sourceId": "sup:ext-hu-health-r1",
+      "chapterReleaseId": "patio-supplemental-1:fd3360a802ab2615496b4a6971d6bec0afd73ff30d78b2e9d0e75e27a9e892d1",
+      "expectedText": {
+        "es": "salud",
+        "hu": "egészség",
+        "en": "health"
+      },
+      "groupIds": [
+        "linguistic:abstract-nouns",
+        "linguistic:nouns",
+        "thematic:health-and-body"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:293bf7cee803b877ad3af84616fdaeee",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-heat-r1",
+      "targetId": "sup-reading:ext-hu-heat-r1",
+      "sourceId": "sup:ext-hu-heat-r1",
+      "chapterReleaseId": "patio-supplemental-1:84d33b8d6a82c2278f9efc1573b00612832de2ffb9a9e1817195b5453e5d5600",
+      "expectedText": {
+        "es": "calor",
+        "hu": "hő",
+        "en": "heat"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:weather"],
+      "semanticAuthorizationId": "learning-entry-v2:112f8cf4215d599890a0b52f0437a25b",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-hinder-r1",
+      "targetId": "sup-reading:ext-hu-hinder-r1",
+      "sourceId": "sup:ext-hu-hinder-r1",
+      "chapterReleaseId": "patio-supplemental-1:d4e26d1cb27c6a675b7f69727e0477e4ac1b1ab53cfafde602d41df23a5a081d",
+      "expectedText": {
+        "es": "obstaculizar",
+        "hu": "akadályoz",
+        "en": "hinder"
+      },
+      "groupIds": [
+        "functional:instruction-and-action-start",
+        "linguistic:verbs"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:45a6f2185834cd1f740225aba55b3f4b",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-history-r1",
+      "targetId": "sup-reading:ext-hu-history-r1",
+      "sourceId": "sup:ext-hu-history-r1",
+      "chapterReleaseId": "patio-supplemental-1:74156c4c27a180a3923f020d455fec472e35cc0d2bdf64f9c04bdbd3a662c979",
+      "expectedText": {
+        "es": "historia",
+        "hu": "történelem",
+        "en": "history"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:time-and-calendar"],
+      "semanticAuthorizationId": "learning-entry-v2:0f777e63d3de330390b56f2c32dfe1bf",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-hump-r1",
+      "targetId": "sup-reading:ext-hu-hump-r1",
+      "sourceId": "sup:ext-hu-hump-r1",
+      "chapterReleaseId": "patio-supplemental-1:f3116b09844c9baa64260e2147fab08f7c86b05bb4dad0461e9f6f6b7d69d4ca",
+      "expectedText": {
+        "es": "joroba",
+        "hu": "púp",
+        "en": "hump"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:body-parts"],
+      "semanticAuthorizationId": "learning-entry-v2:5298c9d6a78defc5d802a7e483a75e84",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-hunter-r1",
+      "targetId": "sup-reading:ext-hu-hunter-r1",
+      "sourceId": "sup:ext-hu-hunter-r1",
+      "chapterReleaseId": "patio-supplemental-1:085f9a7a410316337e2bcbfe9ecba59777bfbcfab6c759e31ecc2513bcfadca9",
+      "expectedText": {
+        "es": "cazador",
+        "hu": "vadász",
+        "en": "hunter"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:50a08e30f90fc18373c72d0bd57d7f1c",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-neck-r1",
+      "targetId": "sup-reading:ext-hu-neck-r1",
+      "sourceId": "sup:ext-hu-neck-r1",
+      "chapterReleaseId": "patio-supplemental-1:41195d014ec436c8097e4b3bd8c98754e8188b4085744f6700cc4a5b83f67c7a",
+      "expectedText": {
+        "es": "cuello",
+        "hu": "nyak",
+        "en": "neck"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:body-parts"],
+      "semanticAuthorizationId": "learning-entry-v2:0441ce144523ff75b0a2e3fab8611d55",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-nerve-r1",
+      "targetId": "sup-reading:ext-hu-nerve-r1",
+      "sourceId": "sup:ext-hu-nerve-r1",
+      "chapterReleaseId": "patio-supplemental-1:d2e2a2434753d99380fec35602fb38ec08498addd76e599807820d89c4347ace",
+      "expectedText": {
+        "es": "nervio",
+        "hu": "ideg",
+        "en": "nerve"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "thematic:body-parts",
+        "thematic:health-and-body"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:3ba49daa416e77d7832d5ff770627ec3",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-order-r1",
+      "targetId": "sup-reading:ext-hu-order-r1",
+      "sourceId": "sup:ext-hu-order-r1",
+      "chapterReleaseId": "patio-supplemental-1:f320be4173fedb626b6f03b3ce90426358307f7f298b0cb6a93c9053c63de276",
+      "expectedText": {
+        "es": "orden",
+        "hu": "rend",
+        "en": "order"
+      },
+      "groupIds": ["functional:cleaning-and-order", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:01041625d19dc1dc04bb7d90ab660f8e",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-park-r1",
+      "targetId": "sup-reading:ext-hu-park-r1",
+      "sourceId": "sup:ext-hu-park-r1",
+      "chapterReleaseId": "patio-supplemental-1:2243387cfdda02601851ccc35b3de81ae55121222ee9c510d45f000fb9d971e8",
+      "expectedText": {
+        "es": "aparcar",
+        "hu": "parkol",
+        "en": "park"
+      },
+      "groupIds": [
+        "functional:movement-and-direction",
+        "linguistic:verbs",
+        "thematic:transport-and-vehicles"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:676f2e11a638bf82a7a55e206d383f95",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-patience-r1",
+      "targetId": "sup-reading:ext-hu-patience-r1",
+      "sourceId": "sup:ext-hu-patience-r1",
+      "chapterReleaseId": "patio-supplemental-1:af2b569d95efac95fa232bc5ff3527a390203a3897acac9a78bce80755a37725",
+      "expectedText": {
+        "es": "paciencia",
+        "hu": "türelem",
+        "en": "patience"
+      },
+      "groupIds": [
+        "functional:emotions-and-reactions",
+        "linguistic:abstract-nouns",
+        "linguistic:nouns"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:0269228bf08387f457f1f1ebf0d3827d",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-piano-r1",
+      "targetId": "sup-reading:ext-hu-piano-r1",
+      "sourceId": "sup:ext-hu-piano-r1",
+      "chapterReleaseId": "patio-supplemental-1:ba46cff4f697015919bd0ac9325f9045cd20ab42b42aedc3a175b6930af3a909",
+      "expectedText": {
+        "es": "piano",
+        "hu": "zongora",
+        "en": "piano"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:116f0f2ba1dd409a90314abd26054098",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-playing-card-r1",
+      "targetId": "sup-reading:ext-hu-playing-card-r1",
+      "sourceId": "sup:ext-hu-playing-card-r1",
+      "chapterReleaseId": "patio-supplemental-1:430ad6082beec0ac91128c24e21df6f4621e49ee541758d26854c9fbeb05e237",
+      "expectedText": {
+        "es": "naipe",
+        "hu": "kártya",
+        "en": "playing card"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "thematic:household-objects",
+        "thematic:play-and-childhood"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:15f023dce02f42f49f72a1d644390b24",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-poison-r1",
+      "targetId": "sup-reading:ext-hu-poison-r1",
+      "sourceId": "sup:ext-hu-poison-r1",
+      "chapterReleaseId": "patio-supplemental-1:5f9f4dc7b203656880295d8176fc5a33eed110f862d41a7ee69c6730d7d0675f",
+      "expectedText": {
+        "es": "veneno",
+        "hu": "méreg",
+        "en": "poison"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:health-and-body"],
+      "semanticAuthorizationId": "learning-entry-v2:05dda7be46bf0f4ab20ed439b6969b4c",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-pork-animal-r1",
+      "targetId": "sup-reading:ext-hu-pork-animal-r1",
+      "sourceId": "sup:ext-hu-pork-animal-r1",
+      "chapterReleaseId": "patio-supplemental-1:a1aca55c820683387e3badc27b1462dd0bbc54153f66b0957ca870662f0580b2",
+      "expectedText": {
+        "es": "cerdo",
+        "hu": "sertés",
+        "en": "pig"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:animals"],
+      "semanticAuthorizationId": "learning-entry-v2:41f78f85ec7a455c9bb31ac6a32ee5c8",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v5:sup:ext-hu-quarter-fraction-r1",
+      "targetId": "sup-reading:ext-hu-quarter-fraction-r1",
+      "sourceId": "sup:ext-hu-quarter-fraction-r1",
+      "chapterReleaseId": "patio-supplemental-1:a4efe796399c6fb4434a8bb1dc33cf7839afaac58f9d3ae97accfb77df8373e9",
+      "expectedText": {
+        "es": "cuarto",
+        "hu": "negyed",
+        "en": "quarter"
+      },
+      "groupIds": [
+        "functional:quantity",
+        "linguistic:nouns",
+        "linguistic:quantity-forms"
+      ],
+      "semanticAuthorizationId": "learning-entry-v2:664afcd28631684da1932d4561144fcf",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    }
+  ],
+  "releaseId": "attribute-corrections-1:975eeba74c52654992f2f473d8ac710a027852c073d8b902443496c1f0526146"
+}

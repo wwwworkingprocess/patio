@@ -1,0 +1,23 @@
+{
+  "version": "patio-runtime-1",
+  "scope": "production",
+  "releaseId": "lexicon-1:fd749ac6377956f5284a9cbafa9d9e3b9b913358312bfa10bc5ba1a82028cba0",
+  "canonicalContentReleaseId": "patio-library-v2:a61d0d1e7925a89bf4f0994493e428c4b47edb30bcbe711e094635bf09cbe561",
+  "graphSha256": "5d41af61481bf14cb7dca47c57f08de03390a3ee5e9dc8101faeb326c0eed225",
+  "core": {
+    "url": "content/lexicon/runtime-v1/5d41af61481bf14cb7dca47c57f08de03390a3ee5e9dc8101faeb326c0eed225/core.bin.gz",
+    "bytes": 10834813,
+    "sha256": "720a9713a4abba8103f0736b97a85f69a994f0e355c83026414845bfc1a861f3",
+    "encoding": "gzip-binary-v1",
+    "decodedBytes": 29622503,
+    "decodedSha256": "69aec7cd5644ca03dff6da941b25499dc041132f9089173a9b7bc3c8d7f34ab7"
+  },
+  "evidence": {
+    "url": "content/lexicon/runtime-v1/5d41af61481bf14cb7dca47c57f08de03390a3ee5e9dc8101faeb326c0eed225/evidence.bin.gz",
+    "bytes": 9450014,
+    "sha256": "10249ca0902b311c393e9bdf2af8a55a2ed35471ea76fbb6b570f4c5612503e2",
+    "encoding": "gzip-binary-v1",
+    "decodedBytes": 27994341,
+    "decodedSha256": "5cbdb49af5d83ea755ab08696134c303783aa60df3b6bbc62f1cff1820882a50"
+  }
+}

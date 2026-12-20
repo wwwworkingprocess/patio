@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>mourning</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="19" y="22" width="60" height="79" rx="5" fill="#a77c57"/>
+  <rect x="26" y="28" width="46" height="65" rx="3" fill="#fff5df"/>
+  <circle cx="49" cy="47" r="10" fill="#fff5df"/>
+  <path d="M31 83 Q31 61 49 61 Q67 61 67 83 Z" fill="#78a6b3"/>
+  <path d="M56 30 Q64 19 71 25 Q77 30 72 41 L60 60 L51 54 L64 37 Q68 30 65 28 Q62 29 64 36 L75 54 L68 59Z" fill="#24483f"/>
+  <path d="M91 105 Q104 92 101 68" fill="none"/>
+  <path d="M100 70 Q85 64 84 51 Q97 48 106 58 Q113 53 116 61 Q113 71 100 70Z" fill="#c97b65"/>
+  <path d="M98 87 Q82 82 82 91 Q91 98 98 87Z" fill="#7da38d"/>
+</svg>

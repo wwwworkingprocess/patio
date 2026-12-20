@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>brush</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M26 57 L72 39 Q81 34 88 43 L109 55 Q117 65 108 73 Q104 77 97 75 L72 68 L37 79Z" fill="#a77c57"/>
+  <path d="M27 60 L72 64 L70 82 L31 96 L19 73Z" fill="#e5b35c"/>
+  <path d="M25 77 L30 91 M34 73 L39 92 M43 73 L48 89 M52 70 L57 86 M62 69 L66 82" fill="none"/>
+  <circle cx="101" cy="61" r="3" fill="#fff5df"/>
+</svg>

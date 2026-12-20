@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "authority": "source_checked_editorial_proposals",
+  "parentReleaseId": "attribute-corrections-1:a56bbf7d4268184115fb9065b6335e9bac4b5f2e87524043b8d33c033271ae11",
+  "effectiveAt": "2026-11-27T17:32:22.008Z",
+  "entries": [
+    {
+      "decisionId": "semantic-attribute-v4:ii1-026",
+      "targetId": "reading:ii1-026:60953bb1900a8355",
+      "sourceId": "ii1-026",
+      "chapterReleaseId": "ch02-v2:b39c6aad4ee488f74741788651d3d8442b14e3225f47d4436d9d5ed71bef20ba",
+      "expectedText": {
+        "es": "beber cerveza",
+        "hu": "sörözni",
+        "en": "to drink beer"
+      },
+      "groupIds": ["functional:eating-drinking"],
+      "semanticAuthorizationId": "learning-entry:293fff2241a26aef2a78344940ceb075",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v4:v1b-143",
+      "targetId": "reading:v1b-143:d94f95f0078edbcf",
+      "sourceId": "v1b-143",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "gafas de sol",
+        "hu": "napszemüveg",
+        "en": "sunglasses"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:shoes-and-accessories"
+      ],
+      "semanticAuthorizationId": "learning-entry:1c0b9b0ba9f0fce545fabcedf4e1b415",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    }
+  ],
+  "releaseId": "attribute-corrections-1:5346bf97d2f4be661b7a47d778d0c49d4f342c74e71ce1d5de5cc915b713a2ff"
+}

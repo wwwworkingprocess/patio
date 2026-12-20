@@ -1,0 +1,1 @@
+import{U as e}from"./index-DY5uJT-k.js";import{i as t}from"./ui-copy-V4hvfQeR.js";import{n}from"./UiLanguage-CCu0eEtl.js";var r=(0,e().memo)(function({hu:e=!1,huText:r,enText:i}){let a=n();return a===`es`?t(a,i):e?r??i:i});export{r as t};

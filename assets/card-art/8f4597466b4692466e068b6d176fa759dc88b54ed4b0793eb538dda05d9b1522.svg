@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>flavor</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M18 54 Q29 42 42 48 Q46 50 51 47 Q65 42 79 54 Q67 76 49 75 Q29 75 18 54Z" fill="#c97b65"/>
+  <path d="M30 60 Q49 54 67 59 Q64 78 49 82 Q40 84 36 78Z" fill="#fff5df"/>
+  <path d="M43 71 Q56 69 61 76 L60 86 Q55 97 50 91Z" fill="#c97b65"/>
+  <ellipse cx="89" cy="68" rx="15" ry="10" fill="#e5b35c"/>
+  <path d="M80 73 L60 104 Q57 110 62 111 Q66 110 69 106 L96 76Z" fill="#a77c57"/>
+  <circle cx="98" cy="44" r="5" fill="#e5b35c"/>
+  <path d="M84 43 L87 35 M104 31 V22 M111 42 L118 37" fill="none"/>
+</svg>

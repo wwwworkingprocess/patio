@@ -1,0 +1,2681 @@
+{
+  "schemaVersion": 1,
+  "authority": "source_checked_editorial_proposals",
+  "parentReleaseId": "attribute-taxonomy-1:a12aaa4ba24cb04e7c2cc1ac59b5ed78ccd3d1fdc7e418ef44f1c76515fe7f0a",
+  "effectiveAt": "2026-10-25T12:18:07.000Z",
+  "entries": [
+    {
+      "decisionId": "m12.1:ch01-s00-017",
+      "targetId": "reading:ch01-s00-017:15c5c9cb4b0d24ea",
+      "sourceId": "ch01-s00-017",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "remar",
+        "hu": "evezni",
+        "en": "to row"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch01-s00-021",
+      "targetId": "reading:ch01-s00-021:7066482700695df6",
+      "sourceId": "ch01-s00-021",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "esquiar",
+        "hu": "síelni",
+        "en": "to ski"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch01-s00-022",
+      "targetId": "reading:ch01-s00-022:ffb438c9c5779c85",
+      "sourceId": "ch01-s00-022",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "patinar",
+        "hu": "korcsolyázni",
+        "en": "to skate"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch01-s00-026",
+      "targetId": "reading:ch01-s00-026:6ed6460c85312893",
+      "sourceId": "ch01-s00-026",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "gritar",
+        "hu": "kiáltani",
+        "en": "to shout"
+      },
+      "groupIds": ["functional:social-interaction"],
+      "reason": {
+        "en": "The aligned source explicitly names vocal communication or an interview; it supports social interaction in this context.",
+        "hu": "Az egyező forrás hangos közlést vagy interjút nevez meg; ebben a környezetben társas kommunikációt támogat."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch01-s00-028",
+      "targetId": "reading:ch01-s00-028:ab6278e8f6381ce4",
+      "sourceId": "ch01-s00-028",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "susurrar",
+        "hu": "suttogni",
+        "en": "to whisper"
+      },
+      "groupIds": ["functional:social-interaction"],
+      "reason": {
+        "en": "The aligned source explicitly names vocal communication or an interview; it supports social interaction in this context.",
+        "hu": "Az egyező forrás hangos közlést vagy interjút nevez meg; ebben a környezetben társas kommunikációt támogat."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch01-s00-044",
+      "targetId": "reading:ch01-s00-044:a400eb7f79b65961",
+      "sourceId": "ch01-s00-044",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "mudarse",
+        "hu": "elköltözni",
+        "en": "to move house"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch01-s01-111",
+      "targetId": "reading:ch01-s01-111:6a6fec2ebec4e951",
+      "sourceId": "ch01-s01-111",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "dirección",
+        "hu": "cím",
+        "en": "address"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The aligned translations name an address or thing; nominal use is supported, without inferred gender or an invented concrete sense.",
+        "hu": "Az egyező fordítás címet vagy dolgot nevez meg; a főnévi használat indokolt, nem következtetünk nemre vagy konkrét jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch01-s01-114",
+      "targetId": "reading:ch01-s01-114:209ec7994cf1a227",
+      "sourceId": "ch01-s01-114",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "cosa",
+        "hu": "dolog",
+        "en": "thing"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The aligned translations name an address or thing; nominal use is supported, without inferred gender or an invented concrete sense.",
+        "hu": "Az egyező fordítás címet vagy dolgot nevez meg; a főnévi használat indokolt, nem következtetünk nemre vagy konkrét jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch03-s01-094",
+      "targetId": "reading:ch03-s01-094:92671ac2abdc749d",
+      "sourceId": "ch03-s01-094",
+      "chapterReleaseId": "ch03-v2:ab1d5751413c5f86685f5d719b3aebca5eb260fbb22d4ee6b66ea5474cafdf2d",
+      "expectedText": {
+        "es": "mudarse",
+        "hu": "költözni",
+        "en": "to move house"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch04-s00-092",
+      "targetId": "reading:ch04-s00-092:07e2b75f76e9d0d0",
+      "sourceId": "ch04-s00-092",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "mirador",
+        "hu": "kilátó",
+        "en": "viewpoint"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "The aligned source names a roof, gate or viewpoint structure, not an action.",
+        "hu": "Az egyező forrás tetőt, kaput vagy kilátóépítményt nevez meg, nem cselekvést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch04-s01-007",
+      "targetId": "reading:ch04-s01-007:2fc1f81b00fbcd5e",
+      "sourceId": "ch04-s01-007",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "hablar",
+        "hu": "beszélni",
+        "en": "to speak"
+      },
+      "groupIds": ["functional:social-interaction"],
+      "reason": {
+        "en": "The aligned source explicitly names vocal communication or an interview; it supports social interaction in this context.",
+        "hu": "Az egyező forrás hangos közlést vagy interjút nevez meg; ebben a környezetben társas kommunikációt támogat."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch04-s01-009",
+      "targetId": "reading:ch04-s01-009:a9aca2542cb82b20",
+      "sourceId": "ch04-s01-009",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "contar",
+        "hu": "elmondani",
+        "en": "to tell"
+      },
+      "groupIds": ["functional:social-interaction"],
+      "reason": {
+        "en": "The aligned source explicitly names vocal communication or an interview; it supports social interaction in this context.",
+        "hu": "Az egyező forrás hangos közlést vagy interjút nevez meg; ebben a környezetben társas kommunikációt támogat."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch04-s01-045",
+      "targetId": "reading:ch04-s01-045:7278f0c92fd18206",
+      "sourceId": "ch04-s01-045",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "apresurarse",
+        "hu": "sietni",
+        "en": "to hurry"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch06-s01-018",
+      "targetId": "reading:ch06-s01-018:e5369aec3d094cb7",
+      "sourceId": "ch06-s01-018",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "vagar",
+        "hu": "vándorolni",
+        "en": "to wander"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch06-s01-052",
+      "targetId": "reading:ch06-s01-052:e2795509c0d5f598",
+      "sourceId": "ch06-s01-052",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "entrevistar",
+        "hu": "meginterjúvolni",
+        "en": "to interview"
+      },
+      "groupIds": ["functional:social-interaction"],
+      "reason": {
+        "en": "The aligned source explicitly names vocal communication or an interview; it supports social interaction in this context.",
+        "hu": "Az egyező forrás hangos közlést vagy interjút nevez meg; ebben a környezetben társas kommunikációt támogat."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-010",
+      "targetId": "reading:ch07-s00-010:f5f86414765623eb",
+      "sourceId": "ch07-s00-010",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "saque",
+        "hu": "szerva",
+        "en": "serve (sports)"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-029",
+      "targetId": "reading:ch07-s00-029:c1d2ae60e2490776",
+      "sourceId": "ch07-s00-029",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "balada",
+        "hu": "ballada",
+        "en": "ballad"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-032",
+      "targetId": "reading:ch07-s00-032:e274b9f4a1bcc209",
+      "sourceId": "ch07-s00-032",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "anécdota",
+        "hu": "anekdota",
+        "en": "anecdote"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-037",
+      "targetId": "reading:ch07-s00-037:966fcdafe6c19193",
+      "sourceId": "ch07-s00-037",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "agrónomo",
+        "hu": "agronómus",
+        "en": "agronomist"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-039",
+      "targetId": "reading:ch07-s00-039:68c720d40fa321d0",
+      "sourceId": "ch07-s00-039",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "academia",
+        "hu": "akadémia",
+        "en": "academy"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:school-and-learning"],
+      "reason": {
+        "en": "Academia/akadémia/academy names an educational institution.",
+        "hu": "Az academia/akadémia/academy oktatási intézményt nevez meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-044",
+      "targetId": "reading:ch07-s00-044:8e15fb44e90c8ec2",
+      "sourceId": "ch07-s00-044",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "argot",
+        "hu": "szleng",
+        "en": "slang"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-052",
+      "targetId": "reading:ch07-s00-052:269b274674279d36",
+      "sourceId": "ch07-s00-052",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "bandido",
+        "hu": "bandita",
+        "en": "bandit"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-054",
+      "targetId": "reading:ch07-s00-054:6f7e4e78eeb5251b",
+      "sourceId": "ch07-s00-054",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "banquete",
+        "hu": "bankett",
+        "en": "banquet"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-062",
+      "targetId": "reading:ch07-s00-062:5a7a246de11bdac3",
+      "sourceId": "ch07-s00-062",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "acorde",
+        "hu": "akkord (zenei)",
+        "en": "chord (music)"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-064",
+      "targetId": "reading:ch07-s00-064:b4ce8ca460206332",
+      "sourceId": "ch07-s00-064",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "acróbata",
+        "hu": "akrobata",
+        "en": "acrobat"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-070",
+      "targetId": "reading:ch07-s00-070:a4ae5bbbf1cf709b",
+      "sourceId": "ch07-s00-070",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "acuario",
+        "hu": "akvárium",
+        "en": "aquarium"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-090",
+      "targetId": "reading:ch07-s00-090:b7641150f389d79d",
+      "sourceId": "ch07-s00-090",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "político",
+        "hu": "politikus",
+        "en": "politician"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-091",
+      "targetId": "reading:ch07-s00-091:9daa512005e014e8",
+      "sourceId": "ch07-s00-091",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "álbum",
+        "hu": "album",
+        "en": "album"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-108",
+      "targetId": "reading:ch07-s00-108:fa7df6cc66b98655",
+      "sourceId": "ch07-s00-108",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "visa",
+        "hu": "vízum",
+        "en": "visa"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-116",
+      "targetId": "reading:ch07-s00-116:3de046aadd8f1e12",
+      "sourceId": "ch07-s00-116",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "especialista",
+        "hu": "specialista",
+        "en": "specialist"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-120",
+      "targetId": "reading:ch07-s00-120:93e976c9b4ebddcf",
+      "sourceId": "ch07-s00-120",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "informante",
+        "hu": "informátor",
+        "en": "informant"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-128",
+      "targetId": "reading:ch07-s00-128:7b04c714430835c2",
+      "sourceId": "ch07-s00-128",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "conferencia",
+        "hu": "konferencia",
+        "en": "conference"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s00-144",
+      "targetId": "reading:ch07-s00-144:91cd806c3bcd2699",
+      "sourceId": "ch07-s00-144",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "cheque",
+        "hu": "csekk",
+        "en": "cheque"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual context names a person, object, event or nominal concept. Noun classification only; no suffix-based gender or functional inference.",
+        "hu": "A kiválasztott pontos háromnyelvű környezet személyt, tárgyat, eseményt vagy főnévi fogalmat nevez meg. Csak főnévi besorolás, nem végződésből következtetett nem vagy funkció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch07-s01-007",
+      "targetId": "reading:ch07-s01-007:e0e9be810f600fd2",
+      "sourceId": "ch07-s01-007",
+      "chapterReleaseId": "ch07-v2:f15a33e4b45f526d16daecdd814dd3c2e68b2d9cf91cdff5fc7f5a1bbd319403",
+      "expectedText": {
+        "es": "entre",
+        "hu": "között",
+        "en": "between"
+      },
+      "groupIds": ["functional:location", "linguistic:prepositions"],
+      "reason": {
+        "en": "Entre/között/between is the attested spatial relation in this source.",
+        "hu": "Az entre/között/between a forrásban megadott térbeli viszony."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-009",
+      "targetId": "reading:ch09-s00-009:a872edb855f3a857",
+      "sourceId": "ch09-s00-009",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "emblema",
+        "hu": "embléma",
+        "en": "emblem"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-014",
+      "targetId": "reading:ch09-s00-014:9dd8fc0deff055b0",
+      "sourceId": "ch09-s00-014",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "souvenir",
+        "hu": "szuvenír",
+        "en": "souvenir"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-016",
+      "targetId": "reading:ch09-s00-016:2a442b8feb62bea5",
+      "sourceId": "ch09-s00-016",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "coro",
+        "hu": "kórus",
+        "en": "choir"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-019",
+      "targetId": "reading:ch09-s00-019:969e850155276c54",
+      "sourceId": "ch09-s00-019",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "epigrama",
+        "hu": "epigramma",
+        "en": "epigram"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-020",
+      "targetId": "reading:ch09-s00-020:1a20248f99b29a05",
+      "sourceId": "ch09-s00-020",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "epílogo",
+        "hu": "epilógus",
+        "en": "epilogue"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-023",
+      "targetId": "reading:ch09-s00-023:f905c909326a28ec",
+      "sourceId": "ch09-s00-023",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "yoqui",
+        "hu": "zsoké",
+        "en": "jockey"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-027",
+      "targetId": "reading:ch09-s00-027:8e31035c4916aeea",
+      "sourceId": "ch09-s00-027",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "episodio",
+        "hu": "epizód",
+        "en": "episode"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-030",
+      "targetId": "reading:ch09-s00-030:95601dfa2d5dd20a",
+      "sourceId": "ch09-s00-030",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "reliquia",
+        "hu": "relikvia",
+        "en": "relic"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-032",
+      "targetId": "reading:ch09-s00-032:6db1b0605efb0faf",
+      "sourceId": "ch09-s00-032",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "galería",
+        "hu": "galéria",
+        "en": "gallery"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-053",
+      "targetId": "reading:ch09-s00-053:d183c9fd3ff91c34",
+      "sourceId": "ch09-s00-053",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "expedición",
+        "hu": "expedíció",
+        "en": "expedition"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-058",
+      "targetId": "reading:ch09-s00-058:68b5268aaaf20261",
+      "sourceId": "ch09-s00-058",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "facultad",
+        "hu": "fakultás",
+        "en": "faculty"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:school-and-learning"],
+      "reason": {
+        "en": "Facultad/fakultás/faculty is the educational-unit reading, not a guessed human ability.",
+        "hu": "A facultad/fakultás/faculty az oktatási egység olvasata, nem feltételezett képesség."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-061",
+      "targetId": "reading:ch09-s00-061:b433eb3c2916e6e8",
+      "sourceId": "ch09-s00-061",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "carnaval",
+        "hu": "karnevál",
+        "en": "carnival"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-062",
+      "targetId": "reading:ch09-s00-062:da2dae15d45bef05",
+      "sourceId": "ch09-s00-062",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "granja",
+        "hu": "farm",
+        "en": "farm"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "The source names a farm or pyramid as a place/structure.",
+        "hu": "A forrás farmot vagy piramist nevez meg helyként/építményként."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-092",
+      "targetId": "reading:ch09-s00-092:93abd41ac92a3738",
+      "sourceId": "ch09-s00-092",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "trono",
+        "hu": "trónus",
+        "en": "throne"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:furniture"],
+      "reason": {
+        "en": "Trono/trónus/throne names seating furniture.",
+        "hu": "A trono/trónus/throne ülőbútort nevez meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-094",
+      "targetId": "reading:ch09-s00-094:3752eccd8c5be07d",
+      "sourceId": "ch09-s00-094",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "patrocinador",
+        "hu": "szponzor",
+        "en": "sponsor"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-095",
+      "targetId": "reading:ch09-s00-095:46207107bd384e64",
+      "sourceId": "ch09-s00-095",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "mueca",
+        "hu": "grimasz",
+        "en": "grimace"
+      },
+      "groupIds": ["functional:emotions-and-reactions", "linguistic:nouns"],
+      "reason": {
+        "en": "Mueca/grimasz/grimace names an expressive facial reaction.",
+        "hu": "A mueca/grimasz/grimace kifejező arcmozdulatot, reakciót nevez meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-105",
+      "targetId": "reading:ch09-s00-105:4ff065e268cc0f4e",
+      "sourceId": "ch09-s00-105",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "federación",
+        "hu": "föderáció",
+        "en": "federation"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-115",
+      "targetId": "reading:ch09-s00-115:71e134d35b04b11b",
+      "sourceId": "ch09-s00-115",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "galope",
+        "hu": "galopp",
+        "en": "gallop"
+      },
+      "groupIds": ["functional:movement-and-direction", "linguistic:nouns"],
+      "reason": {
+        "en": "Galope/galopp/gallop and vuelo/repülés/flight explicitly name locomotion as nouns; function is independent of part of speech.",
+        "hu": "A galope/galopp/gallop és vuelo/repülés/flight főnévként nevez meg helyváltoztatást; a funkció független a szófajtól."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-116",
+      "targetId": "reading:ch09-s00-116:ba620045812a7f3f",
+      "sourceId": "ch09-s00-116",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "garantía",
+        "hu": "garancia",
+        "en": "guarantee"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-128",
+      "targetId": "reading:ch09-s00-128:da69b89bd5231240",
+      "sourceId": "ch09-s00-128",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "gong",
+        "hu": "gong",
+        "en": "gong"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact aligned labels name nominal objects, people, events or concepts; no claim of grammatical gender or a broader unobserved sense.",
+        "hu": "A pontos egyező megnevezések főnévi tárgyakat, személyeket, eseményeket vagy fogalmakat jelölnek; nem állítunk nyelvtani nemet vagy további jelentést."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch09-s00-134",
+      "targetId": "reading:ch09-s00-134:33a9cbe4371d2748",
+      "sourceId": "ch09-s00-134",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "pirámide",
+        "hu": "piramis",
+        "en": "pyramid"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "The source names a farm or pyramid as a place/structure.",
+        "hu": "A forrás farmot vagy piramist nevez meg helyként/építményként."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-006",
+      "targetId": "reading:ch10-s00-006:dd6977289e33e07b",
+      "sourceId": "ch10-s00-006",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "heterogéneo",
+        "hu": "heterogén",
+        "en": "heterogeneous"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-009",
+      "targetId": "reading:ch10-s00-009:f7b7dde3e6927b4d",
+      "sourceId": "ch10-s00-009",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "competente",
+        "hu": "kompetens",
+        "en": "competent"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-011",
+      "targetId": "reading:ch10-s00-011:80d0d43cdcc8e0e2",
+      "sourceId": "ch10-s00-011",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "heroico",
+        "hu": "heroikus",
+        "en": "heroic"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-012",
+      "targetId": "reading:ch10-s00-012:8556ad73d2a8079e",
+      "sourceId": "ch10-s00-012",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "radiador",
+        "hu": "radiátor",
+        "en": "radiator"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:household-objects"],
+      "reason": {
+        "en": "Radiador/radiátor/radiator names a household heating fixture.",
+        "hu": "A radiador/radiátor/radiator háztartási fűtőberendezést nevez meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-014",
+      "targetId": "reading:ch10-s00-014:13820fb736c8daf4",
+      "sourceId": "ch10-s00-014",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "humorista",
+        "hu": "humorista",
+        "en": "humorist"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-020",
+      "targetId": "reading:ch10-s00-020:2a4dd70449bc384b",
+      "sourceId": "ch10-s00-020",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "turista",
+        "hu": "turista",
+        "en": "tourist"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-030",
+      "targetId": "reading:ch10-s00-030:70e8a2d9b3560e32",
+      "sourceId": "ch10-s00-030",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "crónico",
+        "hu": "krónikus",
+        "en": "chronic"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-032",
+      "targetId": "reading:ch10-s00-032:399acf0af394c307",
+      "sourceId": "ch10-s00-032",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "perfume",
+        "hu": "parfüm",
+        "en": "perfume"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-033",
+      "targetId": "reading:ch10-s00-033:cb294df8d5ad5cf4",
+      "sourceId": "ch10-s00-033",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "perfumería",
+        "hu": "parfüméria",
+        "en": "perfumery"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "Perfumería/perfumery and cantina/kantin/canteen denote premises in the aligned Hungarian context.",
+        "hu": "A perfumería/parfüméria és cantina/kantin egyező fordítása üzlethelyiséget jelöl."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-036",
+      "targetId": "reading:ch10-s00-036:fbbacf2f8649c3c1",
+      "sourceId": "ch10-s00-036",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "inmune",
+        "hu": "immunis",
+        "en": "immune"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-039",
+      "targetId": "reading:ch10-s00-039:8f1b0af426bb59ad",
+      "sourceId": "ch10-s00-039",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "improductivo",
+        "hu": "improduktív",
+        "en": "unproductive"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-041",
+      "targetId": "reading:ch10-s00-041:bb9dfbe721aaade3",
+      "sourceId": "ch10-s00-041",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "lacónico",
+        "hu": "lakónikus",
+        "en": "laconic"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-049",
+      "targetId": "reading:ch10-s00-049:ee7f5021fb1f0c68",
+      "sourceId": "ch10-s00-049",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "archivo",
+        "hu": "archívum",
+        "en": "archive"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-054",
+      "targetId": "reading:ch10-s00-054:486ab3b7847813b6",
+      "sourceId": "ch10-s00-054",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "catálogo",
+        "hu": "katalógus",
+        "en": "catalogue"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-056",
+      "targetId": "reading:ch10-s00-056:7ac3a326ec032868",
+      "sourceId": "ch10-s00-056",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "mosaico",
+        "hu": "mozaik",
+        "en": "mosaic"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-058",
+      "targetId": "reading:ch10-s00-058:6b10000bb8ce66e2",
+      "sourceId": "ch10-s00-058",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "símbolo",
+        "hu": "szimbólum",
+        "en": "symbol"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-059",
+      "targetId": "reading:ch10-s00-059:e10f723a4f6ed47f",
+      "sourceId": "ch10-s00-059",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "alegórico",
+        "hu": "allegórikus",
+        "en": "allegorical"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-061",
+      "targetId": "reading:ch10-s00-061:180a3601071003c3",
+      "sourceId": "ch10-s00-061",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "robusto",
+        "hu": "robusztus",
+        "en": "robust"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-062",
+      "targetId": "reading:ch10-s00-062:c2728ce80aedb95f",
+      "sourceId": "ch10-s00-062",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "candidato",
+        "hu": "kandidátus",
+        "en": "candidate"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-063",
+      "targetId": "reading:ch10-s00-063:52f3e54ccd7a2ac0",
+      "sourceId": "ch10-s00-063",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "legal",
+        "hu": "legális",
+        "en": "legal"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-064",
+      "targetId": "reading:ch10-s00-064:83f2c3b870a2d410",
+      "sourceId": "ch10-s00-064",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "ilegal",
+        "hu": "illegális",
+        "en": "illegal"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-067",
+      "targetId": "reading:ch10-s00-067:15fa410362c185fe",
+      "sourceId": "ch10-s00-067",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "cable",
+        "hu": "kábel",
+        "en": "cable"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-078",
+      "targetId": "reading:ch10-s00-078:7e79229555f5f6e1",
+      "sourceId": "ch10-s00-078",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "cantina",
+        "hu": "kantin",
+        "en": "canteen"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "Perfumería/perfumery and cantina/kantin/canteen denote premises in the aligned Hungarian context.",
+        "hu": "A perfumería/parfüméria és cantina/kantin egyező fordítása üzlethelyiséget jelöl."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-079",
+      "targetId": "reading:ch10-s00-079:0302c2b24a45b90e",
+      "sourceId": "ch10-s00-079",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "canciller",
+        "hu": "kancellár",
+        "en": "chancellor"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-080",
+      "targetId": "reading:ch10-s00-080:ac0722b524ce7692",
+      "sourceId": "ch10-s00-080",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "quilate",
+        "hu": "karát",
+        "en": "carat"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-084",
+      "targetId": "reading:ch10-s00-084:855fab4ee602b5c2",
+      "sourceId": "ch10-s00-084",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "caritativo",
+        "hu": "karitatív",
+        "en": "charitable"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-090",
+      "targetId": "reading:ch10-s00-090:f5e253701083c12a",
+      "sourceId": "ch10-s00-090",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "ultimátum",
+        "hu": "ultimátum",
+        "en": "ultimatum"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-095",
+      "targetId": "reading:ch10-s00-095:cc4598ac5a27828e",
+      "sourceId": "ch10-s00-095",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "publicación",
+        "hu": "publikáció",
+        "en": "publication"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-099",
+      "targetId": "reading:ch10-s00-099:34412691fec4d038",
+      "sourceId": "ch10-s00-099",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "caricatura",
+        "hu": "karikatúra",
+        "en": "caricature"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-104",
+      "targetId": "reading:ch10-s00-104:effefcbaee9c3d69",
+      "sourceId": "ch10-s00-104",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "cristal",
+        "hu": "kristály",
+        "en": "crystal"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-114",
+      "targetId": "reading:ch10-s00-114:75a3b4fbca2eaf4f",
+      "sourceId": "ch10-s00-114",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "exclusivo",
+        "hu": "exkluzív",
+        "en": "exclusive"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-124",
+      "targetId": "reading:ch10-s00-124:ec6e17a3e97e3516",
+      "sourceId": "ch10-s00-124",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "cuarteto",
+        "hu": "kvartett",
+        "en": "quartet"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-126",
+      "targetId": "reading:ch10-s00-126:7caa985682a392ca",
+      "sourceId": "ch10-s00-126",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "comedia",
+        "hu": "komédia",
+        "en": "comedy"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-134",
+      "targetId": "reading:ch10-s00-134:2a7d1ccbe260cf6f",
+      "sourceId": "ch10-s00-134",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "conservatorio",
+        "hu": "konzervatórium",
+        "en": "conservatory"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-135",
+      "targetId": "reading:ch10-s00-135:69f3b44268ef1b28",
+      "sourceId": "ch10-s00-135",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "cónsul",
+        "hu": "konzul",
+        "en": "consul"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-139",
+      "targetId": "reading:ch10-s00-139:e2c25ba94d79156b",
+      "sourceId": "ch10-s00-139",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "corona",
+        "hu": "korona",
+        "en": "crown"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-144",
+      "targetId": "reading:ch10-s00-144:0002ddd5e6d5ab56",
+      "sourceId": "ch10-s00-144",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "jurado",
+        "hu": "zsűri",
+        "en": "jury"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-145",
+      "targetId": "reading:ch10-s00-145:428e8cadfe7a8808",
+      "sourceId": "ch10-s00-145",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "cósmico",
+        "hu": "kozmikus",
+        "en": "cosmic"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-146",
+      "targetId": "reading:ch10-s00-146:76b3e25082f6f0f3",
+      "sourceId": "ch10-s00-146",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "poeta",
+        "hu": "poéta",
+        "en": "poet"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The exact selected ES/HU/EN labels are nominal readings, independently inspected; no thematic category or gender is guessed.",
+        "hu": "A pontos kiválasztott ES/HU/EN megnevezések külön megvizsgált főnévi olvasatok; nem találunk ki témát vagy nyelvtani nemet."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch10-s00-153",
+      "targetId": "reading:ch10-s00-153:b8caf151dac90429",
+      "sourceId": "ch10-s00-153",
+      "chapterReleaseId": "ch10-v2:fe8ad206aaf14ac5b8c6bacae3985f46995e157d139809d9e6050e9da4523d40",
+      "expectedText": {
+        "es": "indirecto",
+        "hu": "indirekt",
+        "en": "indirect"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-010",
+      "targetId": "reading:ch11-s00-010:3dc18ad75ec11134",
+      "sourceId": "ch11-s00-010",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "catástrofe",
+        "hu": "katasztrófa",
+        "en": "catastrophe"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-014",
+      "targetId": "reading:ch11-s00-014:e676596fd40deefa",
+      "sourceId": "ch11-s00-014",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "laberinto",
+        "hu": "labirintus",
+        "en": "labyrinth"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-021",
+      "targetId": "reading:ch11-s00-021:ba8e2a095bc96bd3",
+      "sourceId": "ch11-s00-021",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "ilusorio",
+        "hu": "illuzórikus",
+        "en": "illusory"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-025",
+      "targetId": "reading:ch11-s00-025:87a3b7f3a1b49afe",
+      "sourceId": "ch11-s00-025",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "catapulta",
+        "hu": "katapult",
+        "en": "catapult"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-027",
+      "targetId": "reading:ch11-s00-027:eeedfa36083e1550",
+      "sourceId": "ch11-s00-027",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "leyenda",
+        "hu": "legenda",
+        "en": "legend"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-029",
+      "targetId": "reading:ch11-s00-029:ed6d2c645249b2f2",
+      "sourceId": "ch11-s00-029",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "copia",
+        "hu": "kópia",
+        "en": "copy"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-037",
+      "targetId": "reading:ch11-s00-037:05ca3e1172deb02f",
+      "sourceId": "ch11-s00-037",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "logaritmo",
+        "hu": "logaritmus",
+        "en": "logarithm"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-038",
+      "targetId": "reading:ch11-s00-038:a77ae85daa70f17d",
+      "sourceId": "ch11-s00-038",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "lotería",
+        "hu": "lottó",
+        "en": "lottery"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-039",
+      "targetId": "reading:ch11-s00-039:cf6c8edb851b5c6a",
+      "sourceId": "ch11-s00-039",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "galante",
+        "hu": "gáláns",
+        "en": "gallant"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-056",
+      "targetId": "reading:ch11-s00-056:49880cbf56d5ea28",
+      "sourceId": "ch11-s00-056",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "margen",
+        "hu": "margó",
+        "en": "margin"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-064",
+      "targetId": "reading:ch11-s00-064:ce68ad4fea7d2db4",
+      "sourceId": "ch11-s00-064",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "legítimo",
+        "hu": "legitim",
+        "en": "legitimate"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-066",
+      "targetId": "reading:ch11-s00-066:6f2c915267513265",
+      "sourceId": "ch11-s00-066",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "ministro",
+        "hu": "miniszter",
+        "en": "minister"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-067",
+      "targetId": "reading:ch11-s00-067:47c612b7fa021dfd",
+      "sourceId": "ch11-s00-067",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "ministerio",
+        "hu": "minisztérium",
+        "en": "ministry"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-080",
+      "targetId": "reading:ch11-s00-080:4d5754282306284c",
+      "sourceId": "ch11-s00-080",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "memorias",
+        "hu": "memoárok",
+        "en": "memoirs"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-087",
+      "targetId": "reading:ch11-s00-087:1810e265b8e6090b",
+      "sourceId": "ch11-s00-087",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "metafísica",
+        "hu": "metafizika",
+        "en": "metaphysics"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-089",
+      "targetId": "reading:ch11-s00-089:4395926a89887d29",
+      "sourceId": "ch11-s00-089",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "micrófono",
+        "hu": "mikrofon",
+        "en": "microphone"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-095",
+      "targetId": "reading:ch11-s00-095:e808029461c5eb2a",
+      "sourceId": "ch11-s00-095",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "prototipo",
+        "hu": "prototípus",
+        "en": "prototype"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-103",
+      "targetId": "reading:ch11-s00-103:7462218c83710a65",
+      "sourceId": "ch11-s00-103",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "molécula",
+        "hu": "molekula",
+        "en": "molecule"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-107",
+      "targetId": "reading:ch11-s00-107:b38bf342d50a4afb",
+      "sourceId": "ch11-s00-107",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "monólogo",
+        "hu": "monológ",
+        "en": "monologue"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-108",
+      "targetId": "reading:ch11-s00-108:2efe2caac6ee3764",
+      "sourceId": "ch11-s00-108",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "monograma",
+        "hu": "monogram",
+        "en": "monogram"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-113",
+      "targetId": "reading:ch11-s00-113:ddb1adbc077b5876",
+      "sourceId": "ch11-s00-113",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "podio",
+        "hu": "pódium",
+        "en": "podium"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-130",
+      "targetId": "reading:ch11-s00-130:feb6f2adf696399e",
+      "sourceId": "ch11-s00-130",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "octava",
+        "hu": "oktáv",
+        "en": "octave"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-132",
+      "targetId": "reading:ch11-s00-132:65c4e7fb4cc98c68",
+      "sourceId": "ch11-s00-132",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "estadio",
+        "hu": "stadion",
+        "en": "stadium"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "Estadio/stadion/stadium and observatorio/observatory name buildings/venues.",
+        "hu": "Az estadio/stadion/stadium és observatorio/obszervatórium épületet/helyszínt nevez meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-142",
+      "targetId": "reading:ch11-s00-142:36b5c20327ae34fc",
+      "sourceId": "ch11-s00-142",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "observatorio",
+        "hu": "obszervatórium",
+        "en": "observatory"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "Estadio/stadion/stadium and observatorio/observatory name buildings/venues.",
+        "hu": "Az estadio/stadion/stadium és observatorio/obszervatórium épületet/helyszínt nevez meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-149",
+      "targetId": "reading:ch11-s00-149:be3f4b7162d62a21",
+      "sourceId": "ch11-s00-149",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "ópera",
+        "hu": "opera",
+        "en": "opera"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s00-153",
+      "targetId": "reading:ch11-s00-153:6d677195a68a71ff",
+      "sourceId": "ch11-s00-153",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "oratorio",
+        "hu": "oratórium",
+        "en": "oratorio"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "These selected exact trilingual readings name an entity, work, institution, object or nominal concept; no gender or unexpressed sense is inferred.",
+        "hu": "E kiválasztott pontos háromnyelvű olvasatok létezőt, művet, intézményt, tárgyat vagy főnévi fogalmat neveznek meg; nem következtetünk nemre vagy ki nem fejtett jelentésre."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s01-028",
+      "targetId": "reading:ch11-s01-028:ca02a5e01565a6a4",
+      "sourceId": "ch11-s01-028",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "tontería",
+        "hu": "butaság",
+        "en": "stupidity"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s01-029",
+      "targetId": "reading:ch11-s01-029:b04767e0aead3b6c",
+      "sourceId": "ch11-s01-029",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "peligrosidad",
+        "hu": "veszélyesség",
+        "en": "dangerousness"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s01-031",
+      "targetId": "reading:ch11-s01-031:fd744940f5338706",
+      "sourceId": "ch11-s01-031",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "nerviosidad",
+        "hu": "idegesség",
+        "en": "nervousness"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s01-032",
+      "targetId": "reading:ch11-s01-032:a98163117298950e",
+      "sourceId": "ch11-s01-032",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "locura",
+        "hu": "őrültség",
+        "en": "madness"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s01-035",
+      "targetId": "reading:ch11-s01-035:326bce1614c0a663",
+      "sourceId": "ch11-s01-035",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "descortesía",
+        "hu": "udvariatlanság",
+        "en": "discourtesy"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s01-036",
+      "targetId": "reading:ch11-s01-036:45ee1740a989eb90",
+      "sourceId": "ch11-s01-036",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "virilidad",
+        "hu": "férfiasság",
+        "en": "virility"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s01-037",
+      "targetId": "reading:ch11-s01-037:487dc38a51364ea4",
+      "sourceId": "ch11-s01-037",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "feminidad",
+        "hu": "nőiesség",
+        "en": "femininity"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-007",
+      "targetId": "reading:ch11-s02-007:2876aa8f4ed70f21",
+      "sourceId": "ch11-s02-007",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "asiento",
+        "hu": "(ülőhely)",
+        "en": "(seat)"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:furniture"],
+      "reason": {
+        "en": "Asiento/(ülőhely)/(seat) is explicitly seating in this source, not an accounting entry.",
+        "hu": "Az asiento/(ülőhely)/(seat) ebben a forrásban ülőhelyet, nem könyvelési tételt jelöl."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-011",
+      "targetId": "reading:ch11-s02-011:4ccf92ca9e4a4ac9",
+      "sourceId": "ch11-s02-011",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "acompañamiento",
+        "hu": "kíséret",
+        "en": "accompaniment"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "Accompaniment, call and visit are explicitly nominal source readings; their exact social purpose is left unspecified.",
+        "hu": "A kíséret, hívás és látogatás kifejezetten főnévi forrásolvasat; pontos társas céljukat nem határozzuk meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-020",
+      "targetId": "reading:ch11-s02-020:54f2f49ae302df81",
+      "sourceId": "ch11-s02-020",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "uso",
+        "hu": "használat",
+        "en": "use"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-031",
+      "targetId": "reading:ch11-s02-031:df47087f46a0d829",
+      "sourceId": "ch11-s02-031",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "baño",
+        "hu": "fürdés",
+        "en": "bathing"
+      },
+      "groupIds": ["functional:daily-routine", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact bathing/fürdés and sleep/alvás senses name routine activities, not bathroom or dream senses.",
+        "hu": "A pontos bathing/fürdés és sleep/alvás jelentés napi tevékenységet nevez meg, nem fürdőszobát vagy álmot."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-033",
+      "targetId": "reading:ch11-s02-033:8859b09f68ab9b7e",
+      "sourceId": "ch11-s02-033",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "canto",
+        "hu": "éneklés",
+        "en": "singing"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-035",
+      "targetId": "reading:ch11-s02-035:befcc709c2e1ab26",
+      "sourceId": "ch11-s02-035",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "risa",
+        "hu": "nevetés",
+        "en": "laughter"
+      },
+      "groupIds": ["functional:emotions-and-reactions", "linguistic:nouns"],
+      "reason": {
+        "en": "Risa/nevetés/laughter is an explicit expressive reaction.",
+        "hu": "A risa/nevetés/laughter kifejező reakció."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-045",
+      "targetId": "reading:ch11-s02-045:fa30aa6c2ab39d38",
+      "sourceId": "ch11-s02-045",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "llamada",
+        "hu": "hívás",
+        "en": "call"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "Accompaniment, call and visit are explicitly nominal source readings; their exact social purpose is left unspecified.",
+        "hu": "A kíséret, hívás és látogatás kifejezetten főnévi forrásolvasat; pontos társas céljukat nem határozzuk meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-046",
+      "targetId": "reading:ch11-s02-046:bb8145de90c715c1",
+      "sourceId": "ch11-s02-046",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "visita",
+        "hu": "látogatás",
+        "en": "visit"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "Accompaniment, call and visit are explicitly nominal source readings; their exact social purpose is left unspecified.",
+        "hu": "A kíséret, hívás és látogatás kifejezetten főnévi forrásolvasat; pontos társas céljukat nem határozzuk meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-054",
+      "targetId": "reading:ch11-s02-054:cda1b88c6ca5cfea",
+      "sourceId": "ch11-s02-054",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "sueño",
+        "hu": "alvás",
+        "en": "sleep"
+      },
+      "groupIds": ["functional:daily-routine", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact bathing/fürdés and sleep/alvás senses name routine activities, not bathroom or dream senses.",
+        "hu": "A pontos bathing/fürdés és sleep/alvás jelentés napi tevékenységet nevez meg, nem fürdőszobát vagy álmot."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-058",
+      "targetId": "reading:ch11-s02-058:17524ebae81145c8",
+      "sourceId": "ch11-s02-058",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "presión",
+        "hu": "nyomás",
+        "en": "pressure"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-059",
+      "targetId": "reading:ch11-s02-059:b8c97b1cdcae1d0f",
+      "sourceId": "ch11-s02-059",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "vuelo",
+        "hu": "repülés",
+        "en": "flight"
+      },
+      "groupIds": ["functional:movement-and-direction", "linguistic:nouns"],
+      "reason": {
+        "en": "Galope/galopp/gallop and vuelo/repülés/flight explicitly name locomotion as nouns; function is independent of part of speech.",
+        "hu": "A galope/galopp/gallop és vuelo/repülés/flight főnévként nevez meg helyváltoztatást; a funkció független a szófajtól."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-060",
+      "targetId": "reading:ch11-s02-060:f1642cea187d77de",
+      "sourceId": "ch11-s02-060",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "intento",
+        "hu": "próbálkozás",
+        "en": "attempt"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-062",
+      "targetId": "reading:ch11-s02-062:590f11ee2dd17e55",
+      "sourceId": "ch11-s02-062",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "pensamiento",
+        "hu": "gondolat",
+        "en": "thought"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-064",
+      "targetId": "reading:ch11-s02-064:bbb5ac7eac8c4a37",
+      "sourceId": "ch11-s02-064",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "nacimiento",
+        "hu": "születés",
+        "en": "birth"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch11-s02-074",
+      "targetId": "reading:ch11-s02-074:8366b4734ffcd438",
+      "sourceId": "ch11-s02-074",
+      "chapterReleaseId": "ch11-v2:40f7aec9ab38661d6a3f7dc562eaa8b8c874acbbbb23872fd2d80582088dc7c4",
+      "expectedText": {
+        "es": "malentendido",
+        "hu": "félreértés",
+        "en": "misunderstanding"
+      },
+      "groupIds": ["linguistic:abstract-nouns", "linguistic:nouns"],
+      "reason": {
+        "en": "The exact Hungarian and English labels name a quality, state, event or mental concept as a noun; this supports an abstract noun, not knowledge of its morphology.",
+        "hu": "A pontos magyar és angol megnevezés tulajdonságot, állapotot, eseményt vagy gondolati fogalmat nevez meg főnévként; ez elvont főnév, nem a morfológia ismerete."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-006",
+      "targetId": "reading:ch12-s00-006:8d60f9b4aa33de1e",
+      "sourceId": "ch12-s00-006",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "ortopédico",
+        "hu": "ortopéd",
+        "en": "orthopedic"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-007",
+      "targetId": "reading:ch12-s00-007:c781cfa52c03ec08",
+      "sourceId": "ch12-s00-007",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "parlamento",
+        "hu": "parlament",
+        "en": "parliament"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-014",
+      "targetId": "reading:ch12-s00-014:e3b39e86b34c706c",
+      "sourceId": "ch12-s00-014",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "festival",
+        "hu": "fesztivál",
+        "en": "festival"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-015",
+      "targetId": "reading:ch12-s00-015:4caff692335d7380",
+      "sourceId": "ch12-s00-015",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "fiesta",
+        "hu": "fieszta",
+        "en": "fiesta"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-031",
+      "targetId": "reading:ch12-s00-031:e598fe0dad276b06",
+      "sourceId": "ch12-s00-031",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "parodia",
+        "hu": "paródia",
+        "en": "parody"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-032",
+      "targetId": "reading:ch12-s00-032:0cb8288e7f400ce7",
+      "sourceId": "ch12-s00-032",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "parqué",
+        "hu": "parkett",
+        "en": "parquet flooring"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:buildings-and-parts"],
+      "reason": {
+        "en": "Parqué/parkett/parquet flooring explicitly names the floor material in this source.",
+        "hu": "A parqué/parkett/parquet flooring ebben a forrásban padlóburkolatot nevez meg."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-038",
+      "targetId": "reading:ch12-s00-038:c3acc229798ba14e",
+      "sourceId": "ch12-s00-038",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "prosa",
+        "hu": "próza",
+        "en": "prose"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-042",
+      "targetId": "reading:ch12-s00-042:9275b675310ac841",
+      "sourceId": "ch12-s00-042",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "pedal",
+        "hu": "pedál",
+        "en": "pedal"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-048",
+      "targetId": "reading:ch12-s00-048:f6a3190cbcb23a3f",
+      "sourceId": "ch12-s00-048",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "pipa",
+        "hu": "pipa",
+        "en": "pipe"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-051",
+      "targetId": "reading:ch12-s00-051:a8b0a4975756fb57",
+      "sourceId": "ch12-s00-051",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "portero",
+        "hu": "portás",
+        "en": "porter"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-052",
+      "targetId": "reading:ch12-s00-052:04d8a1360f675d70",
+      "sourceId": "ch12-s00-052",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "lírico",
+        "hu": "lírai",
+        "en": "lyrical"
+      },
+      "groupIds": ["linguistic:adjectives"],
+      "reason": {
+        "en": "The selected aligned translations explicitly describe a property, rather than naming an agent or event. Adjective classification only, no proficiency claim.",
+        "hu": "A kiválasztott egyező fordítás tulajdonságot ír le, nem személyt vagy eseményt nevez meg. Csak melléknévi besorolás, nem tudásszintállítás."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-055",
+      "targetId": "reading:ch12-s00-055:8f698f7e9917e12f",
+      "sourceId": "ch12-s00-055",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "prisma",
+        "hu": "prizma",
+        "en": "prism"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-058",
+      "targetId": "reading:ch12-s00-058:4bdc820755236955",
+      "sourceId": "ch12-s00-058",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "producción",
+        "hu": "produkció",
+        "en": "production"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-069",
+      "targetId": "reading:ch12-s00-069:dd84fcdfe0d0fa5c",
+      "sourceId": "ch12-s00-069",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "rector",
+        "hu": "rektor",
+        "en": "rector"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-076",
+      "targetId": "reading:ch12-s00-076:d6ec911842b587df",
+      "sourceId": "ch12-s00-076",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "arqueología",
+        "hu": "archeológia",
+        "en": "archaeology"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-079",
+      "targetId": "reading:ch12-s00-079:5fa97189c3b5004c",
+      "sourceId": "ch12-s00-079",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "sistema",
+        "hu": "szisztéma",
+        "en": "system"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-080",
+      "targetId": "reading:ch12-s00-080:7de16dfb8711e80d",
+      "sourceId": "ch12-s00-080",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "repertorio",
+        "hu": "repertoár",
+        "en": "repertoire"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-083",
+      "targetId": "reading:ch12-s00-083:3c40b448ba8545f7",
+      "sourceId": "ch12-s00-083",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "sección",
+        "hu": "szekció",
+        "en": "section"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-099",
+      "targetId": "reading:ch12-s00-099:3dc0aff0dc95437c",
+      "sourceId": "ch12-s00-099",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "rubín",
+        "hu": "rubin",
+        "en": "ruby"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-124",
+      "targetId": "reading:ch12-s00-124:16294411d58b96df",
+      "sourceId": "ch12-s00-124",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "nivel",
+        "hu": "nívó",
+        "en": "level"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-143",
+      "targetId": "reading:ch12-s00-143:f3cb9cbf8bed17b8",
+      "sourceId": "ch12-s00-143",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "sinfonía",
+        "hu": "szimfónia",
+        "en": "symphony"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-145",
+      "targetId": "reading:ch12-s00-145:b72f384795de177d",
+      "sourceId": "ch12-s00-145",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "síntesis",
+        "hu": "szintézis",
+        "en": "synthesis"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:ch12-s00-154",
+      "targetId": "reading:ch12-s00-154:f4da274dffc8ecb9",
+      "sourceId": "ch12-s00-154",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "soneto",
+        "hu": "szonett",
+        "en": "sonnet"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "reason": {
+        "en": "The selected exact trilingual translations unambiguously name an object, role, event, work or nominal concept. No gender or automatic functional credit is inferred.",
+        "hu": "A kiválasztott pontos háromnyelvű fordítás egyértelműen tárgyat, szerepet, eseményt, művet vagy főnévi fogalmat nevez meg. Nem következtetünk nemre vagy automatikus funkcionális pontra."
+      }
+    },
+    {
+      "decisionId": "m12.1:v1a-050",
+      "targetId": "reading:v1a-050:8cacf549b7df6231",
+      "sourceId": "v1a-050",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "bailar",
+        "hu": "táncolni",
+        "en": "to dance"
+      },
+      "groupIds": ["functional:movement-and-direction"],
+      "reason": {
+        "en": "The exact ES/HU/EN pair denotes physical locomotion, relocation, hurried movement or dance; this is a functional movement context, not a claim that every verb earns ACT.",
+        "hu": "A pontos ES/HU/EN pár fizikai helyváltoztatást, költözést, sietést vagy táncot jelöl; ezért mozgási funkció, nem minden igére kiterjesztett ACT."
+      }
+    }
+  ],
+  "releaseId": "attribute-corrections-1:090949f73c964c1fbd8fb8918f60c31e0098b1e97ad8798a14b0aa01681dacf4"
+}

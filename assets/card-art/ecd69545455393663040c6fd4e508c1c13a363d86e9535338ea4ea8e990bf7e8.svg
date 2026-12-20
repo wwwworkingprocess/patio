@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>donate</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="25" y="71" width="80" height="39" rx="4" fill="#a77c57"/>
+  <rect x="19" y="68" width="90" height="12" rx="4" fill="#e5b35c"/>
+  <path d="M45 73 H84" fill="none"/>
+  <path d="M64 64 Q39 50 46 37 Q52 29 64 39 Q77 29 83 38 Q90 50 64 64Z" fill="#c97b65"/>
+  <path d="M17 28 L41 18 L72 24 Q79 30 73 35 H48 L38 42 L20 46Z" fill="#fff5df"/>
+  <path d="M19 28 L22 45 M47 92 H82" fill="none"/>
+</svg>

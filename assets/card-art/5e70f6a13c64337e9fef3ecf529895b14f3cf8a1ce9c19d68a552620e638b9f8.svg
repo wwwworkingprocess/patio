@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>mummy</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M43 36 Q43 16 63 15 Q83 16 85 36 L90 59 L84 101 Q82 111 64 114 Q46 111 44 102 L38 59Z" fill="#fff5df"/>
+  <path d="M43 36 Q64 31 84 38 L85 47 Q66 41 42 46Z" fill="#a77c57"/>
+  <circle cx="56" cy="39" r="2.2" fill="#24483f"/>
+  <circle cx="73" cy="40" r="2.2" fill="#24483f"/>
+  <path d="M44 28 L78 24 M40 54 L86 49 M39 63 L89 59 M44 74 L85 67 M46 84 L85 77 M47 94 L83 88 M51 104 L81 99" fill="none"/>
+  <path d="M49 56 L78 80 M80 56 L51 80" fill="#e5b35c"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>loud</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M15 53 H39 L62 31 V97 L39 75 H15Z" fill="#c97b65"/>
+  <path d="M25 75 L31 99 H44 L37 75Z" fill="#a77c57"/>
+  <path d="M39 54 V74 M76 51 Q89 64 76 77 M88 40 Q111 64 88 88 M99 29 Q128 64 99 99" fill="none"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>complaint</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M14 91 Q6 68 20 53 Q34 41 49 60 L52 71 L60 76 L52 81 L52 88 Q50 97 40 97 L39 108 H16Z" fill="#e5b35c"/>
+  <circle cx="49" cy="67" r="2.2" fill="#24483f"/>
+  <path d="M48 82 Q54 76 59 82" fill="none"/>
+  <path d="M69 20 H108 Q117 20 117 30 V58 Q117 68 107 68 H87 L72 77 L75 67 Q63 66 63 56 V30 Q63 20 69 20Z" fill="#fff5df"/>
+  <rect x="86" y="29" width="7" height="21" rx="3" fill="#c97b65"/>
+  <circle cx="89" cy="57" r="3" fill="#c97b65"/>
+</svg>

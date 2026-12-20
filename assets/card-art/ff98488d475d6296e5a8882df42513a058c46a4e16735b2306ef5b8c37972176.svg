@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>cork</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M19 38 L61 24 L73 73 L33 99 L17 83Z" fill="#a77c57"/>
+  <path d="M25 43 L56 32 L64 70 L34 89 L25 78Z" fill="#e5b35c"/>
+  <path d="M74 55 L108 59 L102 96 Q90 105 74 96Z" fill="#a77c57"/>
+  <ellipse cx="91" cy="56" rx="17" ry="8" fill="#e5b35c"/>
+  <circle cx="34" cy="50" r="2.2" fill="#24483f"/>
+  <circle cx="49" cy="43" r="2.2" fill="#24483f"/>
+  <circle cx="52" cy="61" r="2.2" fill="#24483f"/>
+  <circle cx="39" cy="74" r="2.2" fill="#24483f"/>
+  <circle cx="82" cy="72" r="2.2" fill="#24483f"/>
+  <circle cx="94" cy="77" r="2.2" fill="#24483f"/>
+  <circle cx="83" cy="88" r="2.2" fill="#24483f"/>
+  <circle cx="92" cy="54" r="2.2" fill="#24483f"/>
+</svg>

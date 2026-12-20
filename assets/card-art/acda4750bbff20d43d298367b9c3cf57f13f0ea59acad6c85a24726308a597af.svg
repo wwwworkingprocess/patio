@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>cloth</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M21 32 L71 23 L107 41 L88 96 L30 105 L14 88Z" fill="#78a6b3"/>
+  <path d="M22 33 L59 52 L107 41 L88 96 L54 81 L30 105 L14 88Z" fill="#7da38d"/>
+  <path d="M21 32 L71 23 L107 41 L59 52Z" fill="#fff5df"/>
+  <path d="M30 43 L78 32 M44 48 L92 36 M59 55 L55 78 M31 48 L23 80 M78 59 L69 80 M92 56 L85 81 M30 104 L30 112 M37 98 L38 108 M47 91 L50 100 M55 83 L60 92 M89 96 L89 104" fill="none"/>
+</svg>

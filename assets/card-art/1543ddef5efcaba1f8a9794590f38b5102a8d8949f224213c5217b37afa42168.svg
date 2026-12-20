@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>grove</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M15 99 Q40 86 61 98 Q91 89 113 99 L104 108 H23Z" fill="#7da38d"/>
+  <path d="M33 98 V62 H39 V98 M62 99 V43 H68 V99 M91 98 V59 H97 V98" fill="#a77c57"/>
+  <path d="M16 60 Q14 46 24 43 Q30 28 40 37 Q53 36 55 51 Q59 62 47 69 Q28 76 16 60Z" fill="#7da38d"/>
+  <path d="M45 44 Q44 32 55 28 Q56 15 67 18 Q82 20 83 33 Q91 47 77 54 Q62 62 45 44Z" fill="#78a6b3"/>
+  <path d="M77 64 Q75 50 84 45 Q91 34 101 43 Q112 45 113 57 Q118 70 98 73 Q84 77 77 64Z" fill="#7da38d"/>
+</svg>

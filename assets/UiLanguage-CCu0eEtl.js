@@ -1,0 +1,1 @@
+import{U as e,n as t}from"./index-DY5uJT-k.js";import{i as n}from"./ui-copy-V4hvfQeR.js";var r=e(),i=t(),a=(0,r.createContext)(`en`);function o({locale:e,children:t}){return(0,i.jsx)(a.Provider,{value:e,children:t})}var s=()=>(0,r.useContext)(a);function c(){let e=s();return t=>n(e,t)}export{s as n,c as r,o as t};

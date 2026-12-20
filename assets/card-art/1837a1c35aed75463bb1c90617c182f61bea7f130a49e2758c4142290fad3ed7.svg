@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>kiss</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M18 88 Q19 76 24 69 Q16 52 25 36 Q35 24 50 31 Q62 37 63 52 L70 58 L63 62 Q67 67 62 70 Q62 79 50 81 V99 H19Z" fill="#e5b35c"/>
+  <path d="M110 88 Q109 76 104 69 Q112 52 103 36 Q94 25 80 31 Q67 38 67 52 L61 58 L67 62 Q63 67 68 70 Q68 79 78 81 V99 H109Z" fill="#78a6b3"/>
+  <path d="M64 31 Q46 21 53 14 Q60 10 64 17 Q69 10 75 14 Q83 21 64 31Z" fill="#c97b65"/>
+  <path d="M47 52 Q51 48 55 51 M74 51 Q78 48 82 52 M60 69 L68 69" fill="none"/>
+</svg>

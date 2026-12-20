@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>skill</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="59" cy="61" r="39" fill="#a77c57"/>
+  <circle cx="59" cy="61" r="32" fill="#fff5df"/>
+  <path d="M59 39 Q74 38 77 50 Q81 64 59 80 Q38 65 41 51 Q43 42 50 41Z" fill="#7da38d"/>
+  <path d="M48 49 L53 54 M57 46 L62 51 M68 47 L71 52 M46 59 L51 64 M58 56 L63 61 M69 58 L74 63 M53 67 L60 73" fill="none"/>
+  <path d="M86 89 L111 55 L116 60 L91 94 L83 99Z" fill="#78a6b3"/>
+  <path d="M88 94 Q108 110 111 93 Q114 84 107 82" fill="none"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>alliance</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M19 45 L47 38 L61 47 V67 Q61 84 40 97 Q19 85 19 68Z" fill="#78a6b3"/>
+  <path d="M68 47 L81 38 L109 45 V69 Q108 85 88 97 Q68 85 68 66Z" fill="#7da38d"/>
+  <path d="M31 61 H47 M81 61 H97 M40 52 V72 M89 52 L97 72" fill="none"/>
+  <path d="M35 29 Q63 19 94 29 L90 41 Q63 32 39 42Z" fill="#e5b35c"/>
+  <circle cx="64" cy="82" r="10" fill="#fff5df"/>
+</svg>

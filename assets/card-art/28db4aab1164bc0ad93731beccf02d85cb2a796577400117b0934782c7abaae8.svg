@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>free of charge</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M31 24 H90 V102 L81 96 L73 102 L63 96 L55 102 L47 96 L31 102Z" fill="#fff5df"/>
+  <path d="M43 40 H73 M43 48 H62" fill="none"/>
+  <ellipse cx="62" cy="73" rx="10" ry="16" fill="#7da38d"/>
+  <circle cx="101" cy="78" r="12" fill="#e5b35c"/>
+  <path d="M96 75 L106 81 M93 88 L110 68" fill="none"/>
+</svg>

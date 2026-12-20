@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>construct</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M18 109 V84 H40 V65 H67 V45 H103 V109Z" fill="#c97b65"/>
+  <path d="M18 99 H103 M18 88 H103 M41 77 H103 M67 65 H103 M67 55 H103 M41 96 V109 M75 97 V109 M60 87 V98 M88 87 V98 M52 78 V89 M83 77 V87 M75 56 V66" fill="none"/>
+  <path d="M22 42 L56 61 L39 66 L15 51Z" fill="#78a6b3"/>
+  <path d="M21 40 L38 36 L43 23 Q47 16 53 21 L57 24 Q59 31 53 34 L41 41 L37 49Z" fill="#a77c57"/>
+</svg>

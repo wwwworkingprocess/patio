@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>booth</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M30 30 L50 19 H96 V104 L75 111 H30Z" fill="#78a6b3"/>
+  <path d="M30 30 H75 L96 19 M75 30 V111" fill="#fff5df"/>
+  <rect x="37" y="38" width="31" height="65" rx="2" fill="#fff5df"/>
+  <rect x="42" y="46" width="21" height="33" rx="2" fill="#78a6b3"/>
+  <path d="M42 62 H63 M52 46 V79 M58 88 H63 M82 43 L91 39 M82 56 L91 52" fill="none"/>
+</svg>

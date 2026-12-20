@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>fame</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M13 28 H33 L57 92 H29Z" fill="#e5b35c"/>
+  <path d="M94 28 H113 L99 92 H72Z" fill="#e5b35c"/>
+  <circle cx="64" cy="55" r="10" fill="#fff5df"/>
+  <path d="M46 91 Q46 69 64 69 Q82 69 82 91 Z" fill="#78a6b3"/>
+  <ellipse cx="64" cy="98" rx="48" ry="10" fill="#a77c57"/>
+  <path d="M49 42 L40 31 M79 42 L86 31" fill="none"/>
+  <path d="M65 13 l3 7 8 1 -6 5 2 8 -7 -4 -7 4 2 -8 -6 -5 8 -1Z" fill="#e5b35c"/>
+</svg>

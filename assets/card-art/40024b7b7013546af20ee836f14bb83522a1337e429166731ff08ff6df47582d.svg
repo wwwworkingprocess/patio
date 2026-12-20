@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>heat</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M48 25 Q48 17 56 17 Q64 17 64 25 V77 A18 18 0 1 1 48 77Z" fill="#fff5df"/>
+  <path d="M55 37 H59 V82 A10 10 0 1 1 55 82Z" fill="#c97b65"/>
+  <path d="M67 31 H75 M67 45 H72 M67 60 H76 M89 88 Q80 77 89 67 Q98 58 89 47 M105 88 Q96 77 105 67 Q114 58 105 47" fill="none"/>
+</svg>

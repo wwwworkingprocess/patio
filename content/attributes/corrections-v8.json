@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "authority": "source_checked_editorial_proposals",
+  "parentReleaseId": "attribute-corrections-1:4ba5ff7a41fadeeb56c13f68d1c7e2166ca5b0880210a8a14b3c311b272b6a3b",
+  "effectiveAt": "2026-12-14T18:38:59.879Z",
+  "entries": [
+    {
+      "decisionId": "semantic-attribute-v8:ch03-s00-130",
+      "targetId": "reading:ch03-s00-130:c6cc94750277f27f",
+      "sourceId": "ch03-s00-130",
+      "chapterReleaseId": "ch03-v2:ab1d5751413c5f86685f5d719b3aebca5eb260fbb22d4ee6b66ea5474cafdf2d",
+      "expectedText": {
+        "es": "España",
+        "hu": "Spanyolország",
+        "en": "Spain"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:247c993f77942caeb1214b0dc37bbd90",
+      "reason": {
+        "en": "Source-checked group classification for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött csoportbesorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch03-s00-131",
+      "targetId": "reading:ch03-s00-131:58cb1c5747f0c640",
+      "sourceId": "ch03-s00-131",
+      "chapterReleaseId": "ch03-v2:ab1d5751413c5f86685f5d719b3aebca5eb260fbb22d4ee6b66ea5474cafdf2d",
+      "expectedText": {
+        "es": "Hungría",
+        "hu": "Magyarország",
+        "en": "Hungary"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:1b28ecb440330b87ccd95783bf76fbd1",
+      "reason": {
+        "en": "Source-checked group classification for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött csoportbesorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch06-s01-019",
+      "targetId": "reading:ch06-s01-019:d265049b7f3a0983",
+      "sourceId": "ch06-s01-019",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "dar una patada",
+        "hu": "rúgni",
+        "en": "to kick"
+      },
+      "groupIds": ["linguistic:verbs"],
+      "semanticAuthorizationId": "learning-entry-v2:086df254fcc3c877fa835a4b55257acb",
+      "reason": {
+        "en": "Source-checked group classification for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött csoportbesorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch09-s00-002",
+      "targetId": "reading:ch09-s00-002:e55695eb1f10a152",
+      "sourceId": "ch09-s00-002",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "fantasma",
+        "hu": "fantom",
+        "en": "phantom"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:3f81531405b25729c69e48e7ce404877",
+      "reason": {
+        "en": "Source-checked group classification for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött csoportbesorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch09-s01-052",
+      "targetId": "reading:ch09-s01-052:9bd5a26c2506e107",
+      "sourceId": "ch09-s01-052",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "banco de trabajo",
+        "hu": "munkapad",
+        "en": "workbench"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:096254217b0453e076c03683804fe779",
+      "reason": {
+        "en": "Source-checked group classification for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött csoportbesorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch09-s01-077",
+      "targetId": "reading:ch09-s01-077:1c6fec2ce96561e9",
+      "sourceId": "ch09-s01-077",
+      "chapterReleaseId": "ch09-v2:f24c3974b2670c08bcef1be4b37cc46ae27c64857f94a3b3c80a152bddffa14e",
+      "expectedText": {
+        "es": "contador de agua",
+        "hu": "vízóra",
+        "en": "water meter"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:14d1eb8c1d6ef3ceade1b2453484a11c",
+      "reason": {
+        "en": "Source-checked group classification for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött csoportbesorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch12-s00-105",
+      "targetId": "reading:ch12-s00-105:85ad0f6e6a9398e6",
+      "sourceId": "ch12-s00-105",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "polo",
+        "hu": "pólus",
+        "en": "pole"
+      },
+      "groupIds": ["linguistic:masculine-nouns", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:3aa27a3a5d3299a6b58019f608b31e32",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch12-s00-116",
+      "targetId": "reading:ch12-s00-116:c7159cf7dfd79586",
+      "sourceId": "ch12-s00-116",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "espectro",
+        "hu": "spektrum",
+        "en": "spectrum"
+      },
+      "groupIds": ["linguistic:masculine-nouns", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:12f81b6d77c64cb6a68a8801375e82b0",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v8:ch12-s00-125",
+      "targetId": "reading:ch12-s00-125:97776f866baddc55",
+      "sourceId": "ch12-s00-125",
+      "chapterReleaseId": "ch12-v2:f246598bc0a89d9f55caa75c3c4dc9eb3eda0d0f0b3908e880e1313540f9f83b",
+      "expectedText": {
+        "es": "pasta",
+        "hu": "paszta",
+        "en": "paste"
+      },
+      "groupIds": ["linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:0d84185a6e40e1e1e127f3e333a7a7e4",
+      "reason": {
+        "en": "Source-checked group classification for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött csoportbesorolás ehhez az igazolt olvasathoz."
+      }
+    }
+  ],
+  "releaseId": "attribute-corrections-1:2afcffec6cefb6db758e0badd379dc21f25e92165d8766a4415f7ac8476798b9"
+}

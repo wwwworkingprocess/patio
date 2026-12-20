@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>buy</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="72" y="77" width="38" height="28" rx="4" fill="#a77c57"/>
+  <rect x="68" y="69" width="47" height="10" rx="3" fill="#fff5df"/>
+  <circle cx="34" cy="43" r="10" fill="#fff5df"/>
+  <path d="M16 79 Q16 57 34 57 Q52 57 52 79 Z" fill="#78a6b3"/>
+  <path d="M23 69 H49 L47 99 H27Z" fill="#c97b65"/>
+  <path d="M28 70 Q31 56 42 63 L45 70" fill="#fff5df"/>
+  <path d="M47 65 L62 57 L73 63 L61 72Z" fill="#e5b35c"/>
+  <circle cx="74" cy="58" r="7" fill="#e5b35c"/>
+  <path d="M79 89 H104 M83 98 H104" fill="none"/>
+</svg>

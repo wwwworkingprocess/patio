@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>shop</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <rect x="26" y="44" width="78" height="59" rx="3" fill="#fff5df"/>
+  <path d="M18 47 L27 24 H103 L112 47 Q105 54 98 47 Q92 54 85 47 Q78 54 71 47 Q64 54 57 47 Q50 54 43 47 Q36 54 29 47 Q23 54 18 47Z" fill="#e5b35c"/>
+  <rect x="36" y="62" width="28" height="25" rx="2" fill="#78a6b3"/>
+  <rect x="75" y="62" width="20" height="41" rx="2" fill="#7da38d"/>
+  <path d="M50 62 V87 M36 74 H64 M81 84 H85" fill="none"/>
+</svg>

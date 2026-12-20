@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>tennis</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <ellipse cx="72" cy="51" rx="31" ry="34" fill="#78a6b3"/>
+  <ellipse cx="72" cy="51" rx="23" ry="26" fill="#fff5df"/>
+  <path d="M52 42 H92 M50 51 H94 M53 61 H92 M60 31 V70 M71 26 V76 M82 31 V71" fill="none"/>
+  <path d="M60 76 L69 82 L40 111 L32 104Z" fill="#a77c57"/>
+  <circle cx="100" cy="93" r="13" fill="#e5b35c"/>
+  <path d="M92 84 Q94 94 107 101" fill="none"/>
+</svg>

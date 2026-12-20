@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>song</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M18 39 Q45 34 64 46 Q84 34 110 39 V95 Q86 92 64 102 Q44 93 18 95Z" fill="#fff5df"/>
+  <path d="M64 48 V101 M26 58 L54 60 M26 66 L54 68 M26 74 L54 76 M74 60 L102 58 M74 68 L102 66 M74 76 L102 74" fill="none"/>
+  <ellipse cx="44" cy="77" rx="5" ry="4" fill="#78a6b3"/>
+  <ellipse cx="88" cy="74" rx="5" ry="4" fill="#c97b65"/>
+  <path d="M49 75 V49 L57 53 M93 73 V46 L102 49" fill="none"/>
+</svg>

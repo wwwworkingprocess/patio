@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "lexicalReleaseId": "lexicon-1:fd749ac6377956f5284a9cbafa9d9e3b9b913358312bfa10bc5ba1a82028cba0",
+  "contentReleaseId": "patio-library-v2:a61d0d1e7925a89bf4f0994493e428c4b47edb30bcbe711e094635bf09cbe561",
+  "corpusReleaseId": "patio-corpus-1:f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba",
+  "sentenceReleaseId": "patio-sentences-1:9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d",
+  "retained": [
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/annotations.json",
+      "sha256": "d4353137e89260e6999f7b1fb16bd2dda5e2692329a7de332d8b5f241cfcbb8e",
+      "bytes": 9612106
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-01.json",
+      "sha256": "e549897e50cf1e13e7fbf0a950373fa05fa63235c7cc926eca3956fef7b3eb9d",
+      "bytes": 288310
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-02.json",
+      "sha256": "94152994d5662ffe6ec4b5c6f456ac39509c4c6fa7ec077e28b5b6cb0c81cd33",
+      "bytes": 319264
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-03.json",
+      "sha256": "04ea278b1cdaac36b03053f2d62c6529fba83525063085d9413a58f7021b5e93",
+      "bytes": 412626
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-04.json",
+      "sha256": "f8d249b16d9d20423b86c44730736e30183c5d55609d1a15c506e1e575e3d93d",
+      "bytes": 402983
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-05.json",
+      "sha256": "5fdf05cad00be95fde090470491a624d216c302604e1fca3c220cbe505d1712c",
+      "bytes": 416862
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-06.json",
+      "sha256": "c4ae03471f1b5096d19e5cf01b1a29f795b9d6f72dd3c66fddcd880bb1d65386",
+      "bytes": 561995
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-07.json",
+      "sha256": "1b27b69d6e749616bff82bc4568b0b905bb4ca8695f78c11d38a5e5919443932",
+      "bytes": 306896
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-08.json",
+      "sha256": "17e66f3ff9e62a67c2fac0addce18e3edfa42b06b6531ee4a74fd19155fa7a58",
+      "bytes": 276791
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-09.json",
+      "sha256": "ed959492a77de4e818674cc9f73b29fa24607ccab61ef1b4ae143ba2a52cc00c",
+      "bytes": 273434
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-10.json",
+      "sha256": "7bdc3c3a70e93eec7ccc1fa1d41e0395547df60b22678f67eadfa266778ae734",
+      "bytes": 355187
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-11.json",
+      "sha256": "a8900c621b9a1bdd2eac2bf3e8633249d6864af9bbb1292803dda4f41adf08c3",
+      "bytes": 317365
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-12.json",
+      "sha256": "fa949daa7a90d8ec0cba0a1eea631a50bf5703f54951f7bca07b40a27d08eebc",
+      "bytes": 329795
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/en-13.json",
+      "sha256": "947550f664bf2fcd2d596f30948df5fb2a13e17a4b9ae67b920c69e0b462349c",
+      "bytes": 564502
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-01.json",
+      "sha256": "80c1877fe3af845e04aad168a4751d0c9e22c1de28e9ada31921ee0e8d9b6fbc",
+      "bytes": 279973
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-02.json",
+      "sha256": "81ccf66724239a6a9ce7b704d81f4ba52157e725d32aa46da77058d6dab58839",
+      "bytes": 319951
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-03.json",
+      "sha256": "107e2228fc641aa2815a2b5f4c579979d213335bcdc99a8825fe85687cece8ab",
+      "bytes": 404492
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-04.json",
+      "sha256": "777b4d190273d25f14d50c8e833c772e14593653f2aef5bc343f10fc1b3b7d11",
+      "bytes": 395093
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-05.json",
+      "sha256": "5cdb50f449b0cb7d0b6780e409a08fbd5d88c4b09d17bd14de115b9f1dbb588e",
+      "bytes": 415162
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-06.json",
+      "sha256": "754826eef5f055421b22f163aa37a861b9b0cc43944c970c720ed8280840d133",
+      "bytes": 606024
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-07.json",
+      "sha256": "15c9e8f03b987f80f0d7aac440523be3d576f9dac6ba74481b4852fa6ffabd21",
+      "bytes": 311481
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-08.json",
+      "sha256": "8b865c2f7e5b5f1d79e0e82e6ebee670fe18c6e7d8ec77187d9f046bafa2241f",
+      "bytes": 269283
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-09.json",
+      "sha256": "77b3c1af645fbaa239782c449e2d029c57e0dd7deb66c8dd4f678d5e30f10121",
+      "bytes": 286322
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-10.json",
+      "sha256": "b16031cff85eb0918ab0133c4bf47dab5c4962ae2b0481e1e24da34804efdf9d",
+      "bytes": 392383
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-11.json",
+      "sha256": "d35a1f9622dfce6e179c07bba8bae66631cba4b83adef80ca4994ebb4e65c757",
+      "bytes": 358549
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-12.json",
+      "sha256": "b28c63f1dabc620451450cbdc9bf1ee2c7c52ed421a12ac5940f23717e17abee",
+      "bytes": 346099
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/es-13.json",
+      "sha256": "37a483d7b75d480d6970db4129c1c7f6e0da9a1b8bae5595aa3a4e72208c0465",
+      "bytes": 488997
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-01.json",
+      "sha256": "5e5bc4d47f152d726ef13fa238d4d457a834bba3dcd61fffec125e1ef293aeaa",
+      "bytes": 294560
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-02.json",
+      "sha256": "675222d521bb54692a30c1c24e839780e8974e5b5be1b9a23655da07709f36f3",
+      "bytes": 306294
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-03.json",
+      "sha256": "d513ea85936b5aafc9a1188975179cfe53f50b1d5c032ce892e2cf7f6b8ac50c",
+      "bytes": 413331
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-04.json",
+      "sha256": "e5998de71aebbb6920dd894d282a537d6c3d51f4a3360dc4fad338938718189f",
+      "bytes": 474484
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-05.json",
+      "sha256": "129cc114a45a1c6ee59fb31e8d5ea0380c7995d7d36289ef99f341b3c83780b8",
+      "bytes": 477411
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-06.json",
+      "sha256": "9f65b4d9621d72892fc9e1270738adfef225cd8a27af329cf47f93642892d709",
+      "bytes": 709058
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-07.json",
+      "sha256": "b3db043a893c0b5ec6299f26086715edd6553b21b1aee78dfe1172d3c5305c6d",
+      "bytes": 336960
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-08.json",
+      "sha256": "8a58c92378c7b9af249b17a911a151e8d0f6bf45b6a6291890728c9f3c26431b",
+      "bytes": 332894
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-09.json",
+      "sha256": "9351b7bc8bbef47eef696e131d3092340e6f64c1e75c016870baf8b82311c54a",
+      "bytes": 288339
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-10.json",
+      "sha256": "c500e6ecec74cac440d5ec4affadc514a28753f8eb89d688a95a5c2b4d6244c4",
+      "bytes": 406757
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-11.json",
+      "sha256": "91a63756d977eb62977c7c6094112231c74bb2a9a5d10e5f9b1ca9b291d5af17",
+      "bytes": 365569
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-12.json",
+      "sha256": "137add25037037a2f15d72e13180c7b0834127d0e012850ed763e122813716be",
+      "bytes": 360645
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/hu-13.json",
+      "sha256": "c39daa7135ee7fe38d813fff0aa72654626b171370633ffe0d88dd2df01ce460",
+      "bytes": 460024
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-01.json",
+      "sha256": "c68481aa064e1709fd3adae538212892c6340e4f7400f0429970d4a9c89c67ca",
+      "bytes": 1188836
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-02.json",
+      "sha256": "bf4e38f51bf29d9eba86a24a15d29adf4f817bb205d63d70b4ace140c6fdd5a2",
+      "bytes": 1063397
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-03.json",
+      "sha256": "81d2647c338c3c1d6b04b008891679af661997c1f4abd4fa19fc7bef82e1740b",
+      "bytes": 1379357
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-04.json",
+      "sha256": "131de85933acc7b645788a9df7f8ec3d8fb2671a0b754a7cf763a9fe1b63bd61",
+      "bytes": 982919
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-05.json",
+      "sha256": "485d1de69f4ea1cfafbc47e9b151e4ef214d5870a0212a00aa545e94d12b75f6",
+      "bytes": 1235945
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-06.json",
+      "sha256": "c1e2f6ea560adff8a53859cfe53779d8f14f39904c85c40f91c93a44236c8c9e",
+      "bytes": 1509697
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-07.json",
+      "sha256": "a60072af51eb8e123742e2571c49b1ba40cbfab4565a4babcf7b90e328a1d5ce",
+      "bytes": 905439
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-08.json",
+      "sha256": "7cdf5caeb7228ff8249fe858d6c349aeee04f5361cc13b877ffabe29a9f5e780",
+      "bytes": 747795
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-09.json",
+      "sha256": "62eaa0e9a073071a1360a1bc255cc72eb5402263caabb83f725f6792e23ed414",
+      "bytes": 566581
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-10.json",
+      "sha256": "d37f8922f21f80c6635adeb9e537c53fad1de73dd24f7bc73e645039ad576766",
+      "bytes": 732519
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-11.json",
+      "sha256": "777866688ad938b38b107f4efd09e0e1c3393ddaa3653d9e668804c58d4ca105",
+      "bytes": 593256
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-12.json",
+      "sha256": "85072aba028384ba34eb7d0502b8d87e6665f77c3ee65d16a0345a54ac0f4863",
+      "bytes": 561898
+    },
+    {
+      "url": "content/corpus/releases/f964ede7bb9af468cf014f71c311942c96d066d24692c3a3612f62209d5b32ba/sources-13.json",
+      "sha256": "6bb602d8f97d08eb287e9dc550a4ce38cdcd06ac5c78c9b48e4c8cc26e0d79b4",
+      "bytes": 1772055
+    },
+    {
+      "url": "content/learning/releases/0159e4ca74afd3b30cd4ca56095801ce01e5c1552cb66d3d061b40448f3f1800/pictures.json.gz",
+      "sha256": "0159e4ca74afd3b30cd4ca56095801ce01e5c1552cb66d3d061b40448f3f1800",
+      "bytes": 2028066
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-0.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-1.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-2.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-3.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-4.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-5.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-6.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-7.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-8.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-9.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-a.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-b.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-c.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-d.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-e.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c/history-f.json.gz",
+      "sha256": "1e3c4373ccc9fc714c9fab00b581048f0087025d22220c80ecbbe090371a579c",
+      "bytes": 205
+    },
+    {
+      "url": "content/learning/releases/23af55d0c86eed60b6a4cbb1873a86a743022a59e2ec3b969820565feb22af23/current.json.gz",
+      "sha256": "23af55d0c86eed60b6a4cbb1873a86a743022a59e2ec3b969820565feb22af23",
+      "bytes": 5227059
+    },
+    {
+      "url": "content/learning/releases/55275a68cc94cb9995cc3fb0da3cc8e9258c82c9c720e07920f839545b0c93ab/history-index.json.gz",
+      "sha256": "55275a68cc94cb9995cc3fb0da3cc8e9258c82c9c720e07920f839545b0c93ab",
+      "bytes": 52
+    },
+    {
+      "url": "content/learning/releases/94e89f1050e01087453410fc0dd7a9cf06d648aee05bef06aeec0d4de87a0a25/manifest.json",
+      "sha256": "94e89f1050e01087453410fc0dd7a9cf06d648aee05bef06aeec0d4de87a0a25",
+      "bytes": 6876
+    },
+    {
+      "url": "content/lexicon/examples/c38b75727a3e216c6d4ca4fb0217ef6f70a5419973553a66072587ac2e1b51da.json.gz",
+      "sha256": "c38b75727a3e216c6d4ca4fb0217ef6f70a5419973553a66072587ac2e1b51da",
+      "bytes": 5544
+    },
+    {
+      "url": "content/lexicon/releases/7f31953695e3565127373402544468ba0b25648d7c4b6196d7db46c3a1d375f5/graph.json.gz",
+      "sha256": "7f31953695e3565127373402544468ba0b25648d7c4b6196d7db46c3a1d375f5",
+      "bytes": 6715
+    },
+    {
+      "url": "content/lexicon/runtime-v1/5d41af61481bf14cb7dca47c57f08de03390a3ee5e9dc8101faeb326c0eed225/core.bin.gz",
+      "sha256": "720a9713a4abba8103f0736b97a85f69a994f0e355c83026414845bfc1a861f3",
+      "bytes": 10834813
+    },
+    {
+      "url": "content/lexicon/runtime-v1/5d41af61481bf14cb7dca47c57f08de03390a3ee5e9dc8101faeb326c0eed225/evidence.bin.gz",
+      "sha256": "10249ca0902b311c393e9bdf2af8a55a2ed35471ea76fbb6b570f4c5612503e2",
+      "bytes": 9450014
+    },
+    {
+      "url": "content/lexicon/runtime-v1/5d41af61481bf14cb7dca47c57f08de03390a3ee5e9dc8101faeb326c0eed225/manifest.json",
+      "sha256": "a731145f0eceefdedb24b0a5b215a3f1c072cd1900b1dfd5abe11c07e2604c20",
+      "bytes": 1145
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch01.bfc0875480e655cd2a0919f0bfb8ade11e678433eb6fefd712a97b80a07dd0aa.json",
+      "sha256": "bfc0875480e655cd2a0919f0bfb8ade11e678433eb6fefd712a97b80a07dd0aa",
+      "bytes": 140652
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch02.bc8a0bad32cf736a4971c0646fc12f240c3b7e2527f860d14cab7f6c4fb234c4.json",
+      "sha256": "bc8a0bad32cf736a4971c0646fc12f240c3b7e2527f860d14cab7f6c4fb234c4",
+      "bytes": 136415
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch03.b2e180567b216ea4c7a78187e0a3b3edeecbe015a65e006e6e78bb8794149504.json",
+      "sha256": "b2e180567b216ea4c7a78187e0a3b3edeecbe015a65e006e6e78bb8794149504",
+      "bytes": 150726
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch04.fffea8a83fee6c3b622b365b86cc9501de111b93001bc90dff9362ce40fe04c7.json",
+      "sha256": "fffea8a83fee6c3b622b365b86cc9501de111b93001bc90dff9362ce40fe04c7",
+      "bytes": 146337
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch05.5991ae50a52061b827510f0858bfd59b07d39fe33f3e6704368639a308eab68f.json",
+      "sha256": "5991ae50a52061b827510f0858bfd59b07d39fe33f3e6704368639a308eab68f",
+      "bytes": 156264
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch06.4e44212572d567afdce31a03a240a6a9f9287a3736eae653d1e5494eaa2b86c3.json",
+      "sha256": "4e44212572d567afdce31a03a240a6a9f9287a3736eae653d1e5494eaa2b86c3",
+      "bytes": 154239
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch07.a8a1e28fd3de4fb4d08921155602dc1a1109d63f025c99dcb9c3dfafd4f247ca.json",
+      "sha256": "a8a1e28fd3de4fb4d08921155602dc1a1109d63f025c99dcb9c3dfafd4f247ca",
+      "bytes": 111118
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch08.423740e1994863355ef11c1731e2a9b32a95a463874f7ab2526e0dd54545a351.json",
+      "sha256": "423740e1994863355ef11c1731e2a9b32a95a463874f7ab2526e0dd54545a351",
+      "bytes": 26176
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch09.bffee53a0c0d4250dfee271726ee07332266649b7be4038f20d0de5c04fa1532.json",
+      "sha256": "bffee53a0c0d4250dfee271726ee07332266649b7be4038f20d0de5c04fa1532",
+      "bytes": 137760
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch10.cb4b2b914f95a51f78c0a5577f5c794cc4c3ca2371eabcc6dfbde093b426b0ce.json",
+      "sha256": "cb4b2b914f95a51f78c0a5577f5c794cc4c3ca2371eabcc6dfbde093b426b0ce",
+      "bytes": 123409
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch11.56575eb64b6f76a68bd4a488a57da1ae17be54eecb33c90dd0b20aec12d5f785.json",
+      "sha256": "56575eb64b6f76a68bd4a488a57da1ae17be54eecb33c90dd0b20aec12d5f785",
+      "bytes": 150923
+    },
+    {
+      "url": "content/releases/bdb4b69b8ce8481422f3f78df4dda00a6b84ad377d61bc2721d5c60fdc33fc38/ch12.780a3c20c32509c5b9186ccdb57865f8d6ec9268e13e9f61b2f91d8c32ba2217.json",
+      "sha256": "780a3c20c32509c5b9186ccdb57865f8d6ec9268e13e9f61b2f91d8c32ba2217",
+      "bytes": 125716
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-01.json",
+      "sha256": "f426db0d9b4fe427c06cc031288ad123d92fd3f452cc37f33aa7736ffb453c1b",
+      "bytes": 1337704
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-02.json",
+      "sha256": "f9663283f9dfbb85523ac791bba18a6401d1b1169e6e629ee100ffb8dd565170",
+      "bytes": 1333789
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-03.json",
+      "sha256": "58f8e1a7fd286556806d93b88b64fe4e1f1e17a8ee44791491facfa82bc3761b",
+      "bytes": 1558631
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-04.json",
+      "sha256": "91e840f2a289b6a0cc99097872950115222586b97dea265ae62199f53a9e20af",
+      "bytes": 1122508
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-05.json",
+      "sha256": "e5c6ee142ec264f2317329c31ee1363033d09a700e636b431108e26fd38b05af",
+      "bytes": 1345347
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-06.json",
+      "sha256": "e68198cbdeaae0baa9d76e15ed41b38cc47d79e00e60cf4000189f76cb032c62",
+      "bytes": 1944617
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-07.json",
+      "sha256": "e5ade55c7e94ecf5a613934a31a68eb1e6b1981cec0c249a5a538d9a9a07bc98",
+      "bytes": 845101
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-08.json",
+      "sha256": "2becab8d4c62326266028c8f528ed9db2ab6ec8b72acfc4df1e16527702b4fbe",
+      "bytes": 1123895
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-09.json",
+      "sha256": "13e7d0f281e591134d9714db7e98fe47d25414a8c4c3b857f4685a113acfccd7",
+      "bytes": 582232
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-10.json",
+      "sha256": "c6ea9fc310e7fd2eb8b47c50059055cc4a62bebd4068965b3e9cd06f2fb5fa4a",
+      "bytes": 743763
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-11.json",
+      "sha256": "90b7958fff883ad81b8d2202f6874bd90bfeac274ed866e31762a32a9d13f143",
+      "bytes": 576817
+    },
+    {
+      "url": "content/sentences/releases/9d3ac81549c13a05c5f2db4a002fd18a02505bf5c00d8d6127ca5a3b68c4694d/chapter-12.json",
+      "sha256": "7ed90c6f8f4daa7ebd17efa2ff74d291a9e2283ff398d89dca40c74afea935d2",
+      "bytes": 550486
+    }
+  ],
+  "omittedArchives": [
+    {
+      "url": "content/learning/releases/0e6aa1cab54d9f84f6cc52a1bf3cb3925c8b63cb5804a3b8d44d318cfa2f43b7/history-5.json.gz",
+      "bytes": 460700
+    },
+    {
+      "url": "content/learning/releases/1ae5a9407330664818031af58eeea93506c2d990a17c9ca39bb8b8b242e6944f/history-f.json.gz",
+      "bytes": 229895
+    },
+    {
+      "url": "content/learning/releases/1dd6c22ca70ab8b71bef72b77b096e1ece2026654a2b58e9529964b199593f51/history-a.json.gz",
+      "bytes": 339561
+    },
+    {
+      "url": "content/learning/releases/248d55deef26e5f073d066f1e3a3c451b7b60cd6542b4b7e38f53ba52470a43c/history-d.json.gz",
+      "bytes": 317949
+    },
+    {
+      "url": "content/learning/releases/2a1d27602769cca4dc8e98c0c8b48091a1b395141c60a1a3c5f3f6670140f40c/current.json.gz",
+      "bytes": 623548
+    },
+    {
+      "url": "content/learning/releases/3783c80413aaf63ff6600b122a66b9da4991c585a5408da91d6e07a940685ad3/history-1.json.gz",
+      "bytes": 345985
+    },
+    {
+      "url": "content/learning/releases/3a0a4161aaf3886aaf43ea58f251eaab4ff7e106c6c5a1e2afd9b7ccc90c4dd2/history-0.json.gz",
+      "bytes": 481263
+    },
+    {
+      "url": "content/learning/releases/3adf95730a76048d83a8383c9a1c1a0de782124d93785cf04030c22102c50844/history-index.json.gz",
+      "bytes": 1192804
+    },
+    {
+      "url": "content/learning/releases/3fe443b8f423ebc2e0672f0df11ed54dca2201feb96019719cb7a66756d13d1c/manifest.json",
+      "bytes": 6999
+    },
+    {
+      "url": "content/learning/releases/42182c0f70d783288a291d97eac4ae1895ed239c064e84a940af5df2d4a67d5a/history-7.json.gz",
+      "bytes": 417736
+    },
+    {
+      "url": "content/learning/releases/79c8c0d1271ef44860225541108172225001bdbedc4eba514d15adb1c1cb63cb/history-3.json.gz",
+      "bytes": 261892
+    },
+    {
+      "url": "content/learning/releases/8126b3cca1b9c3ffee30f05a33faa4f54ae064b3ca5f0b4cb52f05d1f01a7067/history-4.json.gz",
+      "bytes": 322085
+    },
+    {
+      "url": "content/learning/releases/96c9f3801b6dd43207d165c359c57a9b087fb3e8e201fba41bc2ca4a97e7c08b/history-9.json.gz",
+      "bytes": 460154
+    },
+    {
+      "url": "content/learning/releases/b9bf7b5a6420fd1cd54887c5a73431f4757d321716646d2da6c7a9d33917f538/history-2.json.gz",
+      "bytes": 335460
+    },
+    {
+      "url": "content/learning/releases/ce757392ce7c382d99bbdbeec78172eeb2049a5c779e6e739a33f53fd208731c/history-b.json.gz",
+      "bytes": 427956
+    },
+    {
+      "url": "content/learning/releases/da3c7e3383c8191f5d3a28bf294733ea0bc2b40200ac8c02959fce148055e241/history-6.json.gz",
+      "bytes": 501237
+    },
+    {
+      "url": "content/learning/releases/f487d016018560e286be1e3a29f6c750f52d6d56e218dce646f888efa27af441/history-c.json.gz",
+      "bytes": 294916
+    },
+    {
+      "url": "content/learning/releases/f52317aa4d1150c49e99b40b9178f01de17f967a0936769d89322b6a6db119fd/history-e.json.gz",
+      "bytes": 357194
+    },
+    {
+      "url": "content/learning/releases/f62badb1d71a145cb2644c248f30502d192949aed3048b44e2ba30f88f535595/pictures.json.gz",
+      "bytes": 774462
+    },
+    {
+      "url": "content/learning/releases/f67cd754143ae05e33f4a3c75f38508ba789933820b3084395bf47d2971aa57d/history-8.json.gz",
+      "bytes": 342152
+    },
+    {
+      "url": "content/lexicon/releases/0090a51279cf78f973c44b145f5db5536a547802ac5f2e7765adaee173a98be7/graph.json.gz",
+      "bytes": 1870183
+    },
+    {
+      "url": "content/lexicon/releases/024c7e07770e58c6031b8432e7c592564ac760a568edc4d90e9411c022f488a5/graph.json.gz",
+      "bytes": 9900368
+    },
+    {
+      "url": "content/lexicon/releases/129a2b969a8589098d77e5a04cefd001142d43384ef45a77722197480528ff3a/graph.json.gz",
+      "bytes": 2316310
+    },
+    {
+      "url": "content/lexicon/releases/145efa695f9273643948b9d81bac46a1c53dcc64d1611cc2797f9546f6203e48/graph.json.gz",
+      "bytes": 14448065
+    },
+    {
+      "url": "content/lexicon/releases/35d756c4b40a76cd981a46b06bdb1e9c18184ff73ece1ff7d4fc6c27e1838022/graph.json.gz",
+      "bytes": 1878172
+    },
+    {
+      "url": "content/lexicon/releases/623b797728a90d37e45eaf65fb0970e3e3189d5fb1bb6ccf395042c0c71fbec4/graph.json.gz",
+      "bytes": 1874305
+    },
+    {
+      "url": "content/lexicon/releases/7774232b9283129d90b87abc1545f340d2f36cfb38b4b4eb482b745d60face92/graph.json.gz",
+      "bytes": 8346064
+    },
+    {
+      "url": "content/lexicon/releases/9146fd64f063d91a4c58ead3864dfe7aefabce6904a34ac1b6cfc0c88737aae6/graph.json.gz",
+      "bytes": 9812312
+    },
+    {
+      "url": "content/lexicon/releases/924ffaaa0446c6a7bcc737bae57777301b533bef21d5b4c9c2141f98616eb5a9/graph.json.gz",
+      "bytes": 22786244
+    },
+    {
+      "url": "content/lexicon/releases/9ceb780fc35e973d634a93c1e89046f5af57df4f3c31e8594419dfe781e390ed/graph.json.gz",
+      "bytes": 41100344
+    },
+    {
+      "url": "content/lexicon/releases/9f78be3a2370eb0ddd266461c6355fbbf33924578b514b665e669697c2dc7751/graph.json.gz",
+      "bytes": 21650703
+    },
+    {
+      "url": "content/lexicon/releases/a1313cc0e1caf6985977a236fe875c0c03b770a2c5ba0dc02d2de677464cf722/graph.json.gz",
+      "bytes": 6862674
+    },
+    {
+      "url": "content/lexicon/releases/acfa5f82696446a82dcc74085dcead116cfdba1703a53026a4f662bfa3568f47/graph.json.gz",
+      "bytes": 35737852
+    },
+    {
+      "url": "content/lexicon/releases/b6c613d552c75c0025755bb147283574c9f43f07b444c4c99fdd234dc96c825f/graph.json.gz",
+      "bytes": 24090823
+    },
+    {
+      "url": "content/lexicon/releases/d31b2ec11714728a842a9111d7f1782e51e29d28a6b4fa7e5ddced6be6a12f9c/graph.json.gz",
+      "bytes": 6834498
+    },
+    {
+      "url": "content/lexicon/releases/de003b401e08d501e90a4371c5ef07240ff2a57859d32dfd0d00c76162a21bc6/graph.json.gz",
+      "bytes": 17232870
+    },
+    {
+      "url": "content/lexicon/releases/fd71daa487ccac5b0dace3c66ee0269ed3fe537cc39299fa3362b0dc58207bf9/graph.json.gz",
+      "bytes": 1887428
+    },
+    {
+      "url": "content/sentences/releases/656d66e8e5206c5562b2b577d797aa07ab9d02687b59db394be0016e76b17bf6/chapter-02.json",
+      "bytes": 1333789
+    }
+  ],
+  "policy": "Current catalog/corpus/sentence/lexical descriptors, QA examples and pinned learning current/history family; immutable repository archives retained."
+}

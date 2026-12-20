@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "authority": "source_checked_editorial_proposals",
+  "parentReleaseId": "attribute-corrections-1:090949f73c964c1fbd8fb8918f60c31e0098b1e97ad8798a14b0aa01681dacf4",
+  "effectiveAt": "2026-11-24T10:22:08.025Z",
+  "entries": [
+    {
+      "decisionId": "semantic-attribute-v3:ch01-s00-015",
+      "targetId": "reading:ch01-s00-015:afd21a6476dd9be7",
+      "sourceId": "ch01-s00-015",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "jugar al tenis",
+        "hu": "teniszezni",
+        "en": "to play tennis"
+      },
+      "groupIds": ["thematic:play-and-childhood"],
+      "semanticAuthorizationId": "learning-entry:179709fc26be40f843c4b90d6fbbc2e4",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch01-s00-018",
+      "targetId": "reading:ch01-s00-018:0b4861dfd5abbfa1",
+      "sourceId": "ch01-s00-018",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "navegar a la vela",
+        "hu": "vitorlázni",
+        "en": "to sail"
+      },
+      "groupIds": [
+        "functional:movement-and-direction",
+        "thematic:transport-and-vehicles"
+      ],
+      "semanticAuthorizationId": "learning-entry:00b6c0ceab23b8b0bff62b56968002c8",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch01-s01-058",
+      "targetId": "reading:ch01-s01-058:4c079bc2ec2de2dd",
+      "sourceId": "ch01-s01-058",
+      "chapterReleaseId": "ch01-v2:3d1bd9b36393365b05bb30b19093e34cc5eb35bc48331d387046dba20c0b4f83",
+      "expectedText": {
+        "es": "viejo",
+        "hu": "régi",
+        "en": "old"
+      },
+      "groupIds": ["linguistic:adjectives", "linguistic:quality-adjectives"],
+      "semanticAuthorizationId": "learning-entry:1260979dcbfea2af5a2335a203fb3a71",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch03-s01-144",
+      "targetId": "reading:ch03-s01-144:fd96b1e9e9d09394",
+      "sourceId": "ch03-s01-144",
+      "chapterReleaseId": "ch03-v2:ab1d5751413c5f86685f5d719b3aebca5eb260fbb22d4ee6b66ea5474cafdf2d",
+      "expectedText": {
+        "es": "taller de autos",
+        "hu": "autójavító",
+        "en": "car repair shop"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:transport-and-vehicles"],
+      "semanticAuthorizationId": "learning-entry:019bbddb02870d4d5bd4fe47dd7bf320",
+      "reason": {
+        "en": "Source-checked noun and thematic placement for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött főnévi és tematikus besorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch03-s01-145",
+      "targetId": "reading:ch03-s01-145:7b09adb2eebd84dd",
+      "sourceId": "ch03-s01-145",
+      "chapterReleaseId": "ch03-v2:ab1d5751413c5f86685f5d719b3aebca5eb260fbb22d4ee6b66ea5474cafdf2d",
+      "expectedText": {
+        "es": "cabina telefónica",
+        "hu": "telefonfülke",
+        "en": "phone booth"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:city-and-street"
+      ],
+      "semanticAuthorizationId": "learning-entry:2f8d757e73d1160789b9f9707cd8b513",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-096",
+      "targetId": "reading:ch04-s01-096:753499deac10a9f3",
+      "sourceId": "ch04-s01-096",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "la carne",
+        "hu": "hús",
+        "en": "meat"
+      },
+      "groupIds": [
+        "linguistic:feminine-nouns",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:foods"
+      ],
+      "semanticAuthorizationId": "learning-entry:012e6891672d29877f89d1e952ebae0c",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-097",
+      "targetId": "reading:ch04-s01-097:3baaf0992713fefe",
+      "sourceId": "ch04-s01-097",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "el pan",
+        "hu": "kenyér",
+        "en": "bread"
+      },
+      "groupIds": [
+        "functional:eating-drinking",
+        "linguistic:masculine-nouns",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:foods"
+      ],
+      "semanticAuthorizationId": "learning-entry:1b38b96fbba6b665755be88c562e2cbc",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-099",
+      "targetId": "reading:ch04-s01-099:a6b4acb82e061d8b",
+      "sourceId": "ch04-s01-099",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "la leche",
+        "hu": "tej",
+        "en": "milk"
+      },
+      "groupIds": [
+        "functional:eating-drinking",
+        "linguistic:feminine-nouns",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:drinks"
+      ],
+      "semanticAuthorizationId": "learning-entry:23e708a9cf604f89dbdd34e9e025e4e0",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-106",
+      "targetId": "reading:ch04-s01-106:6afd68eee911d1f8",
+      "sourceId": "ch04-s01-106",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "el café",
+        "hu": "kávé",
+        "en": "coffee"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:drinks"
+      ],
+      "semanticAuthorizationId": "learning-entry:01c5f3d556d9d124ffc097c848a7aa3c",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-108",
+      "targetId": "reading:ch04-s01-108:c62260380db510c9",
+      "sourceId": "ch04-s01-108",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "el té",
+        "hu": "tea",
+        "en": "tea"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:drinks"
+      ],
+      "semanticAuthorizationId": "learning-entry:3373755823d1cdd612ed7bb1f0389cd8",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-112",
+      "targetId": "reading:ch04-s01-112:59130ad6d5529f58",
+      "sourceId": "ch04-s01-112",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "el chocolate",
+        "hu": "csokoládé",
+        "en": "chocolate"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:foods"
+      ],
+      "semanticAuthorizationId": "learning-entry:22cbf32f467f7a7d55a5cd36620ddd6f",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-113",
+      "targetId": "reading:ch04-s01-113:e7f3126e56905d89",
+      "sourceId": "ch04-s01-113",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "la radio",
+        "hu": "rádió",
+        "en": "radio"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:pluralizable-everyday-nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:household-objects"
+      ],
+      "semanticAuthorizationId": "learning-entry:0e0894d7b8543e5220e3a269df97a058",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch04-s01-114",
+      "targetId": "reading:ch04-s01-114:496e085d0cd4748c",
+      "sourceId": "ch04-s01-114",
+      "chapterReleaseId": "ch04-v2:eaaed5ca0e3045d80509f265c5e86a8a2c11bc050be5569ec4d05990b757e11b",
+      "expectedText": {
+        "es": "la televisión",
+        "hu": "tv",
+        "en": "television"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:pluralizable-everyday-nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:household-objects"
+      ],
+      "semanticAuthorizationId": "learning-entry:0264e68dbf54660f7cdae675c9e43bbe",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ch06-s00-127",
+      "targetId": "reading:ch06-s00-127:08c1ed7a699e63b2",
+      "sourceId": "ch06-s00-127",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "el papel",
+        "hu": "papír",
+        "en": "paper"
+      },
+      "groupIds": [
+        "linguistic:masculine-nouns",
+        "linguistic:nouns",
+        "thematic:school-and-learning"
+      ],
+      "semanticAuthorizationId": "learning-entry:58715987c1eb0973756a287f9b216202",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:ii1-110",
+      "targetId": "reading:ii1-110:7de50b76e7b13534",
+      "sourceId": "ii1-110",
+      "chapterReleaseId": "ch02-v2:b39c6aad4ee488f74741788651d3d8442b14e3225f47d4436d9d5ed71bef20ba",
+      "expectedText": {
+        "es": "chimenea",
+        "hu": "kémény",
+        "en": "chimney"
+      },
+      "groupIds": [
+        "linguistic:feminine-nouns",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:buildings-and-parts"
+      ],
+      "semanticAuthorizationId": "learning-entry:0ad398d60df21c82690f55e7e006d849",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1a-106",
+      "targetId": "reading:v1a-106:057696f27c36e20f",
+      "sourceId": "v1a-106",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "el escaparate",
+        "hu": "kirakat",
+        "en": "shop window"
+      },
+      "groupIds": ["linguistic:nouns", "thematic:city-and-street"],
+      "semanticAuthorizationId": "learning-entry:164e02714e0d245d0772955fa8083487",
+      "reason": {
+        "en": "Source-checked noun and thematic placement for this verified contextual reading.",
+        "hu": "Forrás alapján ellenőrzött főnévi és tematikus besorolás ehhez az igazolt olvasathoz."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1a-108",
+      "targetId": "reading:v1a-108:4946b51e1563287e",
+      "sourceId": "v1a-108",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "el hospital",
+        "hu": "kórház",
+        "en": "hospital"
+      },
+      "groupIds": [
+        "linguistic:masculine-nouns",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:buildings-and-parts",
+        "thematic:health-and-body"
+      ],
+      "semanticAuthorizationId": "learning-entry:72cb796f8ff887ca15252d1abaff892a",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1a-114",
+      "targetId": "reading:v1a-114:5caf9eb09b0db74b",
+      "sourceId": "v1a-114",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "el puente",
+        "hu": "híd",
+        "en": "bridge"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:city-and-street"
+      ],
+      "semanticAuthorizationId": "learning-entry:3718c6b03c2c12213b80a761e702dd4d",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1a-120",
+      "targetId": "reading:v1a-120:0292f4f740648ba2",
+      "sourceId": "v1a-120",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "el bosque",
+        "hu": "erdő",
+        "en": "forest"
+      },
+      "groupIds": [
+        "linguistic:masculine-nouns",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:nature",
+        "thematic:plants"
+      ],
+      "semanticAuthorizationId": "learning-entry:132b70aa647cd2c12a15a221793cc6f0",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1a-125",
+      "targetId": "reading:v1a-125:274b4ba06f7a07e0",
+      "sourceId": "v1a-125",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "el jardín",
+        "hu": "kert",
+        "en": "garden"
+      },
+      "groupIds": [
+        "linguistic:masculine-nouns",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:rooms-and-spaces"
+      ],
+      "semanticAuthorizationId": "learning-entry:3a5821ed0aa7cbac7b8f1d12b1a293ae",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1a-132",
+      "targetId": "reading:v1a-132:99ed80499e64faa9",
+      "sourceId": "v1a-132",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "el estante",
+        "hu": "polc",
+        "en": "shelf"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:furniture",
+        "thematic:home"
+      ],
+      "semanticAuthorizationId": "learning-entry:077cbb9a915370b42d141e7f38824eeb",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1b-131",
+      "targetId": "reading:v1b-131:195683c00cadac0b",
+      "sourceId": "v1b-131",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "ropa interior",
+        "hu": "fehérnemű",
+        "en": "underwear"
+      },
+      "groupIds": [
+        "functional:dressing",
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:clothing"
+      ],
+      "semanticAuthorizationId": "learning-entry:21a04b1287cdc8c41eb8f43cf57eac84",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1b-154",
+      "targetId": "reading:v1b-154:c7b2d4fb8724dec5",
+      "sourceId": "v1b-154",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "carne de cerdo",
+        "hu": "sertéshús",
+        "en": "pork"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:foods"
+      ],
+      "semanticAuthorizationId": "learning-entry:2c7b268e14b401aa11f032a8e16cdf14",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    },
+    {
+      "decisionId": "semantic-attribute-v3:v1b-155",
+      "targetId": "reading:v1b-155:1d500456781c9f1d",
+      "sourceId": "v1b-155",
+      "chapterReleaseId": "ch05-v2:de1deb0cea29dd560a301c816fcd308d02dfbf1ccdf1346be5b1cd9dd3e8b4e7",
+      "expectedText": {
+        "es": "carne de vaca",
+        "hu": "marhahús",
+        "en": "beef"
+      },
+      "groupIds": [
+        "linguistic:nouns",
+        "linguistic:visualizable-nouns",
+        "thematic:foods"
+      ],
+      "semanticAuthorizationId": "learning-entry:0567b4e46af5d298128f96bfeb47fbdb",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    }
+  ],
+  "releaseId": "attribute-corrections-1:a56bbf7d4268184115fb9065b6335e9bac4b5f2e87524043b8d33c033271ae11"
+}

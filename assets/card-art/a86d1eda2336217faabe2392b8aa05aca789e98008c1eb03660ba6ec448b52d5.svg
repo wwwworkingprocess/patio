@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>recover</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M17 66 V103 M105 90 V103" fill="none"/>
+  <rect x="17" y="90" width="88" height="10" rx="3" fill="#a77c57"/>
+  <rect x="20" y="76" width="51" height="14" rx="3" fill="#7da38d"/>
+  <circle cx="89" cy="47" r="10" fill="#fff5df"/>
+  <path d="M71 83 Q71 61 89 61 Q107 61 107 83 Z" fill="#78a6b3"/>
+  <path d="M74 84 L71 108 H82 L91 92 L101 108 H111 L105 83Z" fill="#78a6b3"/>
+  <path d="M35 62 L48 51 L61 59 L69 43 M60 44 L69 42 L70 51" fill="none"/>
+  <path d="M31 22 H41 V31 H50 V41 H41 V50 H31 V41 H22 V31 H31Z" fill="#7da38d"/>
+</svg>

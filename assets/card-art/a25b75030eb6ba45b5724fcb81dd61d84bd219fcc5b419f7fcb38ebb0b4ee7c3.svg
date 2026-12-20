@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>cool</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M30 50 L50 38 L71 48 V71 L51 84 L30 72Z" fill="#78a6b3"/>
+  <path d="M30 50 L51 61 L71 48 M51 61 V84 M42 48 L45 47" fill="none"/>
+  <path d="M16 70 H76 L68 105 H24Z" fill="#fff5df"/>
+  <path d="M21 81 Q33 76 46 81 T72 81 L67 103 H25Z" fill="#78a6b3"/>
+  <path d="M98 38 V86 M88 75 L98 86 L108 75 M93 47 L103 47 M88 56 L108 56" fill="none"/>
+</svg>

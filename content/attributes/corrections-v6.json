@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "authority": "source_checked_editorial_proposals",
+  "parentReleaseId": "attribute-corrections-1:975eeba74c52654992f2f473d8ac710a027852c073d8b902443496c1f0526146",
+  "effectiveAt": "2026-12-12T12:06:06.334Z",
+  "entries": [
+    {
+      "decisionId": "semantic-attribute-v6:ch06-s01-115",
+      "targetId": "reading:ch06-s01-115:4a60d5ab1a127804",
+      "sourceId": "ch06-s01-115",
+      "chapterReleaseId": "ch06-v2:1407551a93dae82459334ad735e487cc80ef948fe4003973fef78147735433e4",
+      "expectedText": {
+        "es": "bandera",
+        "hu": "zászló",
+        "en": "flag"
+      },
+      "groupIds": ["linguistic:feminine-nouns", "linguistic:nouns"],
+      "semanticAuthorizationId": "learning-entry-v2:0d2d58afd41eb4ab2093ba2b5ce3a5c8",
+      "reason": {
+        "en": "Existing source-bound groups classify this verified contextual reading.",
+        "hu": "Meglévő forráshoz kötött csoportok sorolják be ezt az igazolt olvasatot."
+      }
+    }
+  ],
+  "releaseId": "attribute-corrections-1:f3f0f611fbd8d04715952b5c97edecf80a4362fe4530309d8a34ca36f220c810"
+}

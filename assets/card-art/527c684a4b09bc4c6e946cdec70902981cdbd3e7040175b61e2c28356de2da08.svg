@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>patience</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="34" cy="51" r="10" fill="#fff5df"/>
+  <path d="M16 87 Q16 65 34 65 Q52 65 52 87 Z" fill="#78a6b3"/>
+  <path d="M28 83 H51 L58 92 H43 L49 105 H37 L32 94 H21Z" fill="#78a6b3"/>
+  <path d="M19 98 H65" fill="none"/>
+  <rect x="77" y="28" width="33" height="7" rx="3" fill="#a77c57"/>
+  <rect x="77" y="97" width="33" height="7" rx="3" fill="#a77c57"/>
+  <path d="M80 35 H107 Q106 53 95 65 Q105 77 107 97 H80 Q81 77 92 65 Q82 54 80 35Z" fill="#fff5df"/>
+  <path d="M83 91 L94 77 L103 91Z" fill="#e5b35c"/>
+  <path d="M86 44 H101 M94 70 V73" fill="none"/>
+</svg>

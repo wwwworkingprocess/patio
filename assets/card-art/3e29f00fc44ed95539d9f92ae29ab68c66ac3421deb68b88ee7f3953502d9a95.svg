@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>sudden</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M20 49 Q18 38 33 35 Q37 20 52 28 Q65 20 75 33 Q87 31 91 43 Q95 55 81 56 H31 Q23 56 20 49Z" fill="#78a6b3"/>
+  <path d="M64 51 L91 51 L79 69 H98 L66 110 L76 80 H59Z" fill="#e5b35c"/>
+  <path d="M14 79 H43 M101 69 H116 M93 30 L108 22 M101 39 L117 38" fill="none"/>
+</svg>

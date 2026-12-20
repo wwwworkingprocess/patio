@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>sled</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M20 85 H89 Q104 85 109 74 V68" fill="#78a6b3"/>
+  <path d="M20 96 H95 Q109 96 114 85 V80" fill="#78a6b3"/>
+  <path d="M20 61 L80 48 L107 58 L40 74Z" fill="#a77c57"/>
+  <path d="M26 63 L90 50 M33 68 L98 54 M43 73 L47 92 M86 63 L91 92 M105 58 Q115 45 117 35 M16 107 Q28 102 40 106 M52 108 L71 104" fill="none"/>
+</svg>

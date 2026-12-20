@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>frighten</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <circle cx="38" cy="66" r="10" fill="#fff5df"/>
+  <path d="M20 102 Q20 80 38 80 Q56 80 56 102 Z" fill="#78a6b3"/>
+  <circle cx="34" cy="64" r="2.2" fill="#24483f"/>
+  <circle cx="42" cy="64" r="2.2" fill="#24483f"/>
+  <circle cx="38" cy="72" r="2" fill="#fff5df"/>
+  <path d="M26 87 L18 72 M51 86 L58 72" fill="none"/>
+  <path d="M67 73 L74 36 L79 42 L85 21 L93 39 L104 31 L113 73Z" fill="#78a6b3"/>
+  <circle cx="88" cy="51" r="2.2" fill="#24483f"/>
+  <circle cx="99" cy="50" r="2.2" fill="#24483f"/>
+  <path d="M70 42 L63 34 M62 55 L53 54 M70 26 L66 18" fill="none"/>
+</svg>

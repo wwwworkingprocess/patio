@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>laziness</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M16 74 V85 H91 V74 L84 64 H53 L43 49 H22Z" fill="#7da38d"/>
+  <rect x="17" y="85" width="73" height="12" rx="4" fill="#a77c57"/>
+  <circle cx="35" cy="61" r="9" fill="#e5b35c"/>
+  <path d="M46 67 Q59 59 81 66 L85 75 H47Z" fill="#78a6b3"/>
+  <path d="M18 97 V105 M87 96 V105 M106 37 L100 88" fill="none"/>
+  <path d="M94 86 H106 L110 103 H90Z" fill="#e5b35c"/>
+  <path d="M95 93 L95 102 M101 93 L103 102" fill="none"/>
+</svg>

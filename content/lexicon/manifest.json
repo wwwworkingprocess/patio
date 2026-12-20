@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "builderVersion": "patio-lexicon-1",
+  "releaseId": "lexicon-1:fd749ac6377956f5284a9cbafa9d9e3b9b913358312bfa10bc5ba1a82028cba0",
+  "canonicalContentReleaseId": "patio-library-v2:a61d0d1e7925a89bf4f0994493e428c4b47edb30bcbe711e094635bf09cbe561",
+  "graph": {
+    "url": "content/lexicon/releases/9ceb780fc35e973d634a93c1e89046f5af57df4f3c31e8594419dfe781e390ed/graph.json.gz",
+    "encoding": "gzip-json-v1",
+    "sha256": "9ceb780fc35e973d634a93c1e89046f5af57df4f3c31e8594419dfe781e390ed",
+    "bytes": 41100344,
+    "decodedBytes": 177754167,
+    "decodedSha256": "5d41af61481bf14cb7dca47c57f08de03390a3ee5e9dc8101faeb326c0eed225"
+  },
+  "coverage": {
+    "vocabularyRows": 3017,
+    "annotatedRows": 2964,
+    "senses": 10678,
+    "senseStatus": {
+      "verified": 10481,
+      "needs_review": 67,
+      "proposed": 130
+    },
+    "alignments": 20887,
+    "alignmentStatus": {
+      "verified": 20243,
+      "needs_review": 180,
+      "proposed": 464
+    }
+  },
+  "examples": {
+    "url": "content/lexicon/examples/c38b75727a3e216c6d4ca4fb0217ef6f70a5419973553a66072587ac2e1b51da.json.gz",
+    "encoding": "gzip-json-v1",
+    "sha256": "c38b75727a3e216c6d4ca4fb0217ef6f70a5419973553a66072587ac2e1b51da",
+    "bytes": 5544,
+    "decodedBytes": 51852,
+    "decodedSha256": "b8d49aeb123d9dd7d478a84e4de564ce11a0a27451cf18aff82a822ea0af7802",
+    "scope": "qa_fixture"
+  }
+}

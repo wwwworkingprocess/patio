@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke="#24483f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>risk</title>
+  <ellipse cx="64" cy="113" rx="45" ry="4" fill="#e5e7d7" stroke="none"/>
+  <path d="M11 77 H47 L50 69 L46 62 H12Z" fill="#a77c57"/>
+  <path d="M78 62 H117 V77 H79 L76 70 L82 66Z" fill="#a77c57"/>
+  <path d="M48 58 L57 48 M73 57 L67 47 M38 83 L41 103 M90 84 L87 103" fill="none"/>
+  <circle cx="27" cy="36" r="10" fill="#fff5df"/>
+  <path d="M9 72 Q9 50 27 50 Q45 50 45 72 Z" fill="#78a6b3"/>
+  <path d="M18 67 H35" fill="#e5b35c"/>
+  <path d="M82 40 L98 17 L115 40Z" fill="#e5b35c"/>
+  <path d="M98 25 V31" fill="none"/>
+  <circle cx="98" cy="35" r="2.2" fill="#24483f"/>
+  <path d="M15 100 Q24 94 33 100 T51 100 T69 100 T87 100 T105 100 T123 100" fill="none"/>
+</svg>
